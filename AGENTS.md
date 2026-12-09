@@ -24,3 +24,15 @@ work, allocations, and retained memory, alongside numerical correctness.
 The review should explicitly state whether it found unnecessary work or memory
 cost and cite supporting evidence. Do not require benchmarks for documentation
 changes or unrelated cold paths without a concrete performance concern.
+
+# Reuse of reference audits
+
+- Reuse the previous experiment's audit for an unchanged reference after
+  verifying source and artifact hashes, input content, and numerical/solver
+  settings. A previously audited candidate can become the next reference.
+- Do not repeat an unchanged reference audit by default. Repeat it only when
+  the reference changed or the existing evidence is missing or insufficient;
+  state the specific reason before running it.
+- Continue to run fresh timed references in each new measurement's reversed
+  pairs. Reusing a numerical audit does not replace these timed runs or permit
+  historical timings to serve as the new performance reference.
