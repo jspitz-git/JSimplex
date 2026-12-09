@@ -117,17 +117,9 @@ a všech sedm uložených běhů.
 python3 -B diagnostics/ft-upper-fresh-refresh-integrated/verify-descendant.py
 ```
 
-Starší záznamy obsahují původní absolutní cestu
-`/home/jspitz/JSimplex.jl`. Na Linuxu nebo pod WSL lze pracovní kopii
-umístěnou jinde zpřístupnit pod touto cestou jen pro čtení uvnitř
-samostatného prostředí `bubblewrap`. Příkaz spusťte z kořene této kopie.
-
-```sh
-bwrap --ro-bind / / --dev /dev --bind /tmp /tmp \
-  --ro-bind "$(pwd -P)" /home/jspitz/JSimplex.jl \
-  --chdir /home/jspitz/JSimplex.jl -- \
-  python3 -B diagnostics/ft-upper-fresh-refresh-integrated/verify-descendant.py
-```
+Kopii repozitáře můžete umístit na libovolnou cestu. Ověřovací skript
+při čtení podkladů překládá archivované absolutní cesty na soubory v této
+kopii. Původní záznamy a jejich nastavení porovnává v uložené podobě.
 
 Větev zahrnuje podklady, jejichž kontrolní součty čte zděděný audit,
 včetně vstupů a snímků stavů.
