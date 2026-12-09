@@ -1,0 +1,438 @@
+{
+  "schema_version": 1,
+  "status": "current_experimental_direct_ft_prototype",
+  "designated_utc": "2026-11-21T08:55:19.814251+00:00",
+  "authorization": "User endorsed integration of the grouped single and paired FTRAN history into the direct FT prototype",
+  "paths_relative_to": "repository root",
+  "suite": "diagnostics/ft-ftran-history-integrated",
+  "selected_variant": "candidate",
+  "entrypoint": {
+    "path": "diagnostics/ft-ftran-history-integrated/reproduce/worker.jl",
+    "sha256": "b9e485639b410a017cbb80ef6afd8889e42ff0d8536bd07aabbb4c0795c4124c"
+  },
+  "working_project": "diagnostics/ft-ftran-history-integrated/snapshot",
+  "source_manifests": {
+    "sources.json": {
+      "path": "diagnostics/ft-ftran-history-integrated/sources.json",
+      "sha256": "fc254c3235c6f92df8baf966a5cf0667b6fe4d427c4c071086486d848dab3fe6"
+    },
+    "references.json": {
+      "path": "diagnostics/ft-ftran-history-integrated/references.json",
+      "sha256": "9945ad1039aadaecedabfb861ca238c3c46254242d16d59d63cca4ef61b47c10"
+    }
+  },
+  "candidate_definition": [
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/adaptive.jl",
+      "sha256": "746a249072ff0d17cc516523cf9e26f27a019933d107e36baf03014436f2b515"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/stages.jl",
+      "sha256": "114012b124bd0696ef39b77a082d495378ec04c10c468335271ed3e6067d31ad"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/select-proof.jl",
+      "sha256": "3b9d0b296dd2e085bbf3e7a7f2ef42f99b3a6470f0009b0a39a4a0c29ec290a3"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/route.jl",
+      "sha256": "da79445ea141de7cd71f2d444b6a7519249126b60169468dfa3f2ecae2d0af57"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/paired.jl",
+      "sha256": "93edda995703afdd57a297d90013a252c165b38a858418acb3cd3fb1bed55589"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/install-layout.jl",
+      "sha256": "d35a8b5a676a1ddf110a994d72d34ed72c1a77d97f586201402d1a4df886f32f"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/kernel/pair.jl",
+      "sha256": "bac9eb3716a3c5648ca87b36b93549cd271b349782c406966455b441f40a205a"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/capture-permutation.jl",
+      "sha256": "97e2520675ce31fd3dd86eb39c6268d2f42c24e60623663419743cdad1ac488c"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/grouped-history.jl",
+      "sha256": "b0ad44afc7ae5d5c8051474b9fcd7f8b6503f3f87b4e217566a6c8031e994606"
+    }
+  ],
+  "kernel_directory": "diagnostics/ft-ftran-history-integrated/kernel",
+  "plain_environment": {
+    "JULIA_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "FT_ROW_CANDIDATE": "1",
+    "FT_ROW_ALLOC": "1",
+    "FT_ORDER_UNBOX": "1",
+    "FT_ROW_ORACLE": "0",
+    "FT_AUDIT_WORK": "0",
+    "FT_PAIR": "1",
+    "FT_PAIR_AUDIT": "0",
+    "FT_PAIR_CAPTURE": "0",
+    "FT_LIGHT": "1",
+    "FT_PAIR_SEQUENTIAL": "0",
+    "FT_SPIKE": "1",
+    "FT_SPIKE_AUDIT": "0",
+    "FT_FUSED_BUILD": "1",
+    "FT_BTRAN_EXACT": "1",
+    "FT_BTRAN_SLIM": "1",
+    "FT_BTRAN_ROW_CERT": "0",
+    "OMP_NUM_THREADS": "1",
+    "FT_SUPPORT_WORK": "0",
+    "FT_ADAPT": "1",
+    "FT_L_PROOF_VERSION": "arrays",
+    "FT_ADAPT_AUDIT": "0",
+    "FT_ADAPT_WORK": "0",
+    "FT_PAIR_LAYOUT": "interleaved",
+    "FT_REFACTOR_INTERVAL": "240"
+  },
+  "reusable_audits": {
+    "runtime": {
+      "path": "diagnostics/ft-ftran-history-integrated/results/audit-runtime-240.toml",
+      "sha256": "b9e7cda180d65a236e0b082c98770345a5e1aa310e59f25835bed2da99705e70",
+      "recorded_variant": "candidate",
+      "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 29944,
+      "refactorizations": 130,
+      "objective_bits": "4188858cde18ca3a",
+      "primal_sha256": "495572f0fb38771539f35a9e73a3ab7673c6df809f7925068c41b26e4de35a3d",
+      "factory_counts": [
+        2,
+        130,
+        0
+      ]
+    },
+    "afiro": {
+      "path": "diagnostics/ft-ftran-history-integrated/results/audit-afiro-240.toml",
+      "sha256": "2c9a6d580f18b525b2fa114bcc16aa80d49df751e95063756c7a89a0efef1e4d",
+      "recorded_variant": "candidate",
+      "input_sha256": "28c80012b6e7da7df5d2e1e7220ee26e4f684a34b6958f77b14f0277225d65fd",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 9,
+      "refactorizations": 1,
+      "objective_bits": "c07d0c0cdf864a4e",
+      "primal_sha256": "cab3021a905f7ffb3431f684e4d2839f403e0bc85595f89706a2c2640e11c82a",
+      "factory_counts": [
+        2,
+        1,
+        0
+      ]
+    },
+    "sc50a": {
+      "path": "diagnostics/ft-ftran-history-integrated/results/audit-sc50a-240.toml",
+      "sha256": "40f5a84fdc07995ff805eb3368c71e03429dc5b476c3aafd1c431ab6a198fb16",
+      "recorded_variant": "candidate",
+      "input_sha256": "c4571004af37a0c7d49099f8fcc513885401784d32f712bf44e014e40348c521",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 33,
+      "refactorizations": 1,
+      "objective_bits": "c05024ce1001cdb7",
+      "primal_sha256": "91d5ead10c54b7b3b93e80e4161bfe262beacc799ac41fbc2e5bcfbb529118e4",
+      "factory_counts": [
+        2,
+        1,
+        0
+      ]
+    }
+  },
+  "evidence": {
+    "final-verification.json": {
+      "path": "diagnostics/ft-ftran-history-integrated/results/final-verification.json",
+      "sha256": "b087ca270fd7b2f360d78180476f06a8babf1e8bdcf8d6a0e210048e1417c21a"
+    },
+    "interpretation.md": {
+      "path": "diagnostics/ft-ftran-history-integrated/results/interpretation.md",
+      "sha256": "636b728d6985626d7c96355870d3ea867c79672c13bcf2c49f6199dcc4032764"
+    },
+    "kernel-check.log": {
+      "path": "diagnostics/ft-ftran-history-integrated/results/kernel-check.log",
+      "sha256": "85c01509420d5b69412ce3c11b90800f32708b8e58924a89cb3e8368951cf295"
+    },
+    "stored-pair-check.toml": {
+      "path": "diagnostics/ft-ftran-history-integrated/results/stored-pair-check.toml",
+      "sha256": "50f83084b3cb43281777fbff84d89bd80b6b427ee9d67bb3064edb88380d6f1b"
+    },
+    "stored-pair-check.log": {
+      "path": "diagnostics/ft-ftran-history-integrated/results/stored-pair-check.log",
+      "sha256": "3babe8174955ba5bccd803bf5356b86ee2a31a151605419109f178cf7cfa8254"
+    },
+    "benchmark": {
+      "path": "diagnostics/ft-ftran-history-240/results/summary.json",
+      "sha256": "0ea68e29da0d94ac7582134994ef95a7fa4d70f54b158a5d6af9fa0dec97d3c3"
+    },
+    "ft240_measurement": {
+      "path": "diagnostics/ft-ftran-history-240/results/interpretation.md",
+      "sha256": "958b4c73758457b2adb3e686fce6bfe2658358c7dcf6940bb28ca6f790a1128f"
+    },
+    "ft640_measurement": {
+      "path": "diagnostics/ft-night-screen/results/interpretation.md",
+      "sha256": "7c60a8232addacd8d0c52936185cd305c5fec936da308a6f70b9a2601f27ef29"
+    },
+    "designator": {
+      "path": "diagnostics/ft-ftran-history-integrated/verify-and-designate.py",
+      "sha256": "658429f61f0a6af170cfb2bd9067f4121588aeb5e9b74cc2f0821ae622544fe6"
+    }
+  },
+  "last_comparison": {
+    "scope": "two reversed FT/240 pairs per model, audited grouped FTRAN kernel",
+    "whole_solve_timing_run": true,
+    "runtime_pairs": [
+      {
+        "single": {
+          "reference": 11.415608973,
+          "candidate": 10.585616372,
+          "percent": -7.270681774078658
+        },
+        "paired": {
+          "reference": 9.597013873,
+          "candidate": 9.696721886,
+          "percent": 1.0389483053735882
+        },
+        "ftran": {
+          "reference": 21.012622846,
+          "candidate": 20.282338258,
+          "percent": -3.475456602215743
+        },
+        "solve": {
+          "reference": 109.621414854,
+          "candidate": 109.263133307,
+          "percent": -0.326835361026101
+        }
+      },
+      {
+        "single": {
+          "reference": 11.44533921,
+          "candidate": 10.839244551,
+          "percent": -5.295558723768046
+        },
+        "paired": {
+          "reference": 9.711351026,
+          "candidate": 9.342666623,
+          "percent": -3.796427520876655
+        },
+        "ftran": {
+          "reference": 21.156690236,
+          "candidate": 20.181911174,
+          "percent": -4.607427017772969
+        },
+        "solve": {
+          "reference": 109.77684581,
+          "candidate": 108.471392992,
+          "percent": -1.1891877639292447
+        }
+      }
+    ],
+    "evidence": {
+      "path": "diagnostics/ft-ftran-history-240/results/summary.json",
+      "sha256": "0ea68e29da0d94ac7582134994ef95a7fa4d70f54b158a5d6af9fa0dec97d3c3"
+    }
+  },
+  "audit_reuse_policy": "Reuse the pinned candidate audits as reference after verifying source/artifact hashes, input and numerical/solver settings. Do not repeat unchanged reference audits by default. Run fresh timed reference/candidate processes in reversed pairs for new measurements.",
+  "scope": "Isolated Float64 direct FT / native240 default and native640 verified / dual steepest_edge / legacy / presolve / scaling auto.",
+  "production_integration": false,
+  "new_numerical_runs": 5,
+  "previous_prototype": {
+    "path": "diagnostics/ft-ftran-history-integrated/reproduce/reference.json",
+    "sha256": "d7d882be87975fa679f53dff7f068d8f3c878637aff9794e22e609cb7facafef"
+  },
+  "previous_whole_solve_comparison": {
+    "scope": "fused FT BTRAN capture and history permutation",
+    "instrumented_btran_percent": [
+      -5.463248894549766,
+      -4.911803251158997
+    ],
+    "whole_solve_timing_run": true,
+    "plain_integrated_pairs": [
+      {
+        "pair": 1,
+        "order": "R-C",
+        "reference_seconds": 98.297376033,
+        "candidate_seconds": 99.803931298,
+        "change_percent": 1.5326505404317237
+      },
+      {
+        "pair": 2,
+        "order": "C-R",
+        "reference_seconds": 96.32273328,
+        "candidate_seconds": 97.418479311,
+        "change_percent": 1.1375778008861026
+      }
+    ]
+  },
+  "runtime_interval_audits": {
+    "640": {
+      "path": "diagnostics/ft-ftran-history-integrated/results/audit-runtime-640.toml",
+      "sha256": "f2594d32a0643683f44ad6928a44f310a43de7fdda4a969bdaa0a0f5877a93f6",
+      "recorded_variant": "candidate",
+      "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 640, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "640"
+      },
+      "iterations": 32728,
+      "refactorizations": 54,
+      "objective_bits": "4188858cde18ca3c",
+      "primal_sha256": "bc60dc66d3f462b8240bf6dc45631eb73785f35128d1b142ad9257d730459c79",
+      "factory_counts": [
+        2,
+        54,
+        0
+      ]
+    }
+  },
+  "previous_comparison": {
+    "scope": "fixed FT/640 BTRAN inputs, integrated grouped history",
+    "plain_frozen_pairs": [
+      {
+        "mode": "warm",
+        "pair": 1,
+        "reference_seconds": 1.880748309,
+        "candidate_seconds": 1.783149505,
+        "delta_percent": -5.1893601888651215,
+        "allocations": [
+          21,
+          21
+        ],
+        "bytes": [
+          336,
+          336
+        ]
+      },
+      {
+        "mode": "warm",
+        "pair": 2,
+        "reference_seconds": 1.806076163,
+        "candidate_seconds": 1.768278453,
+        "delta_percent": -2.092808197923157,
+        "allocations": [
+          21,
+          21
+        ],
+        "bytes": [
+          336,
+          336
+        ]
+      },
+      {
+        "mode": "recorded",
+        "pair": 1,
+        "reference_seconds": 2.053829813,
+        "candidate_seconds": 1.9196260090000001,
+        "delta_percent": -6.534319598953065,
+        "allocations": [
+          21,
+          21
+        ],
+        "bytes": [
+          336,
+          336
+        ]
+      },
+      {
+        "mode": "recorded",
+        "pair": 2,
+        "reference_seconds": 2.00365506,
+        "candidate_seconds": 1.95386054,
+        "delta_percent": -2.4851842512253475,
+        "allocations": [
+          21,
+          21
+        ],
+        "bytes": [
+          336,
+          336
+        ]
+      }
+    ],
+    "whole_solve_timing_run": false,
+    "plain_640_validation_seconds": 121.510447989
+  }
+}

@@ -1,0 +1,1 @@
+Profile originalSparse finished exit0 exact trajectory. Unit12.796655s, U arithmetic3.60886s, support discoveryU/L0.86954/0.83719s, permutation+support1.27165s, history+support0.79733s, Lindex0.04823s. Native reference profile next, no source optimizer yet. Hypotheses: recycle L CSR storage/no cursor allocation for memory; reduce per-call mark and mapping cost for CPU.

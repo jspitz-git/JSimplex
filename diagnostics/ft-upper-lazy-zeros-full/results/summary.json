@@ -1,0 +1,130 @@
+{
+  "complete": true,
+  "cpu": 2,
+  "checks": {
+    "medium": {
+      "iterations": 2400,
+      "refactorizations": 10,
+      "evidence_sha256": "0fb505cc5e528dca5aeefd3e78e7f6bd957669cd2f70f23f79ff4cac4d307fd0",
+      "status": "ITERATION_LIMIT",
+      "stats": {
+        "reached": 20323,
+        "installed": true,
+        "counted": true,
+        "calls": 2371
+      }
+    },
+    "runtime": {
+      "iterations": 31565,
+      "refactorizations": 53,
+      "evidence_sha256": "4103b1ca7c3f4f01a69b96125e4f169c7827098bdb2c3b134bb680a55e7e9759",
+      "status": "OPTIMAL",
+      "stats": {
+        "reached": 224599,
+        "installed": true,
+        "counted": true,
+        "calls": 19946
+      }
+    }
+  },
+  "pairs": [
+    {
+      "order": [
+        "reference",
+        "lazy"
+      ],
+      "runs": {
+        "reference": {
+          "status": "OPTIMAL",
+          "iterations": 172925,
+          "refactorizations": 744,
+          "seconds": 4849.755882898,
+          "gc_seconds": 221.295291316,
+          "allocations": 2200876206,
+          "allocated_bytes": 349619222048,
+          "peak_rss_bytes": 3939135488,
+          "warmup_seconds": 28.281154416,
+          "compile_seconds": 0.0162554,
+          "original_certificate_last": true,
+          "objective_bits": "41755a2cfa530f80",
+          "primal_sha256": "7359ff508572f28cd4c002e6d5623e94e6f807c2bf9e83c58be42dea434a8ebe",
+          "report_sha256": "351486ef2bfca3cb10f7728ce5c5c3e669f15a987cab6b38407db70b71f2c6b0",
+          "started": 1796722922.8466165,
+          "ended": 1796727840.2921228,
+          "trace_records": 2883
+        },
+        "lazy": {
+          "status": "OPTIMAL",
+          "iterations": 172925,
+          "refactorizations": 744,
+          "seconds": 4755.102638371,
+          "gc_seconds": 217.809467795,
+          "allocations": 2200876206,
+          "allocated_bytes": 349618878368,
+          "peak_rss_bytes": 3996565504,
+          "warmup_seconds": 28.165762827,
+          "compile_seconds": 0.0111019,
+          "original_certificate_last": true,
+          "objective_bits": "41755a2cfa530f80",
+          "primal_sha256": "7359ff508572f28cd4c002e6d5623e94e6f807c2bf9e83c58be42dea434a8ebe",
+          "report_sha256": "b993b4da867850e5ee56ba7fd2bda64399cad1e63f683ab1eaf2d6dd30964d2e",
+          "started": 1796727840.416744,
+          "ended": 1796732665.8523798,
+          "trace_records": 2883
+        }
+      },
+      "delta_s": -94.65324452700042,
+      "delta_pct": -1.9517115255384687,
+      "gap_s": 0.12462115287780762
+    },
+    {
+      "order": [
+        "lazy",
+        "reference"
+      ],
+      "runs": {
+        "lazy": {
+          "status": "OPTIMAL",
+          "iterations": 172925,
+          "refactorizations": 744,
+          "seconds": 4801.531593728,
+          "gc_seconds": 218.558621024,
+          "allocations": 2200876206,
+          "allocated_bytes": 349618757584,
+          "peak_rss_bytes": 3947241472,
+          "warmup_seconds": 28.203955995,
+          "compile_seconds": 0.0131254,
+          "original_certificate_last": true,
+          "objective_bits": "41755a2cfa530f80",
+          "primal_sha256": "7359ff508572f28cd4c002e6d5623e94e6f807c2bf9e83c58be42dea434a8ebe",
+          "report_sha256": "66524c6d3583c9d606dc2c7f0f17fe01ccac211d5a9e1874601a203e1b42c751",
+          "started": 1796732665.969464,
+          "ended": 1796737537.424699,
+          "trace_records": 2883
+        },
+        "reference": {
+          "status": "OPTIMAL",
+          "iterations": 172925,
+          "refactorizations": 744,
+          "seconds": 4914.16660238,
+          "gc_seconds": 222.467858072,
+          "allocations": 2200876208,
+          "allocated_bytes": 349619067600,
+          "peak_rss_bytes": 4060700672,
+          "warmup_seconds": 28.25642037,
+          "compile_seconds": 0.013754901,
+          "original_certificate_last": true,
+          "objective_bits": "41755a2cfa530f80",
+          "primal_sha256": "7359ff508572f28cd4c002e6d5623e94e6f807c2bf9e83c58be42dea434a8ebe",
+          "report_sha256": "43961f439c7b641b1819cdbc8e63ab8b063b3b45a62c9042f3af2554505b9371",
+          "started": 1796737537.5248268,
+          "ended": 1796742521.0486095,
+          "trace_records": 2883
+        }
+      },
+      "delta_s": -112.63500865199967,
+      "delta_pct": -2.2920470095061263,
+      "gap_s": 0.1001276969909668
+    }
+  ]
+}

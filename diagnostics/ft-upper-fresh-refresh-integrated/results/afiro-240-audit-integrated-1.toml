@@ -1,0 +1,526 @@
+basis_update = "forrest_tomlin"
+repeat = 1
+arm = "prototype"
+sampled_states_sha256 = "0b63300ce98c17c83325eba9c3eb57bf58fc7421b35b6174465df7803eea9ef2"
+events_sha256 = "cf25e9a815f4f16f126df70042eae671f6533fce2e9f2cddcd9d8f3b1f338eaf"
+light_handoff = true
+julia_threads = 1
+implementation = "adaptive-FTRAN-on-latest-directFT"
+original_primal_feasible = true
+original_certificate_true_calls = 1
+original_certificate_last = true
+numerical_options = "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)"
+blas_threads = 1
+mode = "audit"
+allocated_bytes = 2452739592
+factory_counts = [2, 1, 0]
+production_edits = false
+iterations = 9
+blas = "LBTConfig([ILP64] libopenblas64_.so)"
+oracle_active = true
+btran_overlay_loaded = true
+warmup_seconds = 20.997248414
+objective_bits = "c07d0c0cdf864a4e"
+actual_factor_type = "Main.ChainFT.Factor{Float64, JSimplex.TrialLowerBackend}"
+fallback_rows = 0
+lower_proof_version = "arrays"
+problem = "afiro"
+oracle_reads = 3
+gc_seconds = 0.281208621
+recompile_seconds = 0.0
+backend_fallbacks = 0
+kernel_lineage = "kernel"
+order_unboxed = true
+primal_sha256 = "cab3021a905f7ffb3431f684e4d2839f403e0bc85595f89706a2c2640e11c82a"
+objective = -464.75314285714273
+input_sha256 = "28c80012b6e7da7df5d2e1e7220ee26e4f684a34b6958f77b14f0277225d65fd"
+allocations = 41268846
+refactorizations = 1
+mode_failures = 0
+seconds = 11.073765025
+compile_seconds = 11.070753225
+peak_rss_bytes = 0x92767000
+original_certificate_calls = 1
+architecture = "aarch64"
+variant = "candidate"
+prototype_sources_loaded = true
+julia = "1.13.0"
+guard_counts = [9, 0, 9, 0]
+cache_exact_build = true
+timed_audit = true
+status = "OPTIMAL"
+spike_retention = true
+message = "optimal solution found"
+slim_overlay_loaded = true
+guard_results_sha256 = "709023cbe9fbee623784013b2aacfcc119f1488a6eda30bcafbf1766ceec25e1"
+
+[unit_btran_oracle]
+checked = 9
+oracle_numeric_capacity_bytes = 912
+max_one_context_owned_bytes = 0
+
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 27
+    owned_capacity_bytes = 0
+    context_reachable_bytes = 0
+    holds_current_lower = true
+    has_context = false
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 27
+    owned_capacity_bytes = 0
+    context_reachable_bytes = 0
+    holds_current_lower = true
+    has_context = false
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "end"
+    dimension = 27
+    owned_capacity_bytes = 0
+    context_reachable_bytes = 0
+    holds_current_lower = true
+    has_context = false
+    has_lower_index = false
+
+    [unit_btran_oracle.oracle_work_excluded_from_route_counts]
+    unit_work_initialization_entries = 0
+    lower_columns_scanned = 171
+    native_upper_terms = 99
+    lower_copy_and_scale_entries = 342
+    upper_column_divisions = 171
+    history_operations_scanned = 20
+    native_lower_terms = 0
+    upper_short_suffix = 0
+    history_permutation_entries = 171
+
+    [unit_btran_oracle.counts]
+    compared_vector_entries = 1026
+    unit_btran_exact = 9
+
+[[cache_memory_samples]]
+kind = "build"
+dimension = 19
+value_payload_capacity_bytes = 152
+cache_julia_reachable_bytes = 1336
+age = 0
+valid = true
+capacity_items = 19
+live_items = 19
+id_incidence_julia_reachable_bytes = 1104
+[[cache_memory_samples]]
+kind = "update"
+dimension = 19
+value_payload_capacity_bytes = 240
+cache_julia_reachable_bytes = 1424
+age = 1
+valid = true
+capacity_items = 30
+live_items = 22
+id_incidence_julia_reachable_bytes = 1192
+[[cache_memory_samples]]
+kind = "build"
+dimension = 27
+value_payload_capacity_bytes = 216
+cache_julia_reachable_bytes = 1848
+age = 0
+valid = true
+capacity_items = 27
+live_items = 27
+id_incidence_julia_reachable_bytes = 1552
+[[cache_memory_samples]]
+kind = "build"
+dimension = 27
+value_payload_capacity_bytes = 400
+cache_julia_reachable_bytes = 2032
+age = 0
+valid = true
+capacity_items = 50
+live_items = 50
+id_incidence_julia_reachable_bytes = 1736
+[[cache_memory_samples]]
+kind = "end"
+dimension = 27
+value_payload_capacity_bytes = 400
+cache_julia_reachable_bytes = 2032
+age = 0
+valid = true
+capacity_items = 50
+live_items = 50
+id_incidence_julia_reachable_bytes = 1736
+
+[fresh_upper]
+redo = 0
+enabled = true
+uses = 0
+counted = true
+builds = 0
+audits = 0
+
+[joint_work]
+quality_full_fallbacks = 7
+captures = 9
+quality_oracle_checks = 7
+multiplier_bound = 2
+full_quality_fallback_entries = 198
+quality_entries = 198
+capture_values = 171
+attempts = 9
+native_updates = 2
+quality_checks = 7
+
+[support_refresh]
+native_commits = 0
+suffix_columns = 0
+enabled = true
+exact_commits = 0
+rejected = 0
+checks = 0
+audited = true
+calls = 0
+audits = 0
+
+[paired_rhs_layout]
+audit_calls = 9
+audit_fallbacks = 0
+simd = false
+interleaved = true
+observed_payload_max_bytes = 608
+live_payload_bytes = 608
+
+[ast_body_checks]
+original_certificate_body = true
+prototype_pinned_unchanged = true
+
+[paired_ftran]
+samples = []
+plain_numeric_scratch_bytes = 304
+enabled = true
+live_states = 1
+oracle = true
+
+    [paired_ftran.counts]
+    protected_spikes = 2
+    pairs_computed = 9
+    pairs_consumed = 9
+    oracle_equal = 9
+
+[lazy_zeros_live]
+reached = 0
+installed = true
+counted = true
+calls = 0
+
+[invalidations]
+
+[btran]
+enabled = true
+audit_oracle_factors = 1
+audit = true
+
+    [btran.source_checks]
+    native_commit_prefix_tail_inverse = true
+    original_capture_body = true
+    root_original_native_fallback_inverse = true
+    original_admission_inverse = true
+
+    [btran.counts]
+    native_pivot_additions = 3
+    certificate_divisions = 5
+    oracle_initializations = 1
+    oracle_reuse_equal = 7
+    admission_attempts = 9
+    quality_accepted = 7
+    oracle_update_equal = 9
+    oracle_canonical_checks = 1
+    reason_multiplier_bound = 2
+    union_columns = 5
+    reason_accepted = 7
+    mark_clear_elements = 7
+    certificate_additions = 1
+    captured_elements = 171
+    union_incidence_entries = 17
+    certificate_coefficient_reads = 9
+    captures = 9
+
+[spike_source_checks]
+rotation_inverse = true
+lookup_and_reconstruction_original = true
+saved_root_body = true
+all_original_guard_prefix = true
+root_inverse = true
+native_inverse = true
+copy_observer_original_body = true
+
+[lower_proof_source_checks]
+original_L_validation_loop_byteexact = true
+
+[memory]
+dimension = 27
+incidence_julia_reachable_bytes = 1736
+factor_julia_reachable_bytes = 15224
+
+[btran_memory]
+joint_reachable_bytes = 2024
+affected_capacity_bytes = 0
+support_capacity_bytes = 0
+joint_capacity_bytes = 1512
+joint_logical_payload_bytes = 1512
+
+[adaptive_ftran]
+enabled = true
+plain_numeric_scratch_bytes = 0
+density_threshold = "1/5 performance only"
+proofs_hold_only_weak_lower = true
+audit = true
+work_instrumented = true
+audit_scratch_bytes = 736
+proof_contexts_alive = 2
+
+    [adaptive_ftran.stage_counts]
+    upper_terms = 286
+    lower_skipped_columns = 203
+    upper_skipped_columns = 134
+
+    [adaptive_ftran.counts]
+    upper_exact_rhs = 35
+    lower_proof_builds = 3
+    lower_pair_calls = 9
+    lower_single_calls = 8
+    upper_single_calls = 17
+    lower_proof_entries = 73
+    upper_sparse_rhs = 8
+    lower_exact_rhs = 26
+    upper_pair_calls = 9
+    lower_sparse_rhs = 11
+
+    [adaptive_ftran.source_checks]
+    pair_lower_stage_only = true
+    pair_seed_init = true
+    pair_seed_existing_scaling = true
+    pair_upper_stage_only = true
+    finish_dispatch = true
+    pair_dispatch = true
+    single_upper_stage_only = true
+    single_lower_call_only = true
+    finish_seed_during_existing_copy = true
+    pair_upper_seed_existing_copy = true
+    single_history_grouped = true
+
+[pair_source_checks]
+dse_inverse = true
+iteration_inverse = true
+weights_inverse = true
+
+[diagonal_signs]
+rebuilds = 0
+reused_buffers = 0
+invalidations = 0
+dirty_refreshes = 0
+uses = 0
+checked_diagonals = 0
+audited = true
+
+[sparse_elimination]
+support_entries = 4
+empty_rows = 0
+support_calls = 2
+prefix_rows = 25
+audited = true
+
+[sparse_route]
+version = "candidate"
+enabled = true
+work_instrumented = true
+
+    [sparse_route.source_checks]
+    prepared_lower_copy_inverse = true
+
+    [sparse_route.counts]
+    unit_work_initialization_entries = 171
+    lower_columns_scanned = 347
+    native_upper_terms = 99
+    lower_copy_and_scale_entries = 694
+    upper_column_divisions = 171
+    history_operations_scanned = 36
+    native_lower_terms = 0
+    upper_short_suffix = 9
+    history_permutation_entries = 347
+
+[grouped_history]
+index_terms_scanned = 8
+peak_group_capacity_bytes = 144
+fallbacks = 0
+enabled = true
+owner_switches = 3
+calls = 43
+original_reads = 84
+group_reads = 57
+
+[reuse_slim]
+enabled = true
+row_certificate = false
+audit = true
+
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 912
+    kind = "pre_refactor"
+    dimension = 27
+    joint_reachable_bytes = 2024
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 1512
+    joint_logical_payload_bytes = 1512
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 912
+    kind = "post_refactor"
+    dimension = 27
+    joint_reachable_bytes = 2024
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 1512
+    joint_logical_payload_bytes = 1512
+
+    [reuse_slim.source_checks]
+    explicit_owned_scratch_input = true
+    original_quality_row_body_saved = true
+    chain_and_fused_builder_inverse = true
+    reference_atomic_refactor_body_saved = true
+    original_admission_and_quality_enclosure_unchanged = true
+    original_certificate_body_saved = true
+
+    [reuse_slim.counts]
+    scratch_reused = 1
+    reused_dimension = 27
+
+[row_source_inverses]
+sized-defer = true
+setter-row = true
+setter-delete = true
+build-stage = true
+build-publish = true
+native-context = true
+setter-insert = true
+root-exception-commit = true
+native-remove = true
+complete-eliminate-inverse = true
+complete-setter-inverse = true
+native-owned-rotation = true
+root-kernel = true
+complete-chain-inverse = true
+setter-overwrite = true
+native-eliminate = true
+owned-construction = true
+complete-root-inverse = true
+root-joint = true
+chain-load = true
+root-context = true
+native-insert = true
+eliminate-setters = true
+owned-field = true
+sized-no-growth = true
+root-result = true
+sized-fill = true
+complete-native-inverse = true
+eliminate-context = true
+main-row-getter = true
+setter-avoid-duplicate-maps = true
+setter-context = true
+native-setter = true
+build-existing-pass = true
+
+[capture_permutation]
+enabled = true
+calls = 9
+entries = 171
+
+[core_options]
+presolve_column_dominance = "false"
+native_pivot_policy = ":default"
+simplex_strategy = ":legacy"
+basis_refactorization = ":native"
+time_limit = "Inf"
+partial_pricing = "false"
+scaling = ":auto"
+presolve_row_sparsification = "false"
+dual_row_adapter = "false"
+zero_tolerance = "1.0e-12"
+primal_tolerance = "1.0e-7"
+iteration_limit = "9223372036854775807"
+pricing = ":steepest_edge"
+log_level = "Debug"
+verbose = "false"
+algorithm = ":dual"
+presolve = "true"
+presolve_column_merging = "false"
+dual_tolerance = "1.0e-7"
+refactorization_interval = "240"
+
+[spike]
+new_retained_numeric_plain_bytes = 0
+enabled = true
+audit = true
+audit_scratch_bytes = 152
+
+    [spike.counts]
+    oracle_borrow_equal = 9
+    borrow_hits = 9
+    borrowed_elements = 171
+
+[fused_source_checks]
+original_canonical_finite_diagonal_predicates = true
+existing_backend_constructor_inverse = true
+original_scaling_helper_and_unit_lower_predicate = true
+cold_factory_and_atomic_refactor_only = true
+
+[order_source_checks]
+complete-eliminate-inverse-order-consumer = true
+transpose-original-branches-preserved = true
+complete-setter-inverse-order-consumer = true
+affected-union-original-inverse = true
+complete-native-inverse-order-consumer = true
+
+[fused_build]
+enabled = true
+audit = true
+new_retained_numeric_bytes = 0
+
+    [[fused_build.samples]]
+    row_value_capacity = 19
+    dimension = 19
+    upper_entries = 19
+    upper_capacity = 19
+    upper_index_capacity = 19
+    row_index_capacity = 19
+    [[fused_build.samples]]
+    row_value_capacity = 27
+    dimension = 27
+    upper_entries = 27
+    upper_capacity = 27
+    upper_index_capacity = 27
+    row_index_capacity = 27
+    [[fused_build.samples]]
+    row_value_capacity = 50
+    dimension = 27
+    upper_entries = 50
+    upper_capacity = 50
+    upper_index_capacity = 50
+    row_index_capacity = 50
+
+    [fused_build.counts]
+    dimensions = 73
+    fused_builds = 3
+    upper_entries = 96
+    scaling_verifications = 3
+    native_factorizations = 3
+    builds = 3
+
+[upper_diagonal_shortcut]
+checked_diagonals = 0
+negative_stores_kept = 0
+positive_stores_omitted = 0
+audited = true
+sparse_calls = 0

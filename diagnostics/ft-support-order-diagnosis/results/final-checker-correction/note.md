@@ -1,0 +1,1 @@
+Initial final-checker AssertionError: it recomputed host coverage using later samples not yet available at each child exit. Numerical processes and both monitors had already exited0; all165locks free. Correct checker to recompute the exact first/last recorded host span. Original checker retained; no source pin/runner/worker/kernel edits or solve retries.

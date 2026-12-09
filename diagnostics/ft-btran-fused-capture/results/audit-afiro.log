@@ -1,0 +1,16 @@
+WARNING: Detected access to binding `Main.ChainFT` in a world prior to its definition world.
+  Julia 1.12 has introduced more strict world age semantics for global bindings.
+  !!! This code may malfunction under Revise.
+  !!! This code will error in future versions of Julia.
+Hint: Add an appropriate `invokelatest` around the access to this binding.
+To make this warning an error, and hence obtain a stack trace, use `julia --depwarn=error`.
+WARNING: Detected access to binding `ChainFT.ENABLED` in a world prior to its definition world.
+  Julia 1.12 has introduced more strict world age semantics for global bindings.
+  !!! This code may malfunction under Revise.
+  !!! This code will error in future versions of Julia.
+Hint: Add an appropriate `invokelatest` around the access to this binding.
+To make this warning an error, and hence obtain a stack trace, use `julia --depwarn=error`.
+START candidate audit afiro repeat=0
+FINISHED candidate OPTIMAL iter=9 seconds=11.570356857
+┌ Warning: Assignment to `ex` in soft scope is ambiguous because a global variable by the same name exists: `ex` will be treated as a new local. Disambiguate by using `local ex` to suppress this warning or `global ex` to assign to the existing global variable.
+└ @ ~/JSimplex.jl/diagnostics/ft-pair-layout-integrated/kernel/trace.jl:46

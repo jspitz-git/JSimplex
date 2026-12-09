@@ -1,0 +1,11 @@
+# Sparse BTRAN overhead diagnosis and isolated optimization
+
+User-approved followup: explain failure of stored-state gain to materially improve whole runtime, then reduce support management/L-index rebuild/allocation overhead without changing any safeguards/tolerances/numerical trajectory. No production edits/integration/commit/push.
+
+Same owned historical latest directFT kernel/snapshot/inputs as ft-support-full-solve. Float64 dual/steepest_edge/native240/legacy,presolve/scalingauto,extra row/column switches false,1Julia/BLAS,Inf/maxInt,relaxtrue. All numerical children inherit all suite lock FD, sequential, markers/no retry/no timeout.
+
+First profile exact old SparseRoute over full actual runtime trajectory: stage clocks only diagnostic, full recorded trace/guards/states/endpoints against delivered audit. Work/oracles disabled for profile kernels to expose actual support costs. Instrumentation inverse removes exactly all added clock annotations. Native guards/certification unchanged, no new algorithm before evidence. Profile timings cannot be benchmark speedups.
+
+Then isolated candidate, targeted RED/GREEN buffer ownership/alias/rounding/nonfinite/stale metadata/capacity tests plus saved14states and sequential basis replacements. Actual native replay every unit BTRAN and original native update oracles in full audits; exact recorded trajectory and finals against prior. Only after successful checks, two reversed whole-solve pairs against previous SparseRoute (both enabled, sole change optimized management), fresh processes R1C1C2R2, all maintenance/initialization/fallback/GCcompile/memory included. Warmup afirofull+input100 outside; MPS read outside; whole JS.solve inside. Plain no clocks/oracles/Trace/work/snapshots, common symmetric factory/certificate observation retained.
+
+Memory bounded relative to dimensions/current L, readonly L identity released immediately on successful refactor; copies independent; failures atomic. Preserve all old/new numeric/log/proof/report/exception artifacts. Fix harness only after verified exit/locks/archive, never retry nonoptimal automatically. Final Czech interpretation and verification with whole times/resources/stage explanation/work/allocation/retention uncertainty.

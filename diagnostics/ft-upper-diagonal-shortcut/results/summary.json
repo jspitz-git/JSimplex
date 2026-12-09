@@ -1,0 +1,648 @@
+{
+  "complete": true,
+  "cpu": 2,
+  "audit": {
+    "btran": {
+      "calls": 33028,
+      "stages": {
+        "btran": {
+          "calls": 33028,
+          "exclusive_ns": 120597180,
+          "inclusive_ns": 18837126366,
+          "work": 0
+        },
+        "upper_transpose": {
+          "calls": 33028,
+          "exclusive_ns": 7558571581,
+          "inclusive_ns": 11095701226,
+          "work": 0
+        },
+        "history_btran": {
+          "calls": 33028,
+          "exclusive_ns": 1666657633,
+          "inclusive_ns": 1666657633,
+          "work": 1601192697
+        },
+        "bt_lower": {
+          "calls": 33028,
+          "exclusive_ns": 2700975357,
+          "inclusive_ns": 2700975357,
+          "work": 0
+        },
+        "bt_rhs": {
+          "calls": 33028,
+          "exclusive_ns": 233688194,
+          "inclusive_ns": 233688194,
+          "work": 0
+        },
+        "bt_upper_index": {
+          "calls": 33028,
+          "exclusive_ns": 2009747180,
+          "inclusive_ns": 2009747180,
+          "work": 0
+        },
+        "bt_upper_graph": {
+          "calls": 28543,
+          "exclusive_ns": 1527382465,
+          "inclusive_ns": 1527382465,
+          "work": 539439384
+        },
+        "bt_history_sync": {
+          "calls": 33028,
+          "exclusive_ns": 219889556,
+          "inclusive_ns": 219889556,
+          "work": 0
+        },
+        "bt_history_order": {
+          "calls": 34526,
+          "exclusive_ns": 843306409,
+          "inclusive_ns": 843306409,
+          "work": 0
+        },
+        "bt_history_groups": {
+          "calls": 33028,
+          "exclusive_ns": 23281894,
+          "inclusive_ns": 23281894,
+          "work": 0
+        },
+        "bt_lower_prepare": {
+          "calls": 101158,
+          "exclusive_ns": 519460699,
+          "inclusive_ns": 519460699,
+          "work": 0
+        },
+        "bt_lower_graph": {
+          "calls": 27926,
+          "exclusive_ns": 488691662,
+          "inclusive_ns": 2188165084,
+          "work": 0
+        },
+        "bt_output": {
+          "calls": 33028,
+          "exclusive_ns": 924876556,
+          "inclusive_ns": 924876556,
+          "work": 0
+        }
+      },
+      "seconds": {
+        "upper": 9.085954046,
+        "history": 1.666657633,
+        "lower": 2.700975357,
+        "setup_upper": 2.243435374,
+        "setup_history": 1.086477859,
+        "setup_lower": 1.933028917,
+        "remaining": 0.12059718,
+        "btran": 18.837126366
+      },
+      "ms_per_btran": {
+        "upper": 0.2750985238585442,
+        "history": 0.05046196054862541,
+        "lower": 0.08177835039966089,
+        "setup_upper": 0.06792525657018288,
+        "setup_history": 0.03289566001574422,
+        "setup_lower": 0.058526974597311376,
+        "remaining": 0.00365136187477292,
+        "btran": 0.570338087864842
+      }
+    },
+    "seconds": 107.90775202,
+    "iterations": 31565,
+    "refactorizations": 53,
+    "original_certificate_last": true,
+    "shortcut": {
+      "enabled": true,
+      "checked_diagonals": 642570095,
+      "negative_stores_kept": 521256739,
+      "positive_stores_omitted": 115954648,
+      "audited": true,
+      "sparse_calls": 28642
+    },
+    "allocations": 192660070,
+    "allocated_bytes": 11923084400,
+    "peak_rss_bytes": 2941001728
+  },
+  "pairs": [
+    {
+      "order": [
+        "reference",
+        "shortcut"
+      ],
+      "runs": {
+        "reference": {
+          "btran": {
+            "calls": 173774,
+            "stages": {
+              "btran": {
+                "calls": 173774,
+                "exclusive_ns": 2211998919,
+                "inclusive_ns": 1426294237402,
+                "work": 0
+              },
+              "upper_transpose": {
+                "calls": 173774,
+                "exclusive_ns": 733889544730,
+                "inclusive_ns": 1165465065774,
+                "work": 0
+              },
+              "history_btran": {
+                "calls": 173774,
+                "exclusive_ns": 817592569,
+                "inclusive_ns": 817592569,
+                "work": 531357776
+              },
+              "bt_lower": {
+                "calls": 173774,
+                "exclusive_ns": 54481187881,
+                "inclusive_ns": 54481187881,
+                "work": 0
+              },
+              "bt_rhs": {
+                "calls": 173774,
+                "exclusive_ns": 14782463055,
+                "inclusive_ns": 14782463055,
+                "work": 0
+              },
+              "bt_upper_index": {
+                "calls": 173774,
+                "exclusive_ns": 429374491596,
+                "inclusive_ns": 429374491596,
+                "work": 0
+              },
+              "bt_upper_graph": {
+                "calls": 167279,
+                "exclusive_ns": 2201029448,
+                "inclusive_ns": 2201029448,
+                "work": 44464910
+              },
+              "bt_history_sync": {
+                "calls": 173774,
+                "exclusive_ns": 13168203937,
+                "inclusive_ns": 13168203937,
+                "work": 0
+              },
+              "bt_history_order": {
+                "calls": 174623,
+                "exclusive_ns": 65086883684,
+                "inclusive_ns": 65086883684,
+                "work": 0
+              },
+              "bt_history_groups": {
+                "calls": 173774,
+                "exclusive_ns": 397379083,
+                "inclusive_ns": 397379083,
+                "work": 0
+              },
+              "bt_lower_prepare": {
+                "calls": 508092,
+                "exclusive_ns": 30593984682,
+                "inclusive_ns": 30593984682,
+                "work": 0
+              },
+              "bt_lower_graph": {
+                "calls": 167039,
+                "exclusive_ns": 1766556756,
+                "inclusive_ns": 1766556756,
+                "work": 0
+              },
+              "bt_output": {
+                "calls": 173774,
+                "exclusive_ns": 77522921062,
+                "inclusive_ns": 77522921062,
+                "work": 0
+              }
+            },
+            "seconds": {
+              "upper": 736.090574178,
+              "history": 0.817592569,
+              "lower": 54.481187881,
+              "setup_upper": 444.156954651,
+              "setup_history": 78.652466704,
+              "setup_lower": 109.8834625,
+              "remaining": 2.211998919,
+              "btran": 1426.294237402
+            },
+            "ms_per_btran": {
+              "upper": 4.235907409497393,
+              "history": 0.004704918854374072,
+              "lower": 0.3135174875470439,
+              "setup_upper": 2.555945968044702,
+              "setup_history": 0.45261354807968973,
+              "setup_lower": 0.6323354615765304,
+              "remaining": 0.012729170756269637,
+              "btran": 8.207753964356002
+            }
+          },
+          "seconds": 5893.109979395,
+          "iterations": 172925,
+          "refactorizations": 744,
+          "original_certificate_last": true,
+          "shortcut": {
+            "enabled": false,
+            "checked_diagonals": 0,
+            "negative_stores_kept": 0,
+            "positive_stores_omitted": 0,
+            "audited": false,
+            "sparse_calls": 0
+          },
+          "allocations": 2200471475,
+          "allocated_bytes": 349604218720,
+          "peak_rss_bytes": 4096876544,
+          "sha256": "65bae78e0f7643784a1489f7a68150829da5073a64a697565e4042e783b51698"
+        },
+        "shortcut": {
+          "btran": {
+            "calls": 173774,
+            "stages": {
+              "btran": {
+                "calls": 173774,
+                "exclusive_ns": 1895501485,
+                "inclusive_ns": 1291532182199,
+                "work": 0
+              },
+              "upper_transpose": {
+                "calls": 173774,
+                "exclusive_ns": 641229680258,
+                "inclusive_ns": 1036858618387,
+                "work": 0
+              },
+              "history_btran": {
+                "calls": 173774,
+                "exclusive_ns": 763033285,
+                "inclusive_ns": 763033285,
+                "work": 531357776
+              },
+              "bt_lower": {
+                "calls": 173774,
+                "exclusive_ns": 52753068233,
+                "inclusive_ns": 52753068233,
+                "work": 0
+              },
+              "bt_rhs": {
+                "calls": 173774,
+                "exclusive_ns": 14551357346,
+                "inclusive_ns": 14551357346,
+                "work": 0
+              },
+              "bt_upper_index": {
+                "calls": 173774,
+                "exclusive_ns": 393677571718,
+                "inclusive_ns": 393677571718,
+                "work": 0
+              },
+              "bt_upper_graph": {
+                "calls": 167279,
+                "exclusive_ns": 1951366411,
+                "inclusive_ns": 1951366411,
+                "work": 44464910
+              },
+              "bt_history_sync": {
+                "calls": 173774,
+                "exclusive_ns": 12910788037,
+                "inclusive_ns": 12910788037,
+                "work": 0
+              },
+              "bt_history_order": {
+                "calls": 174623,
+                "exclusive_ns": 64375932475,
+                "inclusive_ns": 64375932475,
+                "work": 0
+              },
+              "bt_history_groups": {
+                "calls": 173774,
+                "exclusive_ns": 302326297,
+                "inclusive_ns": 302326297,
+                "work": 0
+              },
+              "bt_lower_prepare": {
+                "calls": 508092,
+                "exclusive_ns": 30132753302,
+                "inclusive_ns": 30132753302,
+                "work": 0
+              },
+              "bt_lower_graph": {
+                "calls": 167039,
+                "exclusive_ns": 1547800283,
+                "inclusive_ns": 1547800283,
+                "work": 0
+              },
+              "bt_output": {
+                "calls": 173774,
+                "exclusive_ns": 75441003069,
+                "inclusive_ns": 75441003069,
+                "work": 0
+              }
+            },
+            "seconds": {
+              "upper": 643.181046669,
+              "history": 0.763033285,
+              "lower": 52.753068233,
+              "setup_upper": 408.228929064,
+              "setup_history": 77.589046809,
+              "setup_lower": 107.121556654,
+              "remaining": 1.895501485,
+              "btran": 1291.532182199
+            },
+            "ms_per_btran": {
+              "upper": 3.701250167855951,
+              "history": 0.004390951954837893,
+              "lower": 0.3035728488323915,
+              "setup_upper": 2.34919452313925,
+              "setup_history": 0.44649399109763255,
+              "setup_lower": 0.6164417959763832,
+              "remaining": 0.01090785436831747,
+              "btran": 7.432252133224763
+            }
+          },
+          "seconds": 5435.612492845,
+          "iterations": 172925,
+          "refactorizations": 744,
+          "original_certificate_last": true,
+          "shortcut": {
+            "enabled": true,
+            "checked_diagonals": 0,
+            "negative_stores_kept": 0,
+            "positive_stores_omitted": 0,
+            "audited": false,
+            "sparse_calls": 0
+          },
+          "allocations": 2200471475,
+          "allocated_bytes": 349603147280,
+          "peak_rss_bytes": 4058030080,
+          "sha256": "1ee2144f3ffa34f55b5c410a3835d61a2d85ebdb3e2ea1a64801e0a09f7f5b4e"
+        }
+      },
+      "delta_seconds": {
+        "upper": -92.90952750899999,
+        "history": -0.054559283999999986,
+        "lower": -1.7281196479999963,
+        "setup_upper": -35.92802558699998,
+        "setup_history": -1.0634198950000098,
+        "setup_lower": -2.7619058459999906,
+        "remaining": -0.31649743399999997,
+        "btran": -134.76205520299982
+      },
+      "whole_delta_seconds": -457.49748654999985
+    },
+    {
+      "order": [
+        "shortcut",
+        "reference"
+      ],
+      "runs": {
+        "shortcut": {
+          "btran": {
+            "calls": 173774,
+            "stages": {
+              "btran": {
+                "calls": 173774,
+                "exclusive_ns": 1506775506,
+                "inclusive_ns": 1158450052976,
+                "work": 0
+              },
+              "upper_transpose": {
+                "calls": 173774,
+                "exclusive_ns": 564915374334,
+                "inclusive_ns": 910016728753,
+                "work": 0
+              },
+              "history_btran": {
+                "calls": 173774,
+                "exclusive_ns": 736957194,
+                "inclusive_ns": 736957194,
+                "work": 531357776
+              },
+              "bt_lower": {
+                "calls": 173774,
+                "exclusive_ns": 52752169754,
+                "inclusive_ns": 52752169754,
+                "work": 0
+              },
+              "bt_rhs": {
+                "calls": 173774,
+                "exclusive_ns": 14072778899,
+                "inclusive_ns": 14072778899,
+                "work": 0
+              },
+              "bt_upper_index": {
+                "calls": 173774,
+                "exclusive_ns": 343279976995,
+                "inclusive_ns": 343279976995,
+                "work": 0
+              },
+              "bt_upper_graph": {
+                "calls": 167279,
+                "exclusive_ns": 1821377424,
+                "inclusive_ns": 1821377424,
+                "work": 44464910
+              },
+              "bt_history_sync": {
+                "calls": 173774,
+                "exclusive_ns": 12898485406,
+                "inclusive_ns": 12898485406,
+                "work": 0
+              },
+              "bt_history_order": {
+                "calls": 174623,
+                "exclusive_ns": 62932355879,
+                "inclusive_ns": 62932355879,
+                "work": 0
+              },
+              "bt_history_groups": {
+                "calls": 173774,
+                "exclusive_ns": 255073600,
+                "inclusive_ns": 255073600,
+                "work": 0
+              },
+              "bt_lower_prepare": {
+                "calls": 508092,
+                "exclusive_ns": 29020032619,
+                "inclusive_ns": 29020032619,
+                "work": 0
+              },
+              "bt_lower_graph": {
+                "calls": 167039,
+                "exclusive_ns": 1503353115,
+                "inclusive_ns": 1503353115,
+                "work": 0
+              },
+              "bt_output": {
+                "calls": 173774,
+                "exclusive_ns": 72755342251,
+                "inclusive_ns": 72755342251,
+                "work": 0
+              }
+            },
+            "seconds": {
+              "upper": 566.736751758,
+              "history": 0.736957194,
+              "lower": 52.752169754,
+              "setup_upper": 357.352755894,
+              "setup_history": 76.085914885,
+              "setup_lower": 103.278727985,
+              "remaining": 1.506775506,
+              "btran": 1158.450052976
+            },
+            "ms_per_btran": {
+              "upper": 3.2613437669501764,
+              "history": 0.004240894460621266,
+              "lower": 0.30356767844441634,
+              "setup_upper": 2.0564224561441873,
+              "setup_history": 0.43784406692025274,
+              "setup_lower": 0.594327851030649,
+              "remaining": 0.008670891537284058,
+              "btran": 6.666417605487587
+            }
+          },
+          "seconds": 5100.829656505,
+          "iterations": 172925,
+          "refactorizations": 744,
+          "original_certificate_last": true,
+          "shortcut": {
+            "enabled": true,
+            "checked_diagonals": 0,
+            "negative_stores_kept": 0,
+            "positive_stores_omitted": 0,
+            "audited": false,
+            "sparse_calls": 0
+          },
+          "allocations": 2200471471,
+          "allocated_bytes": 349603033552,
+          "peak_rss_bytes": 3922837504,
+          "sha256": "45b00f5016e8915a175d05783c91aedfb01440d4ec6c246ca4ec9eb208df38fb"
+        },
+        "reference": {
+          "btran": {
+            "calls": 173774,
+            "stages": {
+              "btran": {
+                "calls": 173774,
+                "exclusive_ns": 1627981209,
+                "inclusive_ns": 1188273520075,
+                "work": 0
+              },
+              "upper_transpose": {
+                "calls": 173774,
+                "exclusive_ns": 584565195666,
+                "inclusive_ns": 939063998603,
+                "work": 0
+              },
+              "history_btran": {
+                "calls": 173774,
+                "exclusive_ns": 744405903,
+                "inclusive_ns": 744405903,
+                "work": 531357776
+              },
+              "bt_lower": {
+                "calls": 173774,
+                "exclusive_ns": 51760751157,
+                "inclusive_ns": 51760751157,
+                "work": 0
+              },
+              "bt_rhs": {
+                "calls": 173774,
+                "exclusive_ns": 14133570683,
+                "inclusive_ns": 14133570683,
+                "work": 0
+              },
+              "bt_upper_index": {
+                "calls": 173774,
+                "exclusive_ns": 352571558277,
+                "inclusive_ns": 352571558277,
+                "work": 0
+              },
+              "bt_upper_graph": {
+                "calls": 167279,
+                "exclusive_ns": 1927244660,
+                "inclusive_ns": 1927244660,
+                "work": 44464910
+              },
+              "bt_history_sync": {
+                "calls": 173774,
+                "exclusive_ns": 12494791209,
+                "inclusive_ns": 12494791209,
+                "work": 0
+              },
+              "bt_history_order": {
+                "calls": 174623,
+                "exclusive_ns": 63443363096,
+                "inclusive_ns": 63443363096,
+                "work": 0
+              },
+              "bt_history_groups": {
+                "calls": 173774,
+                "exclusive_ns": 286254597,
+                "inclusive_ns": 286254597,
+                "work": 0
+              },
+              "bt_lower_prepare": {
+                "calls": 508092,
+                "exclusive_ns": 29047652676,
+                "inclusive_ns": 29047652676,
+                "work": 0
+              },
+              "bt_lower_graph": {
+                "calls": 167039,
+                "exclusive_ns": 1545882526,
+                "inclusive_ns": 1545882526,
+                "work": 0
+              },
+              "bt_output": {
+                "calls": 173774,
+                "exclusive_ns": 74124868416,
+                "inclusive_ns": 74124868416,
+                "work": 0
+              }
+            },
+            "seconds": {
+              "upper": 586.492440326,
+              "history": 0.744405903,
+              "lower": 51.760751157,
+              "setup_upper": 366.70512896,
+              "setup_history": 76.224408902,
+              "setup_lower": 104.718403618,
+              "remaining": 1.627981209,
+              "btran": 1188.273520075
+            },
+            "ms_per_btran": {
+              "upper": 3.3750298682541695,
+              "history": 0.00428375880741653,
+              "lower": 0.29786246018967166,
+              "setup_upper": 2.1102416297029474,
+              "setup_history": 0.43864104470173904,
+              "setup_lower": 0.6026126095848631,
+              "remaining": 0.009368381973137524,
+              "btran": 6.838039753213945
+            }
+          },
+          "seconds": 5155.670159357,
+          "iterations": 172925,
+          "refactorizations": 744,
+          "original_certificate_last": true,
+          "shortcut": {
+            "enabled": false,
+            "checked_diagonals": 0,
+            "negative_stores_kept": 0,
+            "positive_stores_omitted": 0,
+            "audited": false,
+            "sparse_calls": 0
+          },
+          "allocations": 2200471475,
+          "allocated_bytes": 349604671920,
+          "peak_rss_bytes": 4133003264,
+          "sha256": "cad3fea49b6290dd3c2c2aba33f1835981803282a902237ce37b73bbeef80a96"
+        }
+      },
+      "delta_seconds": {
+        "upper": -19.755688567999982,
+        "history": -0.007448708999999942,
+        "lower": 0.9914185969999991,
+        "setup_upper": -9.352373066000041,
+        "setup_history": -0.1384940169999993,
+        "setup_lower": -1.4396756329999931,
+        "remaining": -0.121205703,
+        "btran": -29.823467099000027
+      },
+      "whole_delta_seconds": -54.8405028520001
+    }
+  ]
+}

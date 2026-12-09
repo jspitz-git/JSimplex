@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "status": "current_experimental_direct_ft_prototype",
+  "designated_utc": "2026-11-20T19:27:38.628355+00:00",
+  "authorization": "User: Je to sice m\u00e1lo, ale pros\u00edm o integraci do prototypu.",
+  "paths_relative_to": "repository root",
+  "suite": "diagnostics/ft-btran-capture-integrated",
+  "selected_variant": "candidate",
+  "entrypoint": {
+    "path": "diagnostics/ft-btran-capture-integrated/reproduce/worker.jl",
+    "sha256": "15b2896f7bfa3f170b11d5e27815d9f6248a38343a25a4d8cd895f30a4477ff0"
+  },
+  "working_project": "diagnostics/ft-btran-capture-integrated/snapshot",
+  "source_manifests": {
+    "sources.json": {
+      "path": "diagnostics/ft-btran-capture-integrated/sources.json",
+      "sha256": "84d0c83bdd0f42bc877c46f086b075415e7ea8c1604279a06a31085633a40ba7"
+    },
+    "references.json": {
+      "path": "diagnostics/ft-btran-capture-integrated/references.json",
+      "sha256": "3fb83223eac1cab3004e11870764d19a3f90163ffaf851944c7ede549ebd3de5"
+    }
+  },
+  "candidate_definition": [
+    {
+      "path": "diagnostics/ft-btran-capture-integrated/reproduce/adaptive.jl",
+      "sha256": "1468788fb1406c4cfdac6f80dd1afac9ac61095b77760c3de6754777e08ed9cf"
+    },
+    {
+      "path": "diagnostics/ft-btran-capture-integrated/reproduce/stages.jl",
+      "sha256": "114012b124bd0696ef39b77a082d495378ec04c10c468335271ed3e6067d31ad"
+    },
+    {
+      "path": "diagnostics/ft-btran-capture-integrated/reproduce/select-proof.jl",
+      "sha256": "3b9d0b296dd2e085bbf3e7a7f2ef42f99b3a6470f0009b0a39a4a0c29ec290a3"
+    },
+    {
+      "path": "diagnostics/ft-btran-capture-integrated/reproduce/route.jl",
+      "sha256": "bea6dddb4076a8df0b746666d9d8efd0be30ac2ecac699d4269358fe71056401"
+    },
+    {
+      "path": "diagnostics/ft-btran-capture-integrated/reproduce/paired.jl",
+      "sha256": "847b09d2a449fd2d256ef815608822498eda91b0b457126b8a37ec6e395b3e06"
+    },
+    {
+      "path": "diagnostics/ft-btran-capture-integrated/reproduce/install-layout.jl",
+      "sha256": "d35a8b5a676a1ddf110a994d72d34ed72c1a77d97f586201402d1a4df886f32f"
+    },
+    {
+      "path": "diagnostics/ft-btran-capture-integrated/kernel/pair.jl",
+      "sha256": "bac9eb3716a3c5648ca87b36b93549cd271b349782c406966455b441f40a205a"
+    },
+    {
+      "path": "diagnostics/ft-btran-capture-integrated/reproduce/capture-permutation.jl",
+      "sha256": "97e2520675ce31fd3dd86eb39c6268d2f42c24e60623663419743cdad1ac488c"
+    }
+  ],
+  "kernel_directory": "diagnostics/ft-btran-capture-integrated/kernel",
+  "plain_environment": {
+    "JULIA_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "FT_ROW_CANDIDATE": "1",
+    "FT_ROW_ALLOC": "1",
+    "FT_ORDER_UNBOX": "1",
+    "FT_ROW_ORACLE": "0",
+    "FT_AUDIT_WORK": "0",
+    "FT_PAIR": "1",
+    "FT_PAIR_AUDIT": "0",
+    "FT_PAIR_CAPTURE": "0",
+    "FT_LIGHT": "1",
+    "FT_PAIR_SEQUENTIAL": "0",
+    "FT_SPIKE": "1",
+    "FT_SPIKE_AUDIT": "0",
+    "FT_FUSED_BUILD": "1",
+    "FT_BTRAN_EXACT": "1",
+    "FT_BTRAN_SLIM": "1",
+    "FT_BTRAN_ROW_CERT": "0",
+    "OMP_NUM_THREADS": "1",
+    "FT_SUPPORT_WORK": "0",
+    "FT_ADAPT": "1",
+    "FT_L_PROOF_VERSION": "arrays",
+    "FT_ADAPT_AUDIT": "0",
+    "FT_ADAPT_WORK": "0",
+    "FT_PAIR_LAYOUT": "interleaved"
+  },
+  "reusable_audits": {
+    "afiro": {
+      "path": "diagnostics/ft-btran-capture-integrated/results/audit-afiro.toml",
+      "sha256": "badfc055f87617d83e48774c7cd6d69d017758f93cba2c4fc412534cfbb6e740",
+      "recorded_variant": "candidate",
+      "input_sha256": "28c80012b6e7da7df5d2e1e7220ee26e4f684a34b6958f77b14f0277225d65fd",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 9,
+      "refactorizations": 1,
+      "objective_bits": "c07d0c0cdf864a4e",
+      "primal_sha256": "cab3021a905f7ffb3431f684e4d2839f403e0bc85595f89706a2c2640e11c82a",
+      "factory_counts": [
+        2,
+        1,
+        0
+      ]
+    },
+    "sc50a": {
+      "path": "diagnostics/ft-btran-capture-integrated/results/audit-sc50a.toml",
+      "sha256": "dc605a96ef6a961fe590f507597a950d6b9691c586925d788dab834a60c8b478",
+      "recorded_variant": "candidate",
+      "input_sha256": "c4571004af37a0c7d49099f8fcc513885401784d32f712bf44e014e40348c521",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 33,
+      "refactorizations": 1,
+      "objective_bits": "c05024ce1001cdb7",
+      "primal_sha256": "91d5ead10c54b7b3b93e80e4161bfe262beacc799ac41fbc2e5bcfbb529118e4",
+      "factory_counts": [
+        2,
+        1,
+        0
+      ]
+    },
+    "runtime": {
+      "path": "diagnostics/ft-btran-capture-integrated/results/audit-runtime.toml",
+      "sha256": "1456974cc18b8a67c7ef8aa52c9165ffb04a3418c92cb1a3f66cef23fb89a0ca",
+      "recorded_variant": "candidate",
+      "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 29944,
+      "refactorizations": 130,
+      "objective_bits": "4188858cde18ca3a",
+      "primal_sha256": "495572f0fb38771539f35a9e73a3ab7673c6df809f7925068c41b26e4de35a3d",
+      "factory_counts": [
+        2,
+        130,
+        0
+      ]
+    }
+  },
+  "evidence": {
+    "final-verification.json": {
+      "path": "diagnostics/ft-btran-capture-integrated/results/final-verification.json",
+      "sha256": "a4f45d5692e4176914e5b869727ed76f9c4000bc96317f0ef96b67ad00d48639"
+    },
+    "interpretation.md": {
+      "path": "diagnostics/ft-btran-capture-integrated/results/interpretation.md",
+      "sha256": "c1873d342679d0151051f4ad291e8ade0189c8ee5815fb0c8ca64cbf95e63c6e"
+    },
+    "instrumented-capture-comparison": {
+      "path": "diagnostics/ft-btran-fused-capture/results/interpretation.md",
+      "sha256": "4a63598b0f3491479a1fdfc8045a2e146c7b7503e22ad2e654814a984e4bd3c9"
+    },
+    "designator": {
+      "path": "diagnostics/ft-btran-capture-integrated/verify-and-designate.py",
+      "sha256": "2aeb0c30709a02fc37e3185ef9b9bc5c60f07296b7ea263d15b474a10d4d66ae"
+    },
+    "launch-sources": {
+      "path": "diagnostics/ft-btran-capture-integrated/results/launch-sources.json",
+      "sha256": "766efaab1cb1f092700eea9ab18743857e08c1b7b499937c6ad00ee7af5fc407"
+    },
+    "launch-audit": {
+      "path": "diagnostics/ft-btran-capture-integrated/results/launch-audit.py",
+      "sha256": "e9a42fe784ea6f71002b07cdd6bb40456a299215a67af7052dc5e4234ecf94ac"
+    }
+  },
+  "last_comparison": {
+    "scope": "fused FT BTRAN capture and history permutation",
+    "instrumented_btran_percent": [
+      -5.463248894549766,
+      -4.911803251158997
+    ],
+    "whole_solve_timing_run": true,
+    "plain_integrated_pairs": [
+      {
+        "pair": 1,
+        "order": "R-C",
+        "reference_seconds": 98.297376033,
+        "candidate_seconds": 99.803931298,
+        "change_percent": 1.5326505404317237
+      },
+      {
+        "pair": 2,
+        "order": "C-R",
+        "reference_seconds": 96.32273328,
+        "candidate_seconds": 97.418479311,
+        "change_percent": 1.1375778008861026
+      }
+    ]
+  },
+  "audit_reuse_policy": "Reuse the pinned candidate audits as reference after verifying source/artifact hashes, input and numerical/solver settings. Do not repeat unchanged reference audits by default. Run fresh timed reference/candidate processes in reversed pairs for new measurements.",
+  "scope": "Isolated Float64 direct FT / native240 / dual steepest_edge / legacy / presolve / scaling auto; optimized Float32/BigFloat not established.",
+  "production_integration": false,
+  "new_numerical_runs": 3,
+  "previous_prototype": {
+    "path": "diagnostics/ft-btran-capture-integrated/reproduce/reference.json",
+    "sha256": "f19ab4d9961e70fa4921035e52ff64bff938dd431cdd294ced14aae26de2588a"
+  },
+  "previous_whole_solve_comparison": {
+    "reference": "previous adaptive FTRAN with weak immutable L wrapper",
+    "candidate": "same adaptive FTRAN with weak backing-array L proof",
+    "pairs": [
+      {
+        "pair": 1,
+        "order": "R-C",
+        "reference_seconds": 97.541186289,
+        "candidate_seconds": 99.522189811,
+        "change_percent": 2.030940567126782
+      },
+      {
+        "pair": 2,
+        "order": "C-R",
+        "reference_seconds": 98.18670815,
+        "candidate_seconds": 97.619220864,
+        "change_percent": -0.5779675240084936
+      }
+    ],
+    "reference_mean_seconds": 97.8639472195,
+    "candidate_mean_seconds": 98.5707053375,
+    "ratio_of_means_change_percent": 0.7221843570388575,
+    "whole_solve_speedup_demonstrated": false,
+    "windows_group_cpu": [
+      0,
+      12
+    ]
+  }
+}

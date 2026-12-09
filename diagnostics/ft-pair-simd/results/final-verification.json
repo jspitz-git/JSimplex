@@ -1,0 +1,158 @@
+{
+  "passed": true,
+  "architecture": "aarch64",
+  "states": 14,
+  "processes_with_verified_replays": 3,
+  "exact_blocks": 126,
+  "historical_pair_count": 18517,
+  "overlap": {
+    "L": {
+      "columns_neither_x_y_both": [
+        0,
+        0,
+        312478,
+        436
+      ],
+      "coefficients_neither_x_y_both": [
+        0,
+        0,
+        228115,
+        6890
+      ],
+      "both_percent_of_executed_coefficient_positions": 2.9318525137763025,
+      "nonzero_both_coefficients": 6795
+    },
+    "U": {
+      "columns_neither_x_y_both": [
+        0,
+        0,
+        292426,
+        20097
+      ],
+      "coefficients_neither_x_y_both": [
+        0,
+        0,
+        905579,
+        468829
+      ],
+      "both_percent_of_executed_coefficient_positions": 34.11134102828272,
+      "nonzero_both_coefficients": 468366
+    }
+  },
+  "performance": [
+    {
+      "pass": "forward",
+      "totals": {
+        "reference": {
+          "seconds": 0.711644923,
+          "calls": 1792,
+          "bytes": 0,
+          "allocations": 0,
+          "gc_seconds": 0.0,
+          "compile_seconds": 0.0,
+          "first_bytes": 15926400,
+          "first_allocations": 532,
+          "first_seconds": 0.0134362,
+          "first_compile_seconds": 0.0,
+          "scratch_payload_bytes": 0
+        },
+        "scalar": {
+          "seconds": 0.692964929,
+          "calls": 1792,
+          "bytes": 0,
+          "allocations": 0,
+          "gc_seconds": 0.0,
+          "compile_seconds": 0.0,
+          "first_bytes": 25941216,
+          "first_allocations": 588,
+          "first_seconds": 0.011076502,
+          "first_compile_seconds": 0.0,
+          "scratch_payload_bytes": 715232
+        },
+        "simd": {
+          "seconds": 0.679905524,
+          "calls": 1792,
+          "bytes": 0,
+          "allocations": 0,
+          "gc_seconds": 0.0,
+          "compile_seconds": 0.0,
+          "first_bytes": 25941216,
+          "first_allocations": 588,
+          "first_seconds": 0.011140701,
+          "first_compile_seconds": 0.0,
+          "scratch_payload_bytes": 715232
+        }
+      },
+      "scalar_vs_reference_percent": -2.624903711987847,
+      "simd_vs_reference_percent": -4.46000497919663,
+      "simd_vs_scalar_percent": -1.8845693993266854,
+      "simd_proxy_full_solve_seconds_saved": 0.3279678857606027
+    },
+    {
+      "pass": "reverse",
+      "totals": {
+        "reference": {
+          "seconds": 0.672165593,
+          "calls": 1792,
+          "bytes": 0,
+          "allocations": 0,
+          "gc_seconds": 0.0,
+          "compile_seconds": 0.0,
+          "first_bytes": 15926400,
+          "first_allocations": 532,
+          "first_seconds": 0.011078900000000001,
+          "first_compile_seconds": 0.0,
+          "scratch_payload_bytes": 0
+        },
+        "scalar": {
+          "seconds": 0.635450095,
+          "calls": 1792,
+          "bytes": 0,
+          "allocations": 0,
+          "gc_seconds": 0.0,
+          "compile_seconds": 0.0,
+          "first_bytes": 25941216,
+          "first_allocations": 588,
+          "first_seconds": 0.0104807,
+          "first_compile_seconds": 0.0,
+          "scratch_payload_bytes": 715232
+        },
+        "simd": {
+          "seconds": 0.662339791,
+          "calls": 1792,
+          "bytes": 0,
+          "allocations": 0,
+          "gc_seconds": 0.0,
+          "compile_seconds": 0.0,
+          "first_bytes": 25941216,
+          "first_allocations": 588,
+          "first_seconds": 0.0121443,
+          "first_compile_seconds": 0.0,
+          "scratch_payload_bytes": 715232
+        }
+      },
+      "scalar_vs_reference_percent": -5.462269771371641,
+      "simd_vs_reference_percent": -1.4618126994786595,
+      "simd_vs_scalar_percent": 4.231598391688007,
+      "simd_proxy_full_solve_seconds_saved": 0.10153145961718801
+    }
+  ],
+  "assembly": {
+    "lower": {
+      "simd_fmul_2d": 1,
+      "simd_fsub_2d": 1,
+      "fma_in_simd": false,
+      "control_vector_fmul_or_fsub": false
+    },
+    "upper": {
+      "simd_fmul_2d": 2,
+      "simd_fsub_2d": 2,
+      "fma_in_simd": false,
+      "control_vector_fmul_or_fsub": false
+    }
+  },
+  "reference_audit_reused": true,
+  "full_solves": 0,
+  "unchanged_production_pins": 615,
+  "free_locks": 170
+}

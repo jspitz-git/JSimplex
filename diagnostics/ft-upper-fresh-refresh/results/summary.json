@@ -1,0 +1,209 @@
+{
+  "complete": true,
+  "cpu": 2,
+  "pairs": [
+    {
+      "order": [
+        "reference",
+        "fused"
+      ],
+      "runs": {
+        "reference": {
+          "status": "OPTIMAL",
+          "iterations": 172925,
+          "refactorizations": 744,
+          "seconds": 4284.215149598,
+          "gc_seconds": 160.517521233,
+          "allocations": 2200877589,
+          "allocated_bytes": 349619427792,
+          "peak_rss_bytes": 3989934080,
+          "warmup_seconds": 27.973892713,
+          "compile_seconds": 0.011670903,
+          "original_certificate_last": true,
+          "objective_bits": "41755a2cfa530f80",
+          "primal_sha256": "7359ff508572f28cd4c002e6d5623e94e6f807c2bf9e83c58be42dea434a8ebe",
+          "refresh_seconds": 44.022190736,
+          "first_refresh_seconds": 9.830765456,
+          "fresh_upper": {
+            "arm": "reference",
+            "uses": 0,
+            "first_sign_ns": 2093209236,
+            "first_ns": 7737556220,
+            "sign_ns": 2260142936,
+            "audits": 0,
+            "first_sign_calls": 672,
+            "redo": 0,
+            "sign_calls": 722,
+            "first_calls": 720,
+            "index_calls": 178271,
+            "index_ns": 41762047800
+          },
+          "trace_records": 2883,
+          "report_sha256": "1af549327e21e4687c7ecbc1bad59352c457567aee91140284c92352d4782efe",
+          "started": 1796753333.6178508,
+          "ended": 1796757684.7880814
+        },
+        "fused": {
+          "status": "OPTIMAL",
+          "iterations": 172925,
+          "refactorizations": 744,
+          "seconds": 4281.095681618,
+          "gc_seconds": 159.827151062,
+          "allocations": 2200877587,
+          "allocated_bytes": 349618460928,
+          "peak_rss_bytes": 3891060736,
+          "warmup_seconds": 25.841299688,
+          "compile_seconds": 0.013373003,
+          "original_certificate_last": true,
+          "objective_bits": "41755a2cfa530f80",
+          "primal_sha256": "7359ff508572f28cd4c002e6d5623e94e6f807c2bf9e83c58be42dea434a8ebe",
+          "refresh_seconds": 43.433836435,
+          "first_refresh_seconds": 9.038398659,
+          "fresh_upper": {
+            "arm": "fused",
+            "uses": 672,
+            "first_sign_ns": 0,
+            "first_ns": 9038398659,
+            "sign_ns": 168644898,
+            "audits": 0,
+            "first_sign_calls": 0,
+            "redo": 0,
+            "sign_calls": 50,
+            "first_calls": 720,
+            "index_calls": 178271,
+            "index_ns": 43265191537
+          },
+          "trace_records": 2883,
+          "report_sha256": "7dca2c18457589f262f745d6d66e37ecfd85921b0df92da46782e699ea2f5a89",
+          "started": 1796757684.911068,
+          "ended": 1796762028.0284293
+        }
+      },
+      "changes": {
+        "first_refresh_seconds": {
+          "delta_seconds": -0.7923667969999997,
+          "pct": -8.060072234928517
+        },
+        "refresh_seconds": {
+          "delta_seconds": -0.5883543009999954,
+          "pct": -1.3364948249130593
+        },
+        "seconds": {
+          "delta_seconds": -3.1194679800000813,
+          "pct": -0.07281305609250222
+        }
+      },
+      "gap_seconds": 0.1229865550994873
+    },
+    {
+      "order": [
+        "fused",
+        "reference"
+      ],
+      "runs": {
+        "fused": {
+          "status": "OPTIMAL",
+          "iterations": 172925,
+          "refactorizations": 744,
+          "seconds": 4288.03746672,
+          "gc_seconds": 155.546473686,
+          "allocations": 2200876928,
+          "allocated_bytes": 349618849248,
+          "peak_rss_bytes": 3947081728,
+          "warmup_seconds": 26.228689393,
+          "compile_seconds": 0.0134164,
+          "original_certificate_last": true,
+          "objective_bits": "41755a2cfa530f80",
+          "primal_sha256": "7359ff508572f28cd4c002e6d5623e94e6f807c2bf9e83c58be42dea434a8ebe",
+          "refresh_seconds": 43.595346641,
+          "first_refresh_seconds": 5.860712736,
+          "fresh_upper": {
+            "arm": "fused",
+            "uses": 672,
+            "first_sign_ns": 0,
+            "first_ns": 5860712736,
+            "sign_ns": 176183389,
+            "audits": 0,
+            "first_sign_calls": 0,
+            "redo": 0,
+            "sign_calls": 50,
+            "first_calls": 720,
+            "index_calls": 178271,
+            "index_ns": 43419163252
+          },
+          "trace_records": 2883,
+          "report_sha256": "89cd3e79e3509b920cbe82793da7d0c6404ae21fe50d428f27ba4b8a386b2fc3",
+          "started": 1796762028.157821,
+          "ended": 1796766379.2675366
+        },
+        "reference": {
+          "status": "OPTIMAL",
+          "iterations": 172925,
+          "refactorizations": 744,
+          "seconds": 4455.941276591,
+          "gc_seconds": 178.254250753,
+          "allocations": 2200876926,
+          "allocated_bytes": 349618326896,
+          "peak_rss_bytes": 3996221440,
+          "warmup_seconds": 28.121378818,
+          "compile_seconds": 0.014495394,
+          "original_certificate_last": true,
+          "objective_bits": "41755a2cfa530f80",
+          "primal_sha256": "7359ff508572f28cd4c002e6d5623e94e6f807c2bf9e83c58be42dea434a8ebe",
+          "refresh_seconds": 48.276254366,
+          "first_refresh_seconds": 12.370284837,
+          "fresh_upper": {
+            "arm": "reference",
+            "uses": 0,
+            "first_sign_ns": 2213599195,
+            "first_ns": 10156685642,
+            "sign_ns": 2392984474,
+            "audits": 0,
+            "first_sign_calls": 672,
+            "redo": 0,
+            "sign_calls": 722,
+            "first_calls": 720,
+            "index_calls": 178271,
+            "index_ns": 45883269892
+          },
+          "trace_records": 2883,
+          "report_sha256": "dc5b10871e8186daf8f3af05bd31803f5f7d27425aa6037617876bc2e1c7b1f4",
+          "started": 1796766379.369805,
+          "ended": 1796770904.5724952
+        }
+      },
+      "changes": {
+        "first_refresh_seconds": {
+          "delta_seconds": -6.509572101,
+          "pct": -52.62265329194052
+        },
+        "refresh_seconds": {
+          "delta_seconds": -4.680907725000004,
+          "pct": -9.696087209898941
+        },
+        "seconds": {
+          "delta_seconds": -167.9038098709998,
+          "pct": -3.7680884789274893
+        }
+      },
+      "gap_seconds": 0.10226845741271973
+    }
+  ],
+  "audit": {
+    "arm": "fused",
+    "uses": 9,
+    "first_sign_ns": 0,
+    "first_ns": 98411871,
+    "sign_ns": 6981496,
+    "audits": 10,
+    "first_sign_calls": 0,
+    "redo": 0,
+    "sign_calls": 1,
+    "first_calls": 10,
+    "index_calls": 2401,
+    "index_ns": 117709064,
+    "report_sha256": "92130f5fafb49b02134e93e9fd638015ce4c5f8472b6090792a7a59471d04e17",
+    "pivots": 2400,
+    "trace_records": 40
+  }
+}

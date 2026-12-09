@@ -1,0 +1,5779 @@
+basis_update = "forrest_tomlin"
+repeat = 0
+arm = "prototype"
+sampled_states_sha256 = "a83dba7c21d9d7264dadb35dc85ced38ab8d43a59b587f027278e533a0be9dc9"
+events_sha256 = "4e2d4034be366a3482837beae6353614d943a5a9782791df6e5450dc5e8172a7"
+light_handoff = true
+julia_threads = 1
+implementation = "adaptive-FTRAN-on-latest-directFT"
+original_primal_feasible = true
+original_certificate_true_calls = 1
+original_certificate_last = true
+experiment_arm = "reference"
+numerical_options = "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)"
+blas_threads = 1
+mode = "audit"
+allocated_bytes = 5594916768
+factory_counts = [2, 64, 0]
+experiment_patches = []
+production_edits = false
+iterations = 15241
+blas = "LBTConfig([ILP64] libopenblas64_.so)"
+oracle_active = true
+btran_overlay_loaded = true
+warmup_seconds = 23.993530178
+objective_bits = "c0fe6f1a433a838a"
+actual_factor_type = "Main.ChainFT.Factor{Float64, JSimplex.TrialLowerBackend}"
+fallback_rows = 0
+lower_proof_version = "arrays"
+problem = "bab5"
+oracle_reads = 3223777
+gc_seconds = 1.08216391
+recompile_seconds = 0.0
+backend_fallbacks = 0
+kernel_lineage = "kernel"
+order_unboxed = true
+primal_sha256 = "5a011ddd5a66567948e23b3d5396bf2401e9a91e91e9a8d00281f9a2cf721308"
+objective = -124657.641413225
+input_sha256 = "1761de52692e3901daad624c16b02b66225a1165bb388c5aae1d82f7fa2aa756"
+allocations = 86198079
+refactorizations = 64
+mode_failures = 0
+seconds = 45.219291948
+compile_seconds = 13.18996659
+peak_rss_bytes = 0xa1417000
+original_certificate_calls = 1
+architecture = "aarch64"
+variant = "candidate"
+prototype_sources_loaded = true
+julia = "1.13.0"
+guard_counts = [15241, 0, 15241, 0]
+cache_exact_build = true
+timed_audit = true
+status = "OPTIMAL"
+message = "optimal solution found"
+slim_overlay_loaded = true
+guard_results_sha256 = "17ec3b25146a0cafea373a85e942dbbfe06abd7efdbb4030f94b72a922bdfc8a"
+
+[unit_btran_oracle]
+checked = 15241
+oracle_numeric_capacity_bytes = 234816
+max_one_context_owned_bytes = 196216
+
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 88056
+    context_reachable_bytes = 205944
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 88056
+    context_reachable_bytes = 88368
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 131008
+    context_reachable_bytes = 256528
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 131008
+    context_reachable_bytes = 131336
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 134712
+    context_reachable_bytes = 267640
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 134712
+    context_reachable_bytes = 135040
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 138792
+    context_reachable_bytes = 279880
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 138792
+    context_reachable_bytes = 139120
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 141688
+    context_reachable_bytes = 283560
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 141688
+    context_reachable_bytes = 142016
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 141688
+    context_reachable_bytes = 285752
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 141688
+    context_reachable_bytes = 142016
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 141688
+    context_reachable_bytes = 287784
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 141688
+    context_reachable_bytes = 142016
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 145304
+    context_reachable_bytes = 294616
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 145304
+    context_reachable_bytes = 145632
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 145304
+    context_reachable_bytes = 297192
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 145304
+    context_reachable_bytes = 145632
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 149824
+    context_reachable_bytes = 309872
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 149824
+    context_reachable_bytes = 150152
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 155480
+    context_reachable_bytes = 321272
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 155480
+    context_reachable_bytes = 155808
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 155480
+    context_reachable_bytes = 321464
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 155480
+    context_reachable_bytes = 155808
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 155480
+    context_reachable_bytes = 314360
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 155480
+    context_reachable_bytes = 155808
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 155480
+    context_reachable_bytes = 325000
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 155480
+    context_reachable_bytes = 155808
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 162544
+    context_reachable_bytes = 342560
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 162544
+    context_reachable_bytes = 162872
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 162544
+    context_reachable_bytes = 340416
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 162544
+    context_reachable_bytes = 162872
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 162544
+    context_reachable_bytes = 334640
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 162544
+    context_reachable_bytes = 162872
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 162544
+    context_reachable_bytes = 336656
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 162544
+    context_reachable_bytes = 162872
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 162544
+    context_reachable_bytes = 336160
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 162544
+    context_reachable_bytes = 162872
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 162544
+    context_reachable_bytes = 336704
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 162544
+    context_reachable_bytes = 162872
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 162544
+    context_reachable_bytes = 336704
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 162544
+    context_reachable_bytes = 162872
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 162544
+    context_reachable_bytes = 342480
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 162544
+    context_reachable_bytes = 162872
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 162544
+    context_reachable_bytes = 343424
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 162544
+    context_reachable_bytes = 162872
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 162544
+    context_reachable_bytes = 346608
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 162544
+    context_reachable_bytes = 162872
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 171376
+    context_reachable_bytes = 359984
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 171376
+    context_reachable_bytes = 171704
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 171376
+    context_reachable_bytes = 360832
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 171376
+    context_reachable_bytes = 171704
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 171376
+    context_reachable_bytes = 357824
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 171376
+    context_reachable_bytes = 171704
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 171376
+    context_reachable_bytes = 359088
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 171376
+    context_reachable_bytes = 171704
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 171376
+    context_reachable_bytes = 359600
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 171376
+    context_reachable_bytes = 171704
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 171376
+    context_reachable_bytes = 363920
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 171376
+    context_reachable_bytes = 171704
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 171376
+    context_reachable_bytes = 363920
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 171376
+    context_reachable_bytes = 171704
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 171376
+    context_reachable_bytes = 364976
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 171376
+    context_reachable_bytes = 171704
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 171376
+    context_reachable_bytes = 374896
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 171376
+    context_reachable_bytes = 171704
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 391984
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 182744
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 395456
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 182744
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 395088
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 182744
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 395344
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 182744
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 397216
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 182744
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 394816
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 182744
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 390096
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 182744
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 390128
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 182744
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 390560
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 182744
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 395056
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 182744
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 396752
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 182744
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 392176
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 182744
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 401728
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 182744
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 394256
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 182744
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 397232
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 182744
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 404176
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 182744
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 404112
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 182744
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 405152
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 182744
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 410384
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 182416
+    context_reachable_bytes = 182744
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 196216
+    context_reachable_bytes = 429384
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 196216
+    context_reachable_bytes = 196544
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 196216
+    context_reachable_bytes = 438168
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 196216
+    context_reachable_bytes = 196544
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 196216
+    context_reachable_bytes = 432184
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 196216
+    context_reachable_bytes = 196544
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 196216
+    context_reachable_bytes = 427208
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 196216
+    context_reachable_bytes = 196544
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 196216
+    context_reachable_bytes = 433128
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 196216
+    context_reachable_bytes = 196544
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 196216
+    context_reachable_bytes = 432344
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 196216
+    context_reachable_bytes = 196544
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 196216
+    context_reachable_bytes = 437960
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 196216
+    context_reachable_bytes = 196544
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 196216
+    context_reachable_bytes = 437880
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 196216
+    context_reachable_bytes = 196544
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 196216
+    context_reachable_bytes = 431720
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 196216
+    context_reachable_bytes = 196544
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 196216
+    context_reachable_bytes = 438888
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 196216
+    context_reachable_bytes = 196544
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 196216
+    context_reachable_bytes = 426488
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = true
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4892
+    owned_capacity_bytes = 196216
+    context_reachable_bytes = 196544
+    holds_current_lower = true
+    has_context = true
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "pre_refactor"
+    dimension = 4964
+    owned_capacity_bytes = 0
+    context_reachable_bytes = 0
+    holds_current_lower = true
+    has_context = false
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "post_refactor"
+    dimension = 4964
+    owned_capacity_bytes = 0
+    context_reachable_bytes = 0
+    holds_current_lower = true
+    has_context = false
+    has_lower_index = false
+    [[unit_btran_oracle.samples]]
+    kind = "end"
+    dimension = 4964
+    owned_capacity_bytes = 0
+    context_reachable_bytes = 0
+    holds_current_lower = true
+    has_context = false
+    has_lower_index = false
+
+    [unit_btran_oracle.oracle_work_excluded_from_route_counts]
+    lower_identity_or_unsupported = 0
+    native_upper_terms = 111677057
+    lower_index_allocated_entries = 0
+    lower_initial_nonzeros = 0
+    history_operations_scanned = 29457473
+    lower_seed_entries = 0
+    history_permutation_entries = 74558972
+    contexts = 0
+    lower_graph_visits = 0
+    lower_validation_entries = 0
+    lower_sparse = 0
+    lower_copy_and_scale_entries = 149117944
+    upper_graph_visits = 0
+    lower_graph_builds = 0
+    unit_work_initialization_entries = 0
+    lower_columns_scanned = 74558972
+    invalidations = 0
+    upper_signed_zero_stores = 0
+    upper_terms = 0
+    upper_sparse = 0
+    identity_lower = 0
+    native_lower_terms = 73201538
+    lower_dense_fallback = 0
+    lower_terms = 0
+    zero_sign_terms = 0
+    upper_columns_scanned = 0
+    upper_column_divisions = 68309287
+    lower_build_entries = 0
+    lower_pointer_restore_entries = 0
+    upper_short_suffix = 0
+
+    [unit_btran_oracle.counts]
+    compared_vector_entries = 447353832
+    unit_btran_exact = 15241
+
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 39136
+cache_julia_reachable_bytes = 313208
+age = 0
+valid = true
+capacity_items = 4892
+live_items = 4892
+id_incidence_julia_reachable_bytes = 273992
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 39176
+cache_julia_reachable_bytes = 313248
+age = 1
+valid = true
+capacity_items = 4897
+live_items = 4893
+id_incidence_julia_reachable_bytes = 274032
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 99840
+cache_julia_reachable_bytes = 373912
+age = 120
+valid = true
+capacity_items = 12480
+live_items = 6973
+id_incidence_julia_reachable_bytes = 334696
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 196096
+cache_julia_reachable_bytes = 470168
+age = 239
+valid = true
+capacity_items = 24512
+live_items = 11892
+id_incidence_julia_reachable_bytes = 430952
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 47952
+cache_julia_reachable_bytes = 322024
+age = 0
+valid = true
+capacity_items = 5994
+live_items = 5994
+id_incidence_julia_reachable_bytes = 282808
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 56760
+cache_julia_reachable_bytes = 330832
+age = 1
+valid = true
+capacity_items = 7095
+live_items = 6003
+id_incidence_julia_reachable_bytes = 291616
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 73280
+cache_julia_reachable_bytes = 347352
+age = 120
+valid = true
+capacity_items = 9160
+live_items = 6491
+id_incidence_julia_reachable_bytes = 308136
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 89608
+cache_julia_reachable_bytes = 363680
+age = 239
+valid = true
+capacity_items = 11201
+live_items = 7174
+id_incidence_julia_reachable_bytes = 324464
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 55632
+cache_julia_reachable_bytes = 329704
+age = 0
+valid = true
+capacity_items = 6954
+live_items = 6954
+id_incidence_julia_reachable_bytes = 290488
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 56504
+cache_julia_reachable_bytes = 330576
+age = 1
+valid = true
+capacity_items = 7063
+live_items = 6945
+id_incidence_julia_reachable_bytes = 291360
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 96272
+cache_julia_reachable_bytes = 370344
+age = 120
+valid = true
+capacity_items = 12034
+live_items = 7680
+id_incidence_julia_reachable_bytes = 331128
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 120424
+cache_julia_reachable_bytes = 394496
+age = 239
+valid = true
+capacity_items = 15053
+live_items = 8639
+id_incidence_julia_reachable_bytes = 355280
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 65528
+cache_julia_reachable_bytes = 339600
+age = 0
+valid = true
+capacity_items = 8191
+live_items = 8191
+id_incidence_julia_reachable_bytes = 300384
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 91632
+cache_julia_reachable_bytes = 365704
+age = 1
+valid = true
+capacity_items = 11454
+live_items = 8212
+id_incidence_julia_reachable_bytes = 326488
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 119984
+cache_julia_reachable_bytes = 394056
+age = 120
+valid = true
+capacity_items = 14998
+live_items = 8552
+id_incidence_julia_reachable_bytes = 354840
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 148016
+cache_julia_reachable_bytes = 422088
+age = 239
+valid = true
+capacity_items = 18502
+live_items = 9798
+id_incidence_julia_reachable_bytes = 382872
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 74760
+cache_julia_reachable_bytes = 348832
+age = 0
+valid = true
+capacity_items = 9345
+live_items = 9345
+id_incidence_julia_reachable_bytes = 309616
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 84792
+cache_julia_reachable_bytes = 358864
+age = 1
+valid = true
+capacity_items = 10599
+live_items = 9350
+id_incidence_julia_reachable_bytes = 319648
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 127352
+cache_julia_reachable_bytes = 401424
+age = 120
+valid = true
+capacity_items = 15919
+live_items = 9073
+id_incidence_julia_reachable_bytes = 362208
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 138256
+cache_julia_reachable_bytes = 412328
+age = 239
+valid = true
+capacity_items = 17282
+live_items = 9510
+id_incidence_julia_reachable_bytes = 373112
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 76200
+cache_julia_reachable_bytes = 350272
+age = 0
+valid = true
+capacity_items = 9525
+live_items = 9525
+id_incidence_julia_reachable_bytes = 311056
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 76296
+cache_julia_reachable_bytes = 350368
+age = 1
+valid = true
+capacity_items = 9537
+live_items = 9525
+id_incidence_julia_reachable_bytes = 311152
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 114272
+cache_julia_reachable_bytes = 388344
+age = 120
+valid = true
+capacity_items = 14284
+live_items = 10006
+id_incidence_julia_reachable_bytes = 349128
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 120864
+cache_julia_reachable_bytes = 394936
+age = 239
+valid = true
+capacity_items = 15108
+live_items = 10268
+id_incidence_julia_reachable_bytes = 355720
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 79672
+cache_julia_reachable_bytes = 353744
+age = 0
+valid = true
+capacity_items = 9959
+live_items = 9959
+id_incidence_julia_reachable_bytes = 314528
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 79888
+cache_julia_reachable_bytes = 353960
+age = 1
+valid = true
+capacity_items = 9986
+live_items = 9960
+id_incidence_julia_reachable_bytes = 314744
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 94232
+cache_julia_reachable_bytes = 368304
+age = 120
+valid = true
+capacity_items = 11779
+live_items = 10189
+id_incidence_julia_reachable_bytes = 329088
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 150032
+cache_julia_reachable_bytes = 424104
+age = 239
+valid = true
+capacity_items = 18754
+live_items = 11003
+id_incidence_julia_reachable_bytes = 384888
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 82856
+cache_julia_reachable_bytes = 356928
+age = 0
+valid = true
+capacity_items = 10357
+live_items = 10357
+id_incidence_julia_reachable_bytes = 317712
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 105744
+cache_julia_reachable_bytes = 379816
+age = 1
+valid = true
+capacity_items = 13218
+live_items = 10366
+id_incidence_julia_reachable_bytes = 340600
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 147624
+cache_julia_reachable_bytes = 421696
+age = 120
+valid = true
+capacity_items = 18453
+live_items = 11121
+id_incidence_julia_reachable_bytes = 382480
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 199576
+cache_julia_reachable_bytes = 473648
+age = 239
+valid = true
+capacity_items = 24947
+live_items = 12441
+id_incidence_julia_reachable_bytes = 434432
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 91912
+cache_julia_reachable_bytes = 365984
+age = 0
+valid = true
+capacity_items = 11489
+live_items = 11489
+id_incidence_julia_reachable_bytes = 326768
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 108384
+cache_julia_reachable_bytes = 382456
+age = 1
+valid = true
+capacity_items = 13548
+live_items = 11521
+id_incidence_julia_reachable_bytes = 343240
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 196264
+cache_julia_reachable_bytes = 470336
+age = 120
+valid = true
+capacity_items = 24533
+live_items = 11948
+id_incidence_julia_reachable_bytes = 431120
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 295480
+cache_julia_reachable_bytes = 569552
+age = 239
+valid = true
+capacity_items = 36935
+live_items = 15425
+id_incidence_julia_reachable_bytes = 530336
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 90232
+cache_julia_reachable_bytes = 364304
+age = 0
+valid = true
+capacity_items = 11279
+live_items = 11279
+id_incidence_julia_reachable_bytes = 325088
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 92056
+cache_julia_reachable_bytes = 366128
+age = 1
+valid = true
+capacity_items = 11507
+live_items = 11295
+id_incidence_julia_reachable_bytes = 326912
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 240400
+cache_julia_reachable_bytes = 514472
+age = 120
+valid = true
+capacity_items = 30050
+live_items = 14201
+id_incidence_julia_reachable_bytes = 475256
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 282192
+cache_julia_reachable_bytes = 556264
+age = 239
+valid = true
+capacity_items = 35274
+live_items = 16210
+id_incidence_julia_reachable_bytes = 517048
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 87672
+cache_julia_reachable_bytes = 361744
+age = 0
+valid = true
+capacity_items = 10959
+live_items = 10959
+id_incidence_julia_reachable_bytes = 322528
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 87736
+cache_julia_reachable_bytes = 361808
+age = 1
+valid = true
+capacity_items = 10967
+live_items = 10961
+id_incidence_julia_reachable_bytes = 322592
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 180104
+cache_julia_reachable_bytes = 454176
+age = 120
+valid = true
+capacity_items = 22513
+live_items = 12182
+id_incidence_julia_reachable_bytes = 414960
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 295888
+cache_julia_reachable_bytes = 569960
+age = 239
+valid = true
+capacity_items = 36986
+live_items = 16706
+id_incidence_julia_reachable_bytes = 530744
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 94352
+cache_julia_reachable_bytes = 368424
+age = 0
+valid = true
+capacity_items = 11794
+live_items = 11794
+id_incidence_julia_reachable_bytes = 329208
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 94464
+cache_julia_reachable_bytes = 368536
+age = 1
+valid = true
+capacity_items = 11808
+live_items = 11794
+id_incidence_julia_reachable_bytes = 329320
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 193072
+cache_julia_reachable_bytes = 467144
+age = 120
+valid = true
+capacity_items = 24134
+live_items = 13285
+id_incidence_julia_reachable_bytes = 427928
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 224752
+cache_julia_reachable_bytes = 498824
+age = 239
+valid = true
+capacity_items = 28094
+live_items = 14075
+id_incidence_julia_reachable_bytes = 459608
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 97424
+cache_julia_reachable_bytes = 371496
+age = 0
+valid = true
+capacity_items = 12178
+live_items = 12178
+id_incidence_julia_reachable_bytes = 332280
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 97488
+cache_julia_reachable_bytes = 371560
+age = 1
+valid = true
+capacity_items = 12186
+live_items = 12180
+id_incidence_julia_reachable_bytes = 332344
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 159440
+cache_julia_reachable_bytes = 433512
+age = 120
+valid = true
+capacity_items = 19930
+live_items = 12489
+id_incidence_julia_reachable_bytes = 394296
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 231832
+cache_julia_reachable_bytes = 505904
+age = 239
+valid = true
+capacity_items = 28979
+live_items = 13987
+id_incidence_julia_reachable_bytes = 466688
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 97496
+cache_julia_reachable_bytes = 371568
+age = 0
+valid = true
+capacity_items = 12187
+live_items = 12187
+id_incidence_julia_reachable_bytes = 332352
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 158592
+cache_julia_reachable_bytes = 432664
+age = 1
+valid = true
+capacity_items = 19824
+live_items = 12279
+id_incidence_julia_reachable_bytes = 393448
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 200504
+cache_julia_reachable_bytes = 474576
+age = 120
+valid = true
+capacity_items = 25063
+live_items = 13071
+id_incidence_julia_reachable_bytes = 435360
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 266744
+cache_julia_reachable_bytes = 540816
+age = 239
+valid = true
+capacity_items = 33343
+live_items = 15316
+id_incidence_julia_reachable_bytes = 501600
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 99448
+cache_julia_reachable_bytes = 373520
+age = 0
+valid = true
+capacity_items = 12431
+live_items = 12431
+id_incidence_julia_reachable_bytes = 334304
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 110984
+cache_julia_reachable_bytes = 385056
+age = 1
+valid = true
+capacity_items = 13873
+live_items = 12447
+id_incidence_julia_reachable_bytes = 345840
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 216080
+cache_julia_reachable_bytes = 490152
+age = 120
+valid = true
+capacity_items = 27010
+live_items = 14341
+id_incidence_julia_reachable_bytes = 450936
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 278688
+cache_julia_reachable_bytes = 552760
+age = 239
+valid = true
+capacity_items = 34836
+live_items = 15927
+id_incidence_julia_reachable_bytes = 513544
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 99088
+cache_julia_reachable_bytes = 373160
+age = 0
+valid = true
+capacity_items = 12386
+live_items = 12386
+id_incidence_julia_reachable_bytes = 333944
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 99960
+cache_julia_reachable_bytes = 374032
+age = 1
+valid = true
+capacity_items = 12495
+live_items = 12391
+id_incidence_julia_reachable_bytes = 334816
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 220384
+cache_julia_reachable_bytes = 494456
+age = 120
+valid = true
+capacity_items = 27548
+live_items = 14740
+id_incidence_julia_reachable_bytes = 455240
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 381768
+cache_julia_reachable_bytes = 655840
+age = 239
+valid = true
+capacity_items = 47721
+live_items = 20579
+id_incidence_julia_reachable_bytes = 616624
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 102472
+cache_julia_reachable_bytes = 376544
+age = 0
+valid = true
+capacity_items = 12809
+live_items = 12809
+id_incidence_julia_reachable_bytes = 337328
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 158264
+cache_julia_reachable_bytes = 432336
+age = 1
+valid = true
+capacity_items = 19783
+live_items = 12868
+id_incidence_julia_reachable_bytes = 393120
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 241448
+cache_julia_reachable_bytes = 515520
+age = 120
+valid = true
+capacity_items = 30181
+live_items = 15169
+id_incidence_julia_reachable_bytes = 476304
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 345432
+cache_julia_reachable_bytes = 619504
+age = 239
+valid = true
+capacity_items = 43179
+live_items = 19668
+id_incidence_julia_reachable_bytes = 580288
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 105600
+cache_julia_reachable_bytes = 379672
+age = 0
+valid = true
+capacity_items = 13200
+live_items = 13200
+id_incidence_julia_reachable_bytes = 340456
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 106016
+cache_julia_reachable_bytes = 380088
+age = 1
+valid = true
+capacity_items = 13252
+live_items = 13201
+id_incidence_julia_reachable_bytes = 340872
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 111864
+cache_julia_reachable_bytes = 385936
+age = 120
+valid = true
+capacity_items = 13983
+live_items = 13335
+id_incidence_julia_reachable_bytes = 346720
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 206792
+cache_julia_reachable_bytes = 480864
+age = 239
+valid = true
+capacity_items = 25849
+live_items = 13993
+id_incidence_julia_reachable_bytes = 441648
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 105224
+cache_julia_reachable_bytes = 379296
+age = 0
+valid = true
+capacity_items = 13153
+live_items = 13153
+id_incidence_julia_reachable_bytes = 340080
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 105336
+cache_julia_reachable_bytes = 379408
+age = 1
+valid = true
+capacity_items = 13167
+live_items = 13154
+id_incidence_julia_reachable_bytes = 340192
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 210208
+cache_julia_reachable_bytes = 484280
+age = 120
+valid = true
+capacity_items = 26276
+live_items = 14362
+id_incidence_julia_reachable_bytes = 445064
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 216664
+cache_julia_reachable_bytes = 490736
+age = 239
+valid = true
+capacity_items = 27083
+live_items = 14668
+id_incidence_julia_reachable_bytes = 451520
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 106888
+cache_julia_reachable_bytes = 380960
+age = 0
+valid = true
+capacity_items = 13361
+live_items = 13361
+id_incidence_julia_reachable_bytes = 341744
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 107312
+cache_julia_reachable_bytes = 381384
+age = 1
+valid = true
+capacity_items = 13414
+live_items = 13362
+id_incidence_julia_reachable_bytes = 342168
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 111296
+cache_julia_reachable_bytes = 385368
+age = 120
+valid = true
+capacity_items = 13912
+live_items = 13481
+id_incidence_julia_reachable_bytes = 346152
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 115280
+cache_julia_reachable_bytes = 389352
+age = 239
+valid = true
+capacity_items = 14410
+live_items = 13600
+id_incidence_julia_reachable_bytes = 350136
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 108808
+cache_julia_reachable_bytes = 382880
+age = 0
+valid = true
+capacity_items = 13601
+live_items = 13601
+id_incidence_julia_reachable_bytes = 343664
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 109024
+cache_julia_reachable_bytes = 383096
+age = 1
+valid = true
+capacity_items = 13628
+live_items = 13602
+id_incidence_julia_reachable_bytes = 343880
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 165648
+cache_julia_reachable_bytes = 439720
+age = 120
+valid = true
+capacity_items = 20706
+live_items = 13858
+id_incidence_julia_reachable_bytes = 400504
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 220320
+cache_julia_reachable_bytes = 494392
+age = 239
+valid = true
+capacity_items = 27540
+live_items = 14181
+id_incidence_julia_reachable_bytes = 455176
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 110488
+cache_julia_reachable_bytes = 384560
+age = 0
+valid = true
+capacity_items = 13811
+live_items = 13811
+id_incidence_julia_reachable_bytes = 345344
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 111400
+cache_julia_reachable_bytes = 385472
+age = 1
+valid = true
+capacity_items = 13925
+live_items = 13824
+id_incidence_julia_reachable_bytes = 346256
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 247872
+cache_julia_reachable_bytes = 521944
+age = 120
+valid = true
+capacity_items = 30984
+live_items = 16210
+id_incidence_julia_reachable_bytes = 482728
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 282088
+cache_julia_reachable_bytes = 556160
+age = 239
+valid = true
+capacity_items = 35261
+live_items = 17665
+id_incidence_julia_reachable_bytes = 516944
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 112496
+cache_julia_reachable_bytes = 386568
+age = 0
+valid = true
+capacity_items = 14062
+live_items = 14062
+id_incidence_julia_reachable_bytes = 347352
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 112584
+cache_julia_reachable_bytes = 386656
+age = 1
+valid = true
+capacity_items = 14073
+live_items = 14064
+id_incidence_julia_reachable_bytes = 347440
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 237616
+cache_julia_reachable_bytes = 511688
+age = 120
+valid = true
+capacity_items = 29702
+live_items = 16720
+id_incidence_julia_reachable_bytes = 472472
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 256288
+cache_julia_reachable_bytes = 530360
+age = 239
+valid = true
+capacity_items = 32036
+live_items = 17520
+id_incidence_julia_reachable_bytes = 491144
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 115200
+cache_julia_reachable_bytes = 389272
+age = 0
+valid = true
+capacity_items = 14400
+live_items = 14400
+id_incidence_julia_reachable_bytes = 350056
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 115624
+cache_julia_reachable_bytes = 389696
+age = 1
+valid = true
+capacity_items = 14453
+live_items = 14401
+id_incidence_julia_reachable_bytes = 350480
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 228872
+cache_julia_reachable_bytes = 502944
+age = 120
+valid = true
+capacity_items = 28609
+live_items = 15454
+id_incidence_julia_reachable_bytes = 463728
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 296424
+cache_julia_reachable_bytes = 570496
+age = 239
+valid = true
+capacity_items = 37053
+live_items = 18610
+id_incidence_julia_reachable_bytes = 531280
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 116160
+cache_julia_reachable_bytes = 390232
+age = 0
+valid = true
+capacity_items = 14520
+live_items = 14520
+id_incidence_julia_reachable_bytes = 351016
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 116984
+cache_julia_reachable_bytes = 391056
+age = 1
+valid = true
+capacity_items = 14623
+live_items = 14521
+id_incidence_julia_reachable_bytes = 351840
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 243320
+cache_julia_reachable_bytes = 517392
+age = 120
+valid = true
+capacity_items = 30415
+live_items = 16369
+id_incidence_julia_reachable_bytes = 478176
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 305080
+cache_julia_reachable_bytes = 579152
+age = 239
+valid = true
+capacity_items = 38135
+live_items = 18976
+id_incidence_julia_reachable_bytes = 539936
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 114512
+cache_julia_reachable_bytes = 388584
+age = 0
+valid = true
+capacity_items = 14314
+live_items = 14314
+id_incidence_julia_reachable_bytes = 349368
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 114832
+cache_julia_reachable_bytes = 388904
+age = 1
+valid = true
+capacity_items = 14354
+live_items = 14309
+id_incidence_julia_reachable_bytes = 349688
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 228760
+cache_julia_reachable_bytes = 502832
+age = 120
+valid = true
+capacity_items = 28595
+live_items = 15952
+id_incidence_julia_reachable_bytes = 463616
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 309672
+cache_julia_reachable_bytes = 583744
+age = 239
+valid = true
+capacity_items = 38709
+live_items = 17985
+id_incidence_julia_reachable_bytes = 544528
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 116288
+cache_julia_reachable_bytes = 390360
+age = 0
+valid = true
+capacity_items = 14536
+live_items = 14536
+id_incidence_julia_reachable_bytes = 351144
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 132920
+cache_julia_reachable_bytes = 406992
+age = 1
+valid = true
+capacity_items = 16615
+live_items = 14623
+id_incidence_julia_reachable_bytes = 367776
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 298736
+cache_julia_reachable_bytes = 572808
+age = 120
+valid = true
+capacity_items = 37342
+live_items = 19460
+id_incidence_julia_reachable_bytes = 533592
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 449960
+cache_julia_reachable_bytes = 724032
+age = 239
+valid = true
+capacity_items = 56245
+live_items = 26515
+id_incidence_julia_reachable_bytes = 684816
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 116256
+cache_julia_reachable_bytes = 390328
+age = 0
+valid = true
+capacity_items = 14532
+live_items = 14532
+id_incidence_julia_reachable_bytes = 351112
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 176504
+cache_julia_reachable_bytes = 450576
+age = 1
+valid = true
+capacity_items = 22063
+live_items = 14619
+id_incidence_julia_reachable_bytes = 411360
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 249488
+cache_julia_reachable_bytes = 523560
+age = 120
+valid = true
+capacity_items = 31186
+live_items = 16859
+id_incidence_julia_reachable_bytes = 484344
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 257728
+cache_julia_reachable_bytes = 531800
+age = 239
+valid = true
+capacity_items = 32216
+live_items = 17078
+id_incidence_julia_reachable_bytes = 492584
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 118128
+cache_julia_reachable_bytes = 392200
+age = 0
+valid = true
+capacity_items = 14766
+live_items = 14766
+id_incidence_julia_reachable_bytes = 352984
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 118944
+cache_julia_reachable_bytes = 393016
+age = 1
+valid = true
+capacity_items = 14868
+live_items = 14767
+id_incidence_julia_reachable_bytes = 353800
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 202224
+cache_julia_reachable_bytes = 476296
+age = 120
+valid = true
+capacity_items = 25278
+live_items = 15298
+id_incidence_julia_reachable_bytes = 437080
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 234184
+cache_julia_reachable_bytes = 508256
+age = 239
+valid = true
+capacity_items = 29273
+live_items = 15734
+id_incidence_julia_reachable_bytes = 469040
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 119576
+cache_julia_reachable_bytes = 393648
+age = 0
+valid = true
+capacity_items = 14947
+live_items = 14947
+id_incidence_julia_reachable_bytes = 354432
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 120400
+cache_julia_reachable_bytes = 394472
+age = 1
+valid = true
+capacity_items = 15050
+live_items = 14948
+id_incidence_julia_reachable_bytes = 355256
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 125504
+cache_julia_reachable_bytes = 399576
+age = 120
+valid = true
+capacity_items = 15688
+live_items = 15067
+id_incidence_julia_reachable_bytes = 360360
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 130608
+cache_julia_reachable_bytes = 404680
+age = 239
+valid = true
+capacity_items = 16326
+live_items = 15186
+id_incidence_julia_reachable_bytes = 365464
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 121496
+cache_julia_reachable_bytes = 395568
+age = 0
+valid = true
+capacity_items = 15187
+live_items = 15187
+id_incidence_julia_reachable_bytes = 356352
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 122312
+cache_julia_reachable_bytes = 396384
+age = 1
+valid = true
+capacity_items = 15289
+live_items = 15188
+id_incidence_julia_reachable_bytes = 357168
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 127904
+cache_julia_reachable_bytes = 401976
+age = 120
+valid = true
+capacity_items = 15988
+live_items = 15307
+id_incidence_julia_reachable_bytes = 362760
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 199664
+cache_julia_reachable_bytes = 473736
+age = 239
+valid = true
+capacity_items = 24958
+live_items = 15579
+id_incidence_julia_reachable_bytes = 434520
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 122888
+cache_julia_reachable_bytes = 396960
+age = 0
+valid = true
+capacity_items = 15361
+live_items = 15361
+id_incidence_julia_reachable_bytes = 357744
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 123720
+cache_julia_reachable_bytes = 397792
+age = 1
+valid = true
+capacity_items = 15465
+live_items = 15362
+id_incidence_julia_reachable_bytes = 358576
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 248600
+cache_julia_reachable_bytes = 522672
+age = 120
+valid = true
+capacity_items = 31075
+live_items = 16981
+id_incidence_julia_reachable_bytes = 483456
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 277312
+cache_julia_reachable_bytes = 551384
+age = 239
+valid = true
+capacity_items = 34664
+live_items = 17764
+id_incidence_julia_reachable_bytes = 512168
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 123600
+cache_julia_reachable_bytes = 397672
+age = 0
+valid = true
+capacity_items = 15450
+live_items = 15450
+id_incidence_julia_reachable_bytes = 358456
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 135272
+cache_julia_reachable_bytes = 409344
+age = 1
+valid = true
+capacity_items = 16909
+live_items = 15111
+id_incidence_julia_reachable_bytes = 370128
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 211704
+cache_julia_reachable_bytes = 485776
+age = 120
+valid = true
+capacity_items = 26463
+live_items = 16244
+id_incidence_julia_reachable_bytes = 446560
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 296344
+cache_julia_reachable_bytes = 570416
+age = 239
+valid = true
+capacity_items = 37043
+live_items = 18139
+id_incidence_julia_reachable_bytes = 531200
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 121872
+cache_julia_reachable_bytes = 395944
+age = 0
+valid = true
+capacity_items = 15234
+live_items = 15234
+id_incidence_julia_reachable_bytes = 356728
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 122048
+cache_julia_reachable_bytes = 396120
+age = 1
+valid = true
+capacity_items = 15256
+live_items = 15234
+id_incidence_julia_reachable_bytes = 356904
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 298744
+cache_julia_reachable_bytes = 572816
+age = 120
+valid = true
+capacity_items = 37343
+live_items = 19165
+id_incidence_julia_reachable_bytes = 533600
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 383376
+cache_julia_reachable_bytes = 657448
+age = 239
+valid = true
+capacity_items = 47922
+live_items = 23137
+id_incidence_julia_reachable_bytes = 618232
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 121928
+cache_julia_reachable_bytes = 396000
+age = 0
+valid = true
+capacity_items = 15241
+live_items = 15241
+id_incidence_julia_reachable_bytes = 356784
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 122088
+cache_julia_reachable_bytes = 396160
+age = 1
+valid = true
+capacity_items = 15261
+live_items = 15244
+id_incidence_julia_reachable_bytes = 356944
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 267072
+cache_julia_reachable_bytes = 541144
+age = 120
+valid = true
+capacity_items = 33384
+live_items = 17728
+id_incidence_julia_reachable_bytes = 501928
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 397736
+cache_julia_reachable_bytes = 671808
+age = 239
+valid = true
+capacity_items = 49717
+live_items = 22042
+id_incidence_julia_reachable_bytes = 632592
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 132136
+cache_julia_reachable_bytes = 406208
+age = 0
+valid = true
+capacity_items = 16517
+live_items = 16517
+id_incidence_julia_reachable_bytes = 366992
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 160872
+cache_julia_reachable_bytes = 434944
+age = 1
+valid = true
+capacity_items = 20109
+live_items = 16534
+id_incidence_julia_reachable_bytes = 395728
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 302120
+cache_julia_reachable_bytes = 576192
+age = 120
+valid = true
+capacity_items = 37765
+live_items = 18623
+id_incidence_julia_reachable_bytes = 536976
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 398200
+cache_julia_reachable_bytes = 672272
+age = 239
+valid = true
+capacity_items = 49775
+live_items = 22016
+id_incidence_julia_reachable_bytes = 633056
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 124896
+cache_julia_reachable_bytes = 398968
+age = 0
+valid = true
+capacity_items = 15612
+live_items = 15612
+id_incidence_julia_reachable_bytes = 359752
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 135152
+cache_julia_reachable_bytes = 409224
+age = 1
+valid = true
+capacity_items = 16894
+live_items = 15622
+id_incidence_julia_reachable_bytes = 370008
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 302648
+cache_julia_reachable_bytes = 576720
+age = 120
+valid = true
+capacity_items = 37831
+live_items = 18356
+id_incidence_julia_reachable_bytes = 537504
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 433056
+cache_julia_reachable_bytes = 707128
+age = 239
+valid = true
+capacity_items = 54132
+live_items = 23938
+id_incidence_julia_reachable_bytes = 667912
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 119968
+cache_julia_reachable_bytes = 394040
+age = 0
+valid = true
+capacity_items = 14996
+live_items = 14996
+id_incidence_julia_reachable_bytes = 354824
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 127232
+cache_julia_reachable_bytes = 401304
+age = 1
+valid = true
+capacity_items = 15904
+live_items = 15015
+id_incidence_julia_reachable_bytes = 362088
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 272168
+cache_julia_reachable_bytes = 546240
+age = 120
+valid = true
+capacity_items = 34021
+live_items = 17364
+id_incidence_julia_reachable_bytes = 507024
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 348272
+cache_julia_reachable_bytes = 622344
+age = 239
+valid = true
+capacity_items = 43534
+live_items = 20387
+id_incidence_julia_reachable_bytes = 583128
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 120848
+cache_julia_reachable_bytes = 394920
+age = 0
+valid = true
+capacity_items = 15106
+live_items = 15106
+id_incidence_julia_reachable_bytes = 355704
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 127824
+cache_julia_reachable_bytes = 401896
+age = 1
+valid = true
+capacity_items = 15978
+live_items = 15016
+id_incidence_julia_reachable_bytes = 362680
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 323456
+cache_julia_reachable_bytes = 597528
+age = 120
+valid = true
+capacity_items = 40432
+live_items = 19991
+id_incidence_julia_reachable_bytes = 558312
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 443704
+cache_julia_reachable_bytes = 717776
+age = 239
+valid = true
+capacity_items = 55463
+live_items = 24948
+id_incidence_julia_reachable_bytes = 678560
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 127600
+cache_julia_reachable_bytes = 401672
+age = 0
+valid = true
+capacity_items = 15950
+live_items = 15950
+id_incidence_julia_reachable_bytes = 362456
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 129720
+cache_julia_reachable_bytes = 403792
+age = 1
+valid = true
+capacity_items = 16215
+live_items = 15915
+id_incidence_julia_reachable_bytes = 364576
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 289312
+cache_julia_reachable_bytes = 563384
+age = 120
+valid = true
+capacity_items = 36164
+live_items = 19267
+id_incidence_julia_reachable_bytes = 524168
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 432856
+cache_julia_reachable_bytes = 706928
+age = 239
+valid = true
+capacity_items = 54107
+live_items = 24218
+id_incidence_julia_reachable_bytes = 667712
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 124968
+cache_julia_reachable_bytes = 399040
+age = 0
+valid = true
+capacity_items = 15621
+live_items = 15621
+id_incidence_julia_reachable_bytes = 359824
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 127368
+cache_julia_reachable_bytes = 401440
+age = 1
+valid = true
+capacity_items = 15921
+live_items = 15593
+id_incidence_julia_reachable_bytes = 362224
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 230656
+cache_julia_reachable_bytes = 504728
+age = 120
+valid = true
+capacity_items = 28832
+live_items = 17209
+id_incidence_julia_reachable_bytes = 465512
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 402192
+cache_julia_reachable_bytes = 676264
+age = 239
+valid = true
+capacity_items = 50274
+live_items = 22928
+id_incidence_julia_reachable_bytes = 637048
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 135288
+cache_julia_reachable_bytes = 409360
+age = 0
+valid = true
+capacity_items = 16911
+live_items = 16911
+id_incidence_julia_reachable_bytes = 370144
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 169808
+cache_julia_reachable_bytes = 443880
+age = 1
+valid = true
+capacity_items = 21226
+live_items = 16934
+id_incidence_julia_reachable_bytes = 404664
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 271816
+cache_julia_reachable_bytes = 545888
+age = 120
+valid = true
+capacity_items = 33977
+live_items = 17944
+id_incidence_julia_reachable_bytes = 506672
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 366328
+cache_julia_reachable_bytes = 640400
+age = 239
+valid = true
+capacity_items = 45791
+live_items = 21221
+id_incidence_julia_reachable_bytes = 601184
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 121392
+cache_julia_reachable_bytes = 395464
+age = 0
+valid = true
+capacity_items = 15174
+live_items = 15174
+id_incidence_julia_reachable_bytes = 356248
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 123448
+cache_julia_reachable_bytes = 397520
+age = 1
+valid = true
+capacity_items = 15431
+live_items = 15177
+id_incidence_julia_reachable_bytes = 358304
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 267136
+cache_julia_reachable_bytes = 541208
+age = 120
+valid = true
+capacity_items = 33392
+live_items = 16737
+id_incidence_julia_reachable_bytes = 501992
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 376064
+cache_julia_reachable_bytes = 650136
+age = 239
+valid = true
+capacity_items = 47008
+live_items = 20996
+id_incidence_julia_reachable_bytes = 610920
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 122040
+cache_julia_reachable_bytes = 396112
+age = 0
+valid = true
+capacity_items = 15255
+live_items = 15255
+id_incidence_julia_reachable_bytes = 356896
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 131296
+cache_julia_reachable_bytes = 405368
+age = 1
+valid = true
+capacity_items = 16412
+live_items = 15080
+id_incidence_julia_reachable_bytes = 366152
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 312104
+cache_julia_reachable_bytes = 586176
+age = 120
+valid = true
+capacity_items = 39013
+live_items = 19476
+id_incidence_julia_reachable_bytes = 546960
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 461928
+cache_julia_reachable_bytes = 736000
+age = 239
+valid = true
+capacity_items = 57741
+live_items = 25379
+id_incidence_julia_reachable_bytes = 696784
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 124888
+cache_julia_reachable_bytes = 398960
+age = 0
+valid = true
+capacity_items = 15611
+live_items = 15611
+id_incidence_julia_reachable_bytes = 359744
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 129712
+cache_julia_reachable_bytes = 403784
+age = 1
+valid = true
+capacity_items = 16214
+live_items = 15633
+id_incidence_julia_reachable_bytes = 364568
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 319152
+cache_julia_reachable_bytes = 593224
+age = 120
+valid = true
+capacity_items = 39894
+live_items = 19617
+id_incidence_julia_reachable_bytes = 554008
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 473208
+cache_julia_reachable_bytes = 747280
+age = 239
+valid = true
+capacity_items = 59151
+live_items = 26402
+id_incidence_julia_reachable_bytes = 708064
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 126688
+cache_julia_reachable_bytes = 400760
+age = 0
+valid = true
+capacity_items = 15836
+live_items = 15836
+id_incidence_julia_reachable_bytes = 361544
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 126800
+cache_julia_reachable_bytes = 400872
+age = 1
+valid = true
+capacity_items = 15850
+live_items = 15838
+id_incidence_julia_reachable_bytes = 361656
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 303072
+cache_julia_reachable_bytes = 577144
+age = 120
+valid = true
+capacity_items = 37884
+live_items = 19236
+id_incidence_julia_reachable_bytes = 537928
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 464216
+cache_julia_reachable_bytes = 738288
+age = 239
+valid = true
+capacity_items = 58027
+live_items = 24128
+id_incidence_julia_reachable_bytes = 699072
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 129904
+cache_julia_reachable_bytes = 403976
+age = 0
+valid = true
+capacity_items = 16238
+live_items = 16238
+id_incidence_julia_reachable_bytes = 364760
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 142656
+cache_julia_reachable_bytes = 416728
+age = 1
+valid = true
+capacity_items = 17832
+live_items = 16113
+id_incidence_julia_reachable_bytes = 377512
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 321992
+cache_julia_reachable_bytes = 596064
+age = 120
+valid = true
+capacity_items = 40249
+live_items = 19673
+id_incidence_julia_reachable_bytes = 556848
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 479504
+cache_julia_reachable_bytes = 753576
+age = 239
+valid = true
+capacity_items = 59938
+live_items = 25136
+id_incidence_julia_reachable_bytes = 714360
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 133704
+cache_julia_reachable_bytes = 407776
+age = 0
+valid = true
+capacity_items = 16713
+live_items = 16713
+id_incidence_julia_reachable_bytes = 368560
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 169384
+cache_julia_reachable_bytes = 443456
+age = 1
+valid = true
+capacity_items = 21173
+live_items = 16637
+id_incidence_julia_reachable_bytes = 404240
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 347424
+cache_julia_reachable_bytes = 621496
+age = 120
+valid = true
+capacity_items = 43428
+live_items = 20559
+id_incidence_julia_reachable_bytes = 582280
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 491168
+cache_julia_reachable_bytes = 765240
+age = 239
+valid = true
+capacity_items = 61396
+live_items = 27319
+id_incidence_julia_reachable_bytes = 726024
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 141952
+cache_julia_reachable_bytes = 416024
+age = 0
+valid = true
+capacity_items = 17744
+live_items = 17744
+id_incidence_julia_reachable_bytes = 376808
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 159632
+cache_julia_reachable_bytes = 433704
+age = 1
+valid = true
+capacity_items = 19954
+live_items = 17656
+id_incidence_julia_reachable_bytes = 394488
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 377768
+cache_julia_reachable_bytes = 651840
+age = 120
+valid = true
+capacity_items = 47221
+live_items = 21786
+id_incidence_julia_reachable_bytes = 612624
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 561320
+cache_julia_reachable_bytes = 835392
+age = 239
+valid = true
+capacity_items = 70165
+live_items = 28075
+id_incidence_julia_reachable_bytes = 796176
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 157576
+cache_julia_reachable_bytes = 431648
+age = 0
+valid = true
+capacity_items = 19697
+live_items = 19697
+id_incidence_julia_reachable_bytes = 392432
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 209192
+cache_julia_reachable_bytes = 483264
+age = 1
+valid = true
+capacity_items = 26149
+live_items = 19399
+id_incidence_julia_reachable_bytes = 444048
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 450760
+cache_julia_reachable_bytes = 724832
+age = 120
+valid = true
+capacity_items = 56345
+live_items = 26016
+id_incidence_julia_reachable_bytes = 685616
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 645280
+cache_julia_reachable_bytes = 919352
+age = 239
+valid = true
+capacity_items = 80660
+live_items = 34207
+id_incidence_julia_reachable_bytes = 880136
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 149272
+cache_julia_reachable_bytes = 423344
+age = 0
+valid = true
+capacity_items = 18659
+live_items = 18659
+id_incidence_julia_reachable_bytes = 384128
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 227744
+cache_julia_reachable_bytes = 501816
+age = 1
+valid = true
+capacity_items = 28468
+live_items = 18695
+id_incidence_julia_reachable_bytes = 462600
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 397944
+cache_julia_reachable_bytes = 672016
+age = 120
+valid = true
+capacity_items = 49743
+live_items = 21528
+id_incidence_julia_reachable_bytes = 632800
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 548672
+cache_julia_reachable_bytes = 822744
+age = 239
+valid = true
+capacity_items = 68584
+live_items = 27897
+id_incidence_julia_reachable_bytes = 783528
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 119760
+cache_julia_reachable_bytes = 393832
+age = 0
+valid = true
+capacity_items = 14970
+live_items = 14970
+id_incidence_julia_reachable_bytes = 354616
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 129848
+cache_julia_reachable_bytes = 403920
+age = 1
+valid = true
+capacity_items = 16231
+live_items = 14923
+id_incidence_julia_reachable_bytes = 364704
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 267456
+cache_julia_reachable_bytes = 541528
+age = 120
+valid = true
+capacity_items = 33432
+live_items = 17140
+id_incidence_julia_reachable_bytes = 502312
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 441184
+cache_julia_reachable_bytes = 715256
+age = 239
+valid = true
+capacity_items = 55148
+live_items = 23385
+id_incidence_julia_reachable_bytes = 676040
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 136088
+cache_julia_reachable_bytes = 410160
+age = 0
+valid = true
+capacity_items = 17011
+live_items = 17011
+id_incidence_julia_reachable_bytes = 370944
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 136256
+cache_julia_reachable_bytes = 410328
+age = 1
+valid = true
+capacity_items = 17032
+live_items = 16975
+id_incidence_julia_reachable_bytes = 371112
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 338368
+cache_julia_reachable_bytes = 612440
+age = 120
+valid = true
+capacity_items = 42296
+live_items = 20332
+id_incidence_julia_reachable_bytes = 573224
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 562048
+cache_julia_reachable_bytes = 836120
+age = 239
+valid = true
+capacity_items = 70256
+live_items = 31125
+id_incidence_julia_reachable_bytes = 796904
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 119808
+cache_julia_reachable_bytes = 393880
+age = 0
+valid = true
+capacity_items = 14976
+live_items = 14976
+id_incidence_julia_reachable_bytes = 354664
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 129728
+cache_julia_reachable_bytes = 403800
+age = 1
+valid = true
+capacity_items = 16216
+live_items = 14947
+id_incidence_julia_reachable_bytes = 364584
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 368000
+cache_julia_reachable_bytes = 642072
+age = 120
+valid = true
+capacity_items = 46000
+live_items = 21177
+id_incidence_julia_reachable_bytes = 602856
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 613104
+cache_julia_reachable_bytes = 887176
+age = 239
+valid = true
+capacity_items = 76638
+live_items = 32417
+id_incidence_julia_reachable_bytes = 847960
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 122328
+cache_julia_reachable_bytes = 396400
+age = 0
+valid = true
+capacity_items = 15291
+live_items = 15291
+id_incidence_julia_reachable_bytes = 357184
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 127304
+cache_julia_reachable_bytes = 401376
+age = 1
+valid = true
+capacity_items = 15913
+live_items = 15294
+id_incidence_julia_reachable_bytes = 362160
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 432968
+cache_julia_reachable_bytes = 707040
+age = 120
+valid = true
+capacity_items = 54121
+live_items = 24023
+id_incidence_julia_reachable_bytes = 667824
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 650744
+cache_julia_reachable_bytes = 924816
+age = 239
+valid = true
+capacity_items = 81343
+live_items = 31770
+id_incidence_julia_reachable_bytes = 885600
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 126568
+cache_julia_reachable_bytes = 400640
+age = 0
+valid = true
+capacity_items = 15821
+live_items = 15821
+id_incidence_julia_reachable_bytes = 361424
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 151672
+cache_julia_reachable_bytes = 425744
+age = 1
+valid = true
+capacity_items = 18959
+live_items = 15840
+id_incidence_julia_reachable_bytes = 386528
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 345064
+cache_julia_reachable_bytes = 619136
+age = 120
+valid = true
+capacity_items = 43133
+live_items = 19184
+id_incidence_julia_reachable_bytes = 579920
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 511000
+cache_julia_reachable_bytes = 785072
+age = 239
+valid = true
+capacity_items = 63875
+live_items = 25171
+id_incidence_julia_reachable_bytes = 745856
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 108928
+cache_julia_reachable_bytes = 383000
+age = 0
+valid = true
+capacity_items = 13616
+live_items = 13616
+id_incidence_julia_reachable_bytes = 343784
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 109280
+cache_julia_reachable_bytes = 383352
+age = 1
+valid = true
+capacity_items = 13660
+live_items = 13620
+id_incidence_julia_reachable_bytes = 344136
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 246416
+cache_julia_reachable_bytes = 520488
+age = 120
+valid = true
+capacity_items = 30802
+live_items = 15945
+id_incidence_julia_reachable_bytes = 481272
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 315200
+cache_julia_reachable_bytes = 589272
+age = 239
+valid = true
+capacity_items = 39400
+live_items = 18074
+id_incidence_julia_reachable_bytes = 550056
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 120136
+cache_julia_reachable_bytes = 394208
+age = 0
+valid = true
+capacity_items = 15017
+live_items = 15017
+id_incidence_julia_reachable_bytes = 354992
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 148032
+cache_julia_reachable_bytes = 422104
+age = 1
+valid = true
+capacity_items = 18504
+live_items = 15021
+id_incidence_julia_reachable_bytes = 382888
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 274968
+cache_julia_reachable_bytes = 549040
+age = 120
+valid = true
+capacity_items = 34371
+live_items = 16615
+id_incidence_julia_reachable_bytes = 509824
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 412328
+cache_julia_reachable_bytes = 686400
+age = 239
+valid = true
+capacity_items = 51541
+live_items = 21152
+id_incidence_julia_reachable_bytes = 647184
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 105408
+cache_julia_reachable_bytes = 379480
+age = 0
+valid = true
+capacity_items = 13176
+live_items = 13176
+id_incidence_julia_reachable_bytes = 340264
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 113232
+cache_julia_reachable_bytes = 387304
+age = 1
+valid = true
+capacity_items = 14154
+live_items = 13179
+id_incidence_julia_reachable_bytes = 348088
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 230136
+cache_julia_reachable_bytes = 504208
+age = 120
+valid = true
+capacity_items = 28767
+live_items = 14947
+id_incidence_julia_reachable_bytes = 464992
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 323008
+cache_julia_reachable_bytes = 597080
+age = 239
+valid = true
+capacity_items = 40376
+live_items = 18100
+id_incidence_julia_reachable_bytes = 557864
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 108408
+cache_julia_reachable_bytes = 382480
+age = 0
+valid = true
+capacity_items = 13551
+live_items = 13551
+id_incidence_julia_reachable_bytes = 343264
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 123768
+cache_julia_reachable_bytes = 397840
+age = 1
+valid = true
+capacity_items = 15471
+live_items = 13581
+id_incidence_julia_reachable_bytes = 358624
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 281120
+cache_julia_reachable_bytes = 555192
+age = 120
+valid = true
+capacity_items = 35140
+live_items = 16612
+id_incidence_julia_reachable_bytes = 515976
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 365784
+cache_julia_reachable_bytes = 639856
+age = 239
+valid = true
+capacity_items = 45723
+live_items = 19834
+id_incidence_julia_reachable_bytes = 600640
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 124432
+cache_julia_reachable_bytes = 398504
+age = 0
+valid = true
+capacity_items = 15554
+live_items = 15554
+id_incidence_julia_reachable_bytes = 359288
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 129208
+cache_julia_reachable_bytes = 403280
+age = 1
+valid = true
+capacity_items = 16151
+live_items = 15468
+id_incidence_julia_reachable_bytes = 364064
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 269952
+cache_julia_reachable_bytes = 544024
+age = 120
+valid = true
+capacity_items = 33744
+live_items = 17267
+id_incidence_julia_reachable_bytes = 504808
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 340008
+cache_julia_reachable_bytes = 614080
+age = 239
+valid = true
+capacity_items = 42501
+live_items = 18471
+id_incidence_julia_reachable_bytes = 574864
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 113024
+cache_julia_reachable_bytes = 387096
+age = 0
+valid = true
+capacity_items = 14128
+live_items = 14128
+id_incidence_julia_reachable_bytes = 347880
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 131472
+cache_julia_reachable_bytes = 405544
+age = 1
+valid = true
+capacity_items = 16434
+live_items = 14157
+id_incidence_julia_reachable_bytes = 366328
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 252688
+cache_julia_reachable_bytes = 526760
+age = 120
+valid = true
+capacity_items = 31586
+live_items = 15581
+id_incidence_julia_reachable_bytes = 487544
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 384760
+cache_julia_reachable_bytes = 658832
+age = 239
+valid = true
+capacity_items = 48095
+live_items = 19757
+id_incidence_julia_reachable_bytes = 619616
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 112584
+cache_julia_reachable_bytes = 386656
+age = 0
+valid = true
+capacity_items = 14073
+live_items = 14073
+id_incidence_julia_reachable_bytes = 347440
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 114480
+cache_julia_reachable_bytes = 388552
+age = 1
+valid = true
+capacity_items = 14310
+live_items = 14075
+id_incidence_julia_reachable_bytes = 349336
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 251368
+cache_julia_reachable_bytes = 525440
+age = 120
+valid = true
+capacity_items = 31421
+live_items = 15402
+id_incidence_julia_reachable_bytes = 486224
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 288024
+cache_julia_reachable_bytes = 562096
+age = 239
+valid = true
+capacity_items = 36003
+live_items = 15565
+id_incidence_julia_reachable_bytes = 522880
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4892
+value_payload_capacity_bytes = 104720
+cache_julia_reachable_bytes = 378792
+age = 0
+valid = true
+capacity_items = 13090
+live_items = 13090
+id_incidence_julia_reachable_bytes = 339576
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 108856
+cache_julia_reachable_bytes = 382928
+age = 1
+valid = true
+capacity_items = 13607
+live_items = 12933
+id_incidence_julia_reachable_bytes = 343712
+[[cache_memory_samples]]
+kind = "update"
+dimension = 4892
+value_payload_capacity_bytes = 215536
+cache_julia_reachable_bytes = 489608
+age = 120
+valid = true
+capacity_items = 26942
+live_items = 14198
+id_incidence_julia_reachable_bytes = 450392
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4964
+value_payload_capacity_bytes = 39712
+cache_julia_reachable_bytes = 317816
+age = 0
+valid = true
+capacity_items = 4964
+live_items = 4964
+id_incidence_julia_reachable_bytes = 278024
+[[cache_memory_samples]]
+kind = "build"
+dimension = 4964
+value_payload_capacity_bytes = 115640
+cache_julia_reachable_bytes = 393744
+age = 0
+valid = true
+capacity_items = 14455
+live_items = 14455
+id_incidence_julia_reachable_bytes = 353952
+[[cache_memory_samples]]
+kind = "end"
+dimension = 4964
+value_payload_capacity_bytes = 115640
+cache_julia_reachable_bytes = 393744
+age = 0
+valid = true
+capacity_items = 14455
+live_items = 14455
+id_incidence_julia_reachable_bytes = 353952
+
+[joint_work]
+quality_full_fallbacks = 27
+quality_cache_entries = 90421
+quality_oracle_checks = 6787
+multiplier_bound = 8454
+quality_entries = 105445296
+capture_values = 74558972
+attempts = 15241
+quality_checks = 6787
+captures = 15241
+multiplier_bits = 245
+sparse_quality_rows = 19143
+full_quality_fallback_entries = 518305
+sparse_quality_entries = 90421
+quality_sparse_calls = 6760
+native_updates = 8699
+
+[ftran_clock]
+single_calls = 0
+enabled = false
+single_ns = 0x00
+paired_ns = 0x00
+paired_calls = 0
+hooks = []
+
+[paired_rhs_layout]
+audit_calls = 15241
+audit_fallbacks = 0
+simd = false
+interleaved = true
+observed_payload_max_bytes = 156544
+live_payload_bytes = 156544
+
+[ast_body_checks]
+original_certificate_body = true
+prototype_pinned_unchanged = true
+
+[paired_ftran]
+samples = []
+plain_numeric_scratch_bytes = 78272
+enabled = true
+live_states = 1
+oracle = true
+
+    [paired_ftran.counts]
+    pairs_computed = 15241
+    pairs_consumed = 15241
+    oracle_equal = 15241
+
+[invalidations]
+
+[btran]
+enabled = true
+audit_oracle_factors = 1
+audit = true
+
+    [btran.source_checks]
+    native_commit_prefix_tail_inverse = true
+    original_capture_body = true
+    root_original_native_fallback_inverse = true
+    original_admission_inverse = true
+
+    [btran.counts]
+    native_pivot_additions = 1757
+    certificate_divisions = 9713
+    oracle_initializations = 64
+    oracle_reuse_equal = 6542
+    admission_attempts = 15241
+    quality_accepted = 6787
+    oracle_update_equal = 15241
+    oracle_canonical_checks = 254
+    reason_multiplier_bound = 8454
+    union_columns = 21555
+    reason_accepted = 6542
+    mark_clear_elements = 6787
+    certificate_additions = 39038
+    captured_elements = 74558972
+    union_incidence_entries = 173824
+    certificate_coefficient_reads = 144043
+    captures = 15241
+    reason_multiplier_bits = 245
+
+[spike_source_checks]
+rotation_inverse = true
+lookup_and_reconstruction_original = true
+saved_root_body = true
+all_original_guard_prefix = true
+root_inverse = true
+native_inverse = true
+copy_observer_original_body = true
+
+[lower_proof_source_checks]
+original_L_validation_loop_byteexact = true
+
+[memory]
+dimension = 4964
+incidence_julia_reachable_bytes = 353952
+factor_julia_reachable_bytes = 2700920
+
+[btran_memory]
+joint_reachable_bytes = 278496
+affected_capacity_bytes = 0
+support_capacity_bytes = 0
+joint_capacity_bytes = 277984
+joint_logical_payload_bytes = 277984
+
+[adaptive_ftran]
+enabled = true
+plain_numeric_scratch_bytes = 0
+density_threshold = "1/5 performance only"
+proofs_hold_only_weak_lower = true
+audit = true
+work_instrumented = true
+audit_scratch_bytes = 157696
+proof_contexts_alive = 2
+
+    [adaptive_ftran.stage_counts]
+    lower_terms = 74015199
+    upper_terms = 392223932
+    lower_skipped_columns = 88513626
+    upper_skipped_columns = 75938064
+
+    [adaptive_ftran.counts]
+    upper_exact_rhs = 48673
+    lower_proof_builds = 66
+    lower_pair_calls = 15241
+    lower_single_calls = 2950
+    upper_single_calls = 18191
+    lower_proof_entries = 639157
+    upper_sparse_rhs = 18155
+    lower_exact_rhs = 33432
+    upper_pair_calls = 15241
+    lower_sparse_rhs = 18157
+
+    [adaptive_ftran.source_checks]
+    pair_upper_stage_only = true
+    pair_lower_stage_only = true
+    finish_dispatch = true
+    pair_seed_init = true
+    pair_seed_existing_scaling = true
+    pair_upper_seed_existing_copy = true
+    pair_dispatch = true
+    single_lower_call_only = true
+    finish_seed_during_existing_copy = true
+    single_upper_stage_only = true
+
+[pair_source_checks]
+dse_inverse = true
+iteration_inverse = true
+weights_inverse = true
+
+[sparse_route]
+version = "candidate"
+enabled = true
+work_instrumented = true
+
+    [sparse_route.source_checks]
+    prepared_lower_copy_inverse = true
+
+    [sparse_route.counts]
+    lower_identity_or_unsupported = 168
+    native_upper_terms = 797216
+    lower_index_allocated_entries = 38770
+    lower_initial_nonzeros = 1856098
+    history_operations_scanned = 29461879
+    lower_seed_entries = 63698732
+    history_permutation_entries = 74906520
+    contexts = 1
+    lower_graph_visits = 9667439
+    lower_validation_entries = 934920
+    lower_sparse = 8514
+    lower_copy_and_scale_entries = 149813040
+    upper_graph_visits = 4412581
+    lower_graph_builds = 63
+    unit_work_initialization_entries = 74558972
+    lower_columns_scanned = 74906520
+    invalidations = 63
+    upper_signed_zero_stores = 58651884
+    upper_terms = 13577103
+    upper_sparse = 13189
+    identity_lower = 1
+    native_lower_terms = 37296424
+    lower_dense_fallback = 4507
+    lower_terms = 2540238
+    zero_sign_terms = 10048091
+    upper_columns_scanned = 59017456
+    upper_column_divisions = 9657403
+    lower_build_entries = 925684
+    lower_pointer_restore_entries = 308196
+    upper_short_suffix = 2052
+
+[grouped_history]
+index_terms_scanned = 278979
+peak_group_capacity_bytes = 21888
+fallbacks = 0
+enabled = true
+owner_switches = 66
+calls = 15312
+original_reads = 29461879
+group_reads = 2325280
+
+[reuse_slim]
+enabled = true
+row_certificate = false
+audit = true
+
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 353824
+    affected_capacity_bytes = 1072
+    support_capacity_bytes = 1072
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 353296
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 353824
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 353296
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 357024
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 356496
+    joint_logical_payload_bytes = 352232
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 357024
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 356496
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 357024
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 356496
+    joint_logical_payload_bytes = 352272
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 357024
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 356496
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 357024
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 356496
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 357024
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 356496
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 357024
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 356496
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 357024
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 356496
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 357024
+    affected_capacity_bytes = 272
+    support_capacity_bytes = 272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 356496
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 357024
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 356496
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 357024
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 356496
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 357024
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 356496
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 357024
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 10944
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 356496
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 357024
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 356496
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 357024
+    affected_capacity_bytes = 5464
+    support_capacity_bytes = 10944
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 356496
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 357024
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 356496
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 357024
+    affected_capacity_bytes = 1072
+    support_capacity_bytes = 1072
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 356496
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 357024
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 356496
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 357024
+    affected_capacity_bytes = 1072
+    support_capacity_bytes = 1072
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 356496
+    joint_logical_payload_bytes = 352232
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 357024
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 356496
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 357024
+    affected_capacity_bytes = 10944
+    support_capacity_bytes = 10944
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 356496
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 357024
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 356496
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 10944
+    support_capacity_bytes = 10944
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352288
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 1072
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352240
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 5464
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352232
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352232
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 1072
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 24
+    support_capacity_bytes = 24
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352744
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352232
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 1072
+    support_capacity_bytes = 1072
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352256
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 1072
+    support_capacity_bytes = 1072
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352248
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4264
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4320
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 1072
+    support_capacity_bytes = 1072
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 24
+    support_capacity_bytes = 24
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 1072
+    support_capacity_bytes = 1072
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352240
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 5472
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352232
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352256
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 2128
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352248
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 1072
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 2144
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 10944
+    support_capacity_bytes = 10944
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 353504
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352232
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352232
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 10944
+    support_capacity_bytes = 10944
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352256
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352824
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4304
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 2152
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352232
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 10944
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352296
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352248
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352304
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 10944
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352232
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4272
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 4296
+    support_capacity_bytes = 4272
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4892
+    joint_reachable_bytes = 363696
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 363168
+    joint_logical_payload_bytes = 352224
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "pre_refactor"
+    dimension = 4964
+    joint_reachable_bytes = 278496
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 277984
+    joint_logical_payload_bytes = 277984
+    [[reuse_slim.samples]]
+    audit_quality_oracle_capacity_bytes = 234816
+    kind = "post_refactor"
+    dimension = 4964
+    joint_reachable_bytes = 278496
+    affected_capacity_bytes = 0
+    support_capacity_bytes = 0
+    new_proof_vector_bytes = 0
+    joint_capacity_bytes = 277984
+    joint_logical_payload_bytes = 277984
+
+    [reuse_slim.source_checks]
+    explicit_owned_scratch_input = true
+    original_quality_row_body_saved = true
+    chain_and_fused_builder_inverse = true
+    reference_atomic_refactor_body_saved = true
+    original_admission_and_quality_enclosure_unchanged = true
+    original_certificate_body_saved = true
+
+    [reuse_slim.counts]
+    scratch_reused = 64
+    reused_dimension = 313160
+
+[input_shape]
+nonzeros = 155520
+columns = 21600
+rows = 4964
+
+[row_source_inverses]
+sized-defer = true
+setter-row = true
+setter-delete = true
+build-stage = true
+build-publish = true
+native-context = true
+setter-insert = true
+root-exception-commit = true
+native-remove = true
+complete-eliminate-inverse = true
+complete-setter-inverse = true
+native-owned-rotation = true
+root-kernel = true
+complete-chain-inverse = true
+setter-overwrite = true
+native-eliminate = true
+owned-construction = true
+complete-root-inverse = true
+root-joint = true
+chain-load = true
+root-context = true
+native-insert = true
+eliminate-setters = true
+owned-field = true
+sized-no-growth = true
+root-result = true
+sized-fill = true
+complete-native-inverse = true
+eliminate-context = true
+main-row-getter = true
+setter-avoid-duplicate-maps = true
+setter-context = true
+native-setter = true
+build-existing-pass = true
+
+[capture_permutation]
+enabled = true
+calls = 15241
+entries = 74558972
+
+[core_options]
+presolve_column_dominance = "false"
+native_pivot_policy = ":default"
+simplex_strategy = ":legacy"
+basis_refactorization = ":native"
+time_limit = "Inf"
+partial_pricing = "false"
+scaling = ":auto"
+presolve_row_sparsification = "false"
+dual_row_adapter = "false"
+zero_tolerance = "1.0e-12"
+primal_tolerance = "1.0e-7"
+iteration_limit = "9223372036854775807"
+pricing = ":steepest_edge"
+log_level = "Debug"
+verbose = "false"
+algorithm = ":dual"
+presolve = "true"
+presolve_column_merging = "false"
+dual_tolerance = "1.0e-7"
+refactorization_interval = "240"
+
+[spike]
+new_retained_numeric_plain_bytes = 0
+enabled = true
+audit = true
+audit_scratch_bytes = 39136
+
+    [spike.counts]
+    oracle_borrow_equal = 12360
+    reconstructions = 2881
+    borrow_hits = 12360
+    borrowed_elements = 60465120
+
+[fused_source_checks]
+original_canonical_finite_diagonal_predicates = true
+existing_backend_constructor_inverse = true
+original_scaling_helper_and_unit_lower_predicate = true
+cold_factory_and_atomic_refactor_only = true
+
+[order_source_checks]
+complete-eliminate-inverse-order-consumer = true
+transpose-original-branches-preserved = true
+complete-setter-inverse-order-consumer = true
+affected-union-original-inverse = true
+complete-native-inverse-order-consumer = true
+
+[fused_build]
+enabled = true
+audit = true
+new_retained_numeric_bytes = 0
+
+    [[fused_build.samples]]
+    row_value_capacity = 4892
+    dimension = 4892
+    upper_entries = 4892
+    upper_capacity = 4892
+    upper_index_capacity = 4892
+    row_index_capacity = 4892
+    [[fused_build.samples]]
+    row_value_capacity = 5994
+    dimension = 4892
+    upper_entries = 5994
+    upper_capacity = 5994
+    upper_index_capacity = 5994
+    row_index_capacity = 5994
+    [[fused_build.samples]]
+    row_value_capacity = 6954
+    dimension = 4892
+    upper_entries = 6954
+    upper_capacity = 6954
+    upper_index_capacity = 6954
+    row_index_capacity = 6954
+    [[fused_build.samples]]
+    row_value_capacity = 8191
+    dimension = 4892
+    upper_entries = 8191
+    upper_capacity = 8191
+    upper_index_capacity = 8191
+    row_index_capacity = 8191
+    [[fused_build.samples]]
+    row_value_capacity = 9345
+    dimension = 4892
+    upper_entries = 9345
+    upper_capacity = 9345
+    upper_index_capacity = 9345
+    row_index_capacity = 9345
+    [[fused_build.samples]]
+    row_value_capacity = 9525
+    dimension = 4892
+    upper_entries = 9525
+    upper_capacity = 9525
+    upper_index_capacity = 9525
+    row_index_capacity = 9525
+    [[fused_build.samples]]
+    row_value_capacity = 9959
+    dimension = 4892
+    upper_entries = 9959
+    upper_capacity = 9959
+    upper_index_capacity = 9959
+    row_index_capacity = 9959
+    [[fused_build.samples]]
+    row_value_capacity = 10357
+    dimension = 4892
+    upper_entries = 10357
+    upper_capacity = 10357
+    upper_index_capacity = 10357
+    row_index_capacity = 10357
+    [[fused_build.samples]]
+    row_value_capacity = 11489
+    dimension = 4892
+    upper_entries = 11489
+    upper_capacity = 11489
+    upper_index_capacity = 11489
+    row_index_capacity = 11489
+    [[fused_build.samples]]
+    row_value_capacity = 11279
+    dimension = 4892
+    upper_entries = 11279
+    upper_capacity = 11279
+    upper_index_capacity = 11279
+    row_index_capacity = 11279
+    [[fused_build.samples]]
+    row_value_capacity = 10959
+    dimension = 4892
+    upper_entries = 10959
+    upper_capacity = 10959
+    upper_index_capacity = 10959
+    row_index_capacity = 10959
+    [[fused_build.samples]]
+    row_value_capacity = 11794
+    dimension = 4892
+    upper_entries = 11794
+    upper_capacity = 11794
+    upper_index_capacity = 11794
+    row_index_capacity = 11794
+    [[fused_build.samples]]
+    row_value_capacity = 12178
+    dimension = 4892
+    upper_entries = 12178
+    upper_capacity = 12178
+    upper_index_capacity = 12178
+    row_index_capacity = 12178
+    [[fused_build.samples]]
+    row_value_capacity = 12187
+    dimension = 4892
+    upper_entries = 12187
+    upper_capacity = 12187
+    upper_index_capacity = 12187
+    row_index_capacity = 12187
+    [[fused_build.samples]]
+    row_value_capacity = 12431
+    dimension = 4892
+    upper_entries = 12431
+    upper_capacity = 12431
+    upper_index_capacity = 12431
+    row_index_capacity = 12431
+    [[fused_build.samples]]
+    row_value_capacity = 12386
+    dimension = 4892
+    upper_entries = 12386
+    upper_capacity = 12386
+    upper_index_capacity = 12386
+    row_index_capacity = 12386
+    [[fused_build.samples]]
+    row_value_capacity = 12809
+    dimension = 4892
+    upper_entries = 12809
+    upper_capacity = 12809
+    upper_index_capacity = 12809
+    row_index_capacity = 12809
+    [[fused_build.samples]]
+    row_value_capacity = 13200
+    dimension = 4892
+    upper_entries = 13200
+    upper_capacity = 13200
+    upper_index_capacity = 13200
+    row_index_capacity = 13200
+    [[fused_build.samples]]
+    row_value_capacity = 13153
+    dimension = 4892
+    upper_entries = 13153
+    upper_capacity = 13153
+    upper_index_capacity = 13153
+    row_index_capacity = 13153
+    [[fused_build.samples]]
+    row_value_capacity = 13361
+    dimension = 4892
+    upper_entries = 13361
+    upper_capacity = 13361
+    upper_index_capacity = 13361
+    row_index_capacity = 13361
+    [[fused_build.samples]]
+    row_value_capacity = 13601
+    dimension = 4892
+    upper_entries = 13601
+    upper_capacity = 13601
+    upper_index_capacity = 13601
+    row_index_capacity = 13601
+    [[fused_build.samples]]
+    row_value_capacity = 13811
+    dimension = 4892
+    upper_entries = 13811
+    upper_capacity = 13811
+    upper_index_capacity = 13811
+    row_index_capacity = 13811
+    [[fused_build.samples]]
+    row_value_capacity = 14062
+    dimension = 4892
+    upper_entries = 14062
+    upper_capacity = 14062
+    upper_index_capacity = 14062
+    row_index_capacity = 14062
+    [[fused_build.samples]]
+    row_value_capacity = 14400
+    dimension = 4892
+    upper_entries = 14400
+    upper_capacity = 14400
+    upper_index_capacity = 14400
+    row_index_capacity = 14400
+    [[fused_build.samples]]
+    row_value_capacity = 14520
+    dimension = 4892
+    upper_entries = 14520
+    upper_capacity = 14520
+    upper_index_capacity = 14520
+    row_index_capacity = 14520
+    [[fused_build.samples]]
+    row_value_capacity = 14314
+    dimension = 4892
+    upper_entries = 14314
+    upper_capacity = 14314
+    upper_index_capacity = 14314
+    row_index_capacity = 14314
+    [[fused_build.samples]]
+    row_value_capacity = 14536
+    dimension = 4892
+    upper_entries = 14536
+    upper_capacity = 14536
+    upper_index_capacity = 14536
+    row_index_capacity = 14536
+    [[fused_build.samples]]
+    row_value_capacity = 14532
+    dimension = 4892
+    upper_entries = 14532
+    upper_capacity = 14532
+    upper_index_capacity = 14532
+    row_index_capacity = 14532
+    [[fused_build.samples]]
+    row_value_capacity = 14766
+    dimension = 4892
+    upper_entries = 14766
+    upper_capacity = 14766
+    upper_index_capacity = 14766
+    row_index_capacity = 14766
+    [[fused_build.samples]]
+    row_value_capacity = 14947
+    dimension = 4892
+    upper_entries = 14947
+    upper_capacity = 14947
+    upper_index_capacity = 14947
+    row_index_capacity = 14947
+    [[fused_build.samples]]
+    row_value_capacity = 15187
+    dimension = 4892
+    upper_entries = 15187
+    upper_capacity = 15187
+    upper_index_capacity = 15187
+    row_index_capacity = 15187
+    [[fused_build.samples]]
+    row_value_capacity = 15361
+    dimension = 4892
+    upper_entries = 15361
+    upper_capacity = 15361
+    upper_index_capacity = 15361
+    row_index_capacity = 15361
+    [[fused_build.samples]]
+    row_value_capacity = 15450
+    dimension = 4892
+    upper_entries = 15450
+    upper_capacity = 15450
+    upper_index_capacity = 15450
+    row_index_capacity = 15450
+    [[fused_build.samples]]
+    row_value_capacity = 15234
+    dimension = 4892
+    upper_entries = 15234
+    upper_capacity = 15234
+    upper_index_capacity = 15234
+    row_index_capacity = 15234
+    [[fused_build.samples]]
+    row_value_capacity = 15241
+    dimension = 4892
+    upper_entries = 15241
+    upper_capacity = 15241
+    upper_index_capacity = 15241
+    row_index_capacity = 15241
+    [[fused_build.samples]]
+    row_value_capacity = 16517
+    dimension = 4892
+    upper_entries = 16517
+    upper_capacity = 16517
+    upper_index_capacity = 16517
+    row_index_capacity = 16517
+    [[fused_build.samples]]
+    row_value_capacity = 15612
+    dimension = 4892
+    upper_entries = 15612
+    upper_capacity = 15612
+    upper_index_capacity = 15612
+    row_index_capacity = 15612
+    [[fused_build.samples]]
+    row_value_capacity = 14996
+    dimension = 4892
+    upper_entries = 14996
+    upper_capacity = 14996
+    upper_index_capacity = 14996
+    row_index_capacity = 14996
+    [[fused_build.samples]]
+    row_value_capacity = 15106
+    dimension = 4892
+    upper_entries = 15106
+    upper_capacity = 15106
+    upper_index_capacity = 15106
+    row_index_capacity = 15106
+    [[fused_build.samples]]
+    row_value_capacity = 15950
+    dimension = 4892
+    upper_entries = 15950
+    upper_capacity = 15950
+    upper_index_capacity = 15950
+    row_index_capacity = 15950
+    [[fused_build.samples]]
+    row_value_capacity = 15621
+    dimension = 4892
+    upper_entries = 15621
+    upper_capacity = 15621
+    upper_index_capacity = 15621
+    row_index_capacity = 15621
+    [[fused_build.samples]]
+    row_value_capacity = 16911
+    dimension = 4892
+    upper_entries = 16911
+    upper_capacity = 16911
+    upper_index_capacity = 16911
+    row_index_capacity = 16911
+    [[fused_build.samples]]
+    row_value_capacity = 15174
+    dimension = 4892
+    upper_entries = 15174
+    upper_capacity = 15174
+    upper_index_capacity = 15174
+    row_index_capacity = 15174
+    [[fused_build.samples]]
+    row_value_capacity = 15255
+    dimension = 4892
+    upper_entries = 15255
+    upper_capacity = 15255
+    upper_index_capacity = 15255
+    row_index_capacity = 15255
+    [[fused_build.samples]]
+    row_value_capacity = 15611
+    dimension = 4892
+    upper_entries = 15611
+    upper_capacity = 15611
+    upper_index_capacity = 15611
+    row_index_capacity = 15611
+    [[fused_build.samples]]
+    row_value_capacity = 15836
+    dimension = 4892
+    upper_entries = 15836
+    upper_capacity = 15836
+    upper_index_capacity = 15836
+    row_index_capacity = 15836
+    [[fused_build.samples]]
+    row_value_capacity = 16238
+    dimension = 4892
+    upper_entries = 16238
+    upper_capacity = 16238
+    upper_index_capacity = 16238
+    row_index_capacity = 16238
+    [[fused_build.samples]]
+    row_value_capacity = 16713
+    dimension = 4892
+    upper_entries = 16713
+    upper_capacity = 16713
+    upper_index_capacity = 16713
+    row_index_capacity = 16713
+    [[fused_build.samples]]
+    row_value_capacity = 17744
+    dimension = 4892
+    upper_entries = 17744
+    upper_capacity = 17744
+    upper_index_capacity = 17744
+    row_index_capacity = 17744
+    [[fused_build.samples]]
+    row_value_capacity = 19697
+    dimension = 4892
+    upper_entries = 19697
+    upper_capacity = 19697
+    upper_index_capacity = 19697
+    row_index_capacity = 19697
+    [[fused_build.samples]]
+    row_value_capacity = 18659
+    dimension = 4892
+    upper_entries = 18659
+    upper_capacity = 18659
+    upper_index_capacity = 18659
+    row_index_capacity = 18659
+    [[fused_build.samples]]
+    row_value_capacity = 14970
+    dimension = 4892
+    upper_entries = 14970
+    upper_capacity = 14970
+    upper_index_capacity = 14970
+    row_index_capacity = 14970
+    [[fused_build.samples]]
+    row_value_capacity = 17011
+    dimension = 4892
+    upper_entries = 17011
+    upper_capacity = 17011
+    upper_index_capacity = 17011
+    row_index_capacity = 17011
+    [[fused_build.samples]]
+    row_value_capacity = 14976
+    dimension = 4892
+    upper_entries = 14976
+    upper_capacity = 14976
+    upper_index_capacity = 14976
+    row_index_capacity = 14976
+    [[fused_build.samples]]
+    row_value_capacity = 15291
+    dimension = 4892
+    upper_entries = 15291
+    upper_capacity = 15291
+    upper_index_capacity = 15291
+    row_index_capacity = 15291
+    [[fused_build.samples]]
+    row_value_capacity = 15821
+    dimension = 4892
+    upper_entries = 15821
+    upper_capacity = 15821
+    upper_index_capacity = 15821
+    row_index_capacity = 15821
+    [[fused_build.samples]]
+    row_value_capacity = 13616
+    dimension = 4892
+    upper_entries = 13616
+    upper_capacity = 13616
+    upper_index_capacity = 13616
+    row_index_capacity = 13616
+    [[fused_build.samples]]
+    row_value_capacity = 15017
+    dimension = 4892
+    upper_entries = 15017
+    upper_capacity = 15017
+    upper_index_capacity = 15017
+    row_index_capacity = 15017
+    [[fused_build.samples]]
+    row_value_capacity = 13176
+    dimension = 4892
+    upper_entries = 13176
+    upper_capacity = 13176
+    upper_index_capacity = 13176
+    row_index_capacity = 13176
+    [[fused_build.samples]]
+    row_value_capacity = 13551
+    dimension = 4892
+    upper_entries = 13551
+    upper_capacity = 13551
+    upper_index_capacity = 13551
+    row_index_capacity = 13551
+    [[fused_build.samples]]
+    row_value_capacity = 15554
+    dimension = 4892
+    upper_entries = 15554
+    upper_capacity = 15554
+    upper_index_capacity = 15554
+    row_index_capacity = 15554
+    [[fused_build.samples]]
+    row_value_capacity = 14128
+    dimension = 4892
+    upper_entries = 14128
+    upper_capacity = 14128
+    upper_index_capacity = 14128
+    row_index_capacity = 14128
+    [[fused_build.samples]]
+    row_value_capacity = 14073
+    dimension = 4892
+    upper_entries = 14073
+    upper_capacity = 14073
+    upper_index_capacity = 14073
+    row_index_capacity = 14073
+    [[fused_build.samples]]
+    row_value_capacity = 13090
+    dimension = 4892
+    upper_entries = 13090
+    upper_capacity = 13090
+    upper_index_capacity = 13090
+    row_index_capacity = 13090
+    [[fused_build.samples]]
+    row_value_capacity = 4964
+    dimension = 4964
+    upper_entries = 4964
+    upper_capacity = 4964
+    upper_index_capacity = 4964
+    row_index_capacity = 4964
+    [[fused_build.samples]]
+    row_value_capacity = 14455
+    dimension = 4964
+    upper_entries = 14455
+    upper_capacity = 14455
+    upper_index_capacity = 14455
+    row_index_capacity = 14455
+
+    [fused_build.counts]
+    dimensions = 323016
+    fused_builds = 66
+    upper_entries = 903738
+    scaling_verifications = 66
+    native_factorizations = 66
+    builds = 66

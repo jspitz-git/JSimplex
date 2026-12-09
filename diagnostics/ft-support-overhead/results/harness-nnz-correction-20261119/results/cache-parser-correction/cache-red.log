@@ -1,0 +1,30 @@
+ERROR: LoadError: Some tests did not pass: 10 passed, 2 failed, 0 errored, 0 broken.
+in expression starting at /home/jspitz/JSimplex.jl/diagnostics/ft-support-overhead/reproduce/cache-unit.jl:33
+
+L index ownership and warm rebuild reuse: Test Failed at /home/jspitz/JSimplex.jl/diagnostics/ft-support-overhead/reproduce/cache-unit.jl:19
+  Expression: c.ptr === ptr && c.cols === cols
+  Stacktrace:
+   [1] top-level scope
+     @ ~/JSimplex.jl/diagnostics/ft-support-overhead/reproduce/cache-unit.jl:33
+   [2] include(mod::Module, _path::String)
+     @ Base ./Base.jl:309
+   [3] exec_options(opts::Base.JLOptions)
+     @ Base ./client.jl:344
+   [4] _start()
+     @ Base ./client.jl:577
+
+L index ownership and warm rebuild reuse: Test Failed at /home/jspitz/JSimplex.jl/diagnostics/ft-support-overhead/reproduce/cache-unit.jl:23
+  Expression: bytes <= 128
+   Evaluated: 3392 <= 128
+  Stacktrace:
+   [1] top-level scope
+     @ ~/JSimplex.jl/diagnostics/ft-support-overhead/reproduce/cache-unit.jl:33
+   [2] include(mod::Module, _path::String)
+     @ Base ./Base.jl:309
+   [3] exec_options(opts::Base.JLOptions)
+     @ Base ./client.jl:344
+   [4] _start()
+     @ Base ./client.jl:577
+Test Summary:                            | Pass  Fail  Total  Time
+L index ownership and warm rebuild reuse |   10     2     12  0.5s
+RNG of the outermost testset: Random.Xoshiro(0xad258c9c40aaa53d, 0xd59d5d4e15796bc4, 0xd2a19da4d5d079d8, 0xc64182159b73f977, 0xb6f04755ee551c02)

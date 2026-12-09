@@ -1,0 +1,16 @@
+START reference audit runtime repeat=0
+┌ Warning: Assignment to `ex` in soft scope is ambiguous because a global variable by the same name exists: `ex` will be treated as a new local. Disambiguate by using `local ex` to suppress this warning or `global ex` to assign to the existing global variable.
+└ @ ~/JSimplex.jl/diagnostics/ft-support-overhead/kernel/trace.jl:46
+ERROR: LoadError: UndefVarError: `nnz` not defined in `Main.FullOracle`
+Suggestion: check for spelling errors or missing imports.
+Hint: a global variable of this name also exists in SparseArrays.
+Stacktrace:
+ [1] top-level scope
+   @ ~/JSimplex.jl/diagnostics/ft-support-overhead/reproduce/worker.jl:118
+ [2] include(mod::Module, _path::String)
+   @ Base ./Base.jl:309
+ [3] exec_options(opts::Base.JLOptions)
+   @ Base ./client.jl:344
+ [4] _start()
+   @ Base ./client.jl:577
+in expression starting at /home/jspitz/JSimplex.jl/diagnostics/ft-support-overhead/reproduce/worker.jl:118

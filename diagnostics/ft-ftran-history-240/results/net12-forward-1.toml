@@ -1,0 +1,269 @@
+basis_update = "forrest_tomlin"
+repeat = 1
+arm = "prototype"
+light_handoff = true
+julia_threads = 1
+implementation = "adaptive-FTRAN-on-latest-directFT"
+original_primal_feasible = true
+original_certificate_true_calls = 1
+original_certificate_last = true
+experiment_arm = "forward"
+numerical_options = "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)"
+blas_threads = 1
+mode = "plain"
+allocated_bytes = 790334096
+factory_counts = [1, 29, 0]
+experiment_patches = ["forward_pair", "forward_single"]
+production_edits = false
+iterations = 7001
+blas = "LBTConfig([ILP64] libopenblas64_.so)"
+oracle_active = false
+btran_overlay_loaded = true
+warmup_seconds = 20.425833519
+objective_bits = "40313fdddddddde1"
+actual_factor_type = "Main.ChainFT.Factor{Float64, JSimplex.TrialLowerBackend}"
+lower_proof_version = "arrays"
+problem = "net12"
+gc_seconds = 0.039211601
+recompile_seconds = 0.0
+backend_fallbacks = 0
+kernel_lineage = "kernel"
+order_unboxed = true
+primal_sha256 = "2ea30a4d94105bedf8157072100dadc8da630f52b190db3e5bf788ed619fdc6b"
+objective = 17.249479166666678
+input_sha256 = "c868d2fbb64bd340b8875501e7183118058989dd0ffe941a86c44c51401ec216"
+allocations = 4795021
+refactorizations = 29
+mode_failures = 0
+seconds = 7.584682046
+compile_seconds = 0.0
+peak_rss_bytes = 0x873f4000
+original_certificate_calls = 1
+architecture = "aarch64"
+variant = "candidate"
+prototype_sources_loaded = true
+julia = "1.13.0"
+cache_exact_build = true
+timed_audit = false
+status = "OPTIMAL"
+message = "optimal solution found"
+slim_overlay_loaded = true
+
+[joint_work]
+
+[ftran_clock]
+single_calls = 560
+enabled = true
+single_ns = 0x05c20b79
+paired_ns = 0x5bc7ffd3
+paired_calls = 7001
+hooks = ["paired-layout", "single-adaptive", "single-generic-1", "single-generic-2"]
+
+[paired_rhs_layout]
+audit_calls = 0
+audit_fallbacks = 0
+simd = false
+interleaved = true
+observed_payload_max_bytes = 0
+live_payload_bytes = 448672
+
+[ast_body_checks]
+original_certificate_body = true
+prototype_pinned_unchanged = true
+
+[paired_ftran]
+samples = []
+plain_numeric_scratch_bytes = 224336
+enabled = true
+live_states = 1
+oracle = false
+
+    [paired_ftran.counts]
+
+[btran]
+enabled = true
+audit_oracle_factors = 0
+audit = false
+
+    [btran.source_checks]
+    native_commit_prefix_tail_inverse = true
+    original_capture_body = true
+    root_original_native_fallback_inverse = true
+    original_admission_inverse = true
+
+    [btran.counts]
+
+[spike_source_checks]
+rotation_inverse = true
+lookup_and_reconstruction_original = true
+saved_root_body = true
+all_original_guard_prefix = true
+root_inverse = true
+native_inverse = true
+
+[lower_proof_source_checks]
+original_L_validation_loop_byteexact = true
+
+[adaptive_ftran]
+enabled = true
+plain_numeric_scratch_bytes = 0
+density_threshold = "1/5 performance only"
+proofs_hold_only_weak_lower = true
+audit = false
+work_instrumented = false
+audit_scratch_bytes = 0
+proof_contexts_alive = 1
+
+    [adaptive_ftran.stage_counts]
+
+    [adaptive_ftran.counts]
+
+    [adaptive_ftran.source_checks]
+    pair_upper_stage_only = true
+    pair_lower_stage_only = true
+    finish_dispatch = true
+    pair_seed_init = true
+    pair_seed_existing_scaling = true
+    pair_upper_seed_existing_copy = true
+    pair_dispatch = true
+    single_lower_call_only = true
+    finish_seed_during_existing_copy = true
+    single_upper_stage_only = true
+
+[pair_source_checks]
+dse_inverse = true
+iteration_inverse = true
+weights_inverse = true
+
+[sparse_route]
+version = "candidate"
+enabled = true
+work_instrumented = false
+
+    [sparse_route.source_checks]
+    prepared_lower_copy_inverse = true
+
+    [sparse_route.counts]
+
+[grouped_history]
+index_terms_scanned = 0
+peak_group_capacity_bytes = 0
+fallbacks = 0
+enabled = true
+owner_switches = 0
+calls = 0
+original_reads = 0
+group_reads = 0
+
+[reuse_slim]
+samples = []
+enabled = true
+row_certificate = false
+audit = false
+
+    [reuse_slim.source_checks]
+    explicit_owned_scratch_input = true
+    original_quality_row_body_saved = true
+    chain_and_fused_builder_inverse = true
+    reference_atomic_refactor_body_saved = true
+    original_admission_and_quality_enclosure_unchanged = true
+    original_certificate_body_saved = true
+
+    [reuse_slim.counts]
+
+[input_shape]
+nonzeros = 80384
+columns = 14115
+rows = 14021
+
+[row_source_inverses]
+sized-defer = true
+setter-row = true
+setter-delete = true
+build-stage = true
+build-publish = true
+native-context = true
+setter-insert = true
+root-exception-commit = true
+native-remove = true
+complete-eliminate-inverse = true
+complete-setter-inverse = true
+native-owned-rotation = true
+root-kernel = true
+complete-chain-inverse = true
+setter-overwrite = true
+native-eliminate = true
+owned-construction = true
+complete-root-inverse = true
+root-joint = true
+chain-load = true
+root-context = true
+native-insert = true
+eliminate-setters = true
+owned-field = true
+sized-no-growth = true
+root-result = true
+sized-fill = true
+complete-native-inverse = true
+eliminate-context = true
+main-row-getter = true
+setter-avoid-duplicate-maps = true
+setter-context = true
+native-setter = true
+build-existing-pass = true
+
+[capture_permutation]
+enabled = true
+calls = 0
+entries = 0
+
+[core_options]
+presolve_column_dominance = "false"
+native_pivot_policy = ":default"
+simplex_strategy = ":legacy"
+basis_refactorization = ":native"
+time_limit = "Inf"
+partial_pricing = "false"
+scaling = ":auto"
+presolve_row_sparsification = "false"
+dual_row_adapter = "false"
+zero_tolerance = "1.0e-12"
+primal_tolerance = "1.0e-7"
+iteration_limit = "9223372036854775807"
+pricing = ":steepest_edge"
+log_level = "Debug"
+verbose = "false"
+algorithm = ":dual"
+presolve = "true"
+presolve_column_merging = "false"
+dual_tolerance = "1.0e-7"
+refactorization_interval = "240"
+
+[spike]
+new_retained_numeric_plain_bytes = 0
+enabled = true
+audit = false
+audit_scratch_bytes = 0
+
+    [spike.counts]
+
+[fused_source_checks]
+original_canonical_finite_diagonal_predicates = true
+existing_backend_constructor_inverse = true
+original_scaling_helper_and_unit_lower_predicate = true
+cold_factory_and_atomic_refactor_only = true
+
+[order_source_checks]
+complete-eliminate-inverse-order-consumer = true
+transpose-original-branches-preserved = true
+complete-setter-inverse-order-consumer = true
+affected-union-original-inverse = true
+complete-native-inverse-order-consumer = true
+
+[fused_build]
+samples = []
+enabled = true
+audit = false
+new_retained_numeric_bytes = 0
+
+    [fused_build.counts]

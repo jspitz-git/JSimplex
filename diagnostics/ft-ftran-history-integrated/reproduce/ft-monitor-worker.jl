@@ -1,0 +1,9 @@
+# Select the diagnostics once, before loading the pinned FT worker.
+const FT_BTRAN_MONITOR_MODE = get(ENV,"FT_BTRAN_MONITOR_MODE","passive")
+if FT_BTRAN_MONITOR_MODE == "passive"
+    include("monitor-worker.jl")
+elseif FT_BTRAN_MONITOR_MODE == "refactor"
+    include("../../ft-btran-monitor-refactor/worker.jl")
+else
+    throw(ArgumentError("FT_BTRAN_MONITOR_MODE must be passive or refactor"))
+end

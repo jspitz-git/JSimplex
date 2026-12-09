@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "status": "current_experimental_direct_ft_prototype",
+  "designated_utc": "2026-11-20T00:50:38.364530+00:00",
+  "authorization": "User: Posledního kandidáta bych povýšil na aktuální prototyp přímého FT.",
+  "paths_relative_to": "repository root",
+  "suite": "diagnostics/ft-adaptive-ftran-gc-cache",
+  "selected_variant": "candidate",
+  "entrypoint": {
+    "path": "diagnostics/ft-adaptive-ftran-gc-cache/reproduce/worker.jl",
+    "sha256": "909c07575df5420f6ac6a390adbb0f44b7e8b1a282ec72edceb86ad578496a67"
+  },
+  "working_project": "diagnostics/ft-adaptive-ftran-gc-cache/snapshot",
+  "source_manifests": {
+    "sources.json": {
+      "path": "diagnostics/ft-adaptive-ftran-gc-cache/sources.json",
+      "sha256": "fd5dfd008992e1e9a46f63890f060f4b2aa3b996b0307345dd71cb3f78b1cc4e"
+    },
+    "references.json": {
+      "path": "diagnostics/ft-adaptive-ftran-gc-cache/references.json",
+      "sha256": "d7eab6b6855820a1911b37b14806b7da14f28f6b6b37fa47628376532fb98f08"
+    }
+  },
+  "candidate_definition": [
+    {
+      "path": "diagnostics/ft-adaptive-ftran-gc-cache/reproduce/adaptive.jl",
+      "sha256": "930547d3b1bbb992e71c2025ccc6297dcc99b201369f5e158e88d8eedd3b7620"
+    },
+    {
+      "path": "diagnostics/ft-adaptive-ftran-gc-cache/reproduce/stages.jl",
+      "sha256": "114012b124bd0696ef39b77a082d495378ec04c10c468335271ed3e6067d31ad"
+    },
+    {
+      "path": "diagnostics/ft-adaptive-ftran-gc-cache/reproduce/select-proof.jl",
+      "sha256": "3b9d0b296dd2e085bbf3e7a7f2ef42f99b3a6470f0009b0a39a4a0c29ec290a3"
+    },
+    {
+      "path": "diagnostics/ft-adaptive-ftran-gc-cache/reproduce/route.jl",
+      "sha256": "1febdc6acfbcc7eda327e37dcd0c61f2197cd3bd45e2b4b9493dcbb6b27c3253"
+    }
+  ],
+  "kernel_directory": "diagnostics/ft-adaptive-ftran-gc-cache/kernel",
+  "plain_environment": {
+    "JULIA_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "FT_ROW_CANDIDATE": "1",
+    "FT_ROW_ALLOC": "1",
+    "FT_ORDER_UNBOX": "1",
+    "FT_ROW_ORACLE": "0",
+    "FT_AUDIT_WORK": "0",
+    "FT_PAIR": "1",
+    "FT_PAIR_AUDIT": "0",
+    "FT_PAIR_CAPTURE": "0",
+    "FT_LIGHT": "1",
+    "FT_PAIR_SEQUENTIAL": "0",
+    "FT_SPIKE": "1",
+    "FT_SPIKE_AUDIT": "0",
+    "FT_FUSED_BUILD": "1",
+    "FT_BTRAN_EXACT": "1",
+    "FT_BTRAN_SLIM": "1",
+    "FT_BTRAN_ROW_CERT": "0",
+    "OMP_NUM_THREADS": "1",
+    "FT_SUPPORT_WORK": "0",
+    "FT_ADAPT": "1",
+    "FT_L_PROOF_VERSION": "arrays",
+    "FT_ADAPT_AUDIT": "0",
+    "FT_ADAPT_WORK": "0"
+  },
+  "reusable_audits": {
+    "afiro": {
+      "path": "diagnostics/ft-adaptive-ftran-gc-cache/results/afiro-candidate-audit.toml",
+      "sha256": "ef6fb426336e2dd15f1fcd1bbeed2b76b1e712fbfdfe2d2715bbc98d8241703b",
+      "input_sha256": "28c80012b6e7da7df5d2e1e7220ee26e4f684a34b6958f77b14f0277225d65fd",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 9,
+      "refactorizations": 1,
+      "objective_bits": "c07d0c0cdf864a4e",
+      "primal_sha256": "cab3021a905f7ffb3431f684e4d2839f403e0bc85595f89706a2c2640e11c82a",
+      "factory_counts": [
+        2,
+        1,
+        0
+      ],
+      "recorded_variant": "candidate"
+    },
+    "sc50a": {
+      "path": "diagnostics/ft-adaptive-ftran-gc-cache/results/sc50a-candidate-audit.toml",
+      "sha256": "2bbb69cca4e1830e665d77705eff3489cf5211f06ca37f69614995a2d7b36a6b",
+      "input_sha256": "c4571004af37a0c7d49099f8fcc513885401784d32f712bf44e014e40348c521",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 33,
+      "refactorizations": 1,
+      "objective_bits": "c05024ce1001cdb7",
+      "primal_sha256": "91d5ead10c54b7b3b93e80e4161bfe262beacc799ac41fbc2e5bcfbb529118e4",
+      "factory_counts": [
+        2,
+        1,
+        0
+      ],
+      "recorded_variant": "candidate"
+    },
+    "runtime": {
+      "path": "diagnostics/ft-adaptive-ftran-gc-cache/results/runtime-candidate-audit.toml",
+      "sha256": "a218864f87fc4e60c48a9e617ae96a731d1395b88506b705279f488c0ecf5436",
+      "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 29944,
+      "refactorizations": 130,
+      "objective_bits": "4188858cde18ca3a",
+      "primal_sha256": "495572f0fb38771539f35a9e73a3ab7673c6df809f7925068c41b26e4de35a3d",
+      "factory_counts": [
+        2,
+        130,
+        0
+      ],
+      "recorded_variant": "candidate"
+    }
+  },
+  "evidence": {
+    "final-verification.json": {
+      "path": "diagnostics/ft-adaptive-ftran-gc-cache/results/final-verification.json",
+      "sha256": "1f9bd4b9a4d043b284b64138d87df0f55154c53134b9b744f276063a7178248f"
+    },
+    "artifact-seal.json": {
+      "path": "diagnostics/ft-adaptive-ftran-gc-cache/results/artifact-seal.json",
+      "sha256": "dec5ebb2fe762d6b4486e531f0e44604cea2f9e393012be0fa7f75cf9c301564"
+    },
+    "final-review.json": {
+      "path": "diagnostics/ft-adaptive-ftran-gc-cache/results/final-review.json",
+      "sha256": "5feb7ff1d68fc34e95d9560718ee4e5c1a06125338b2b7e58b8a878b90017109"
+    },
+    "summary.json": {
+      "path": "diagnostics/ft-adaptive-ftran-gc-cache/results/summary.json",
+      "sha256": "fe7f080bc6d689685e51278173cde6a786d2a7d4aaab4341441d9b0c053b8c9d"
+    },
+    "resources.csv": {
+      "path": "diagnostics/ft-adaptive-ftran-gc-cache/results/resources.csv",
+      "sha256": "687d91a0a0c467c847c548286c5d6f6938b53428493e817485b4dca6b353e76d"
+    },
+    "interpretation.md": {
+      "path": "diagnostics/ft-adaptive-ftran-gc-cache/results/interpretation.md",
+      "sha256": "d96ac549b495e3c08f1850b05a19e145538f1ef07ec73c4b3f9c25c930dbaeba"
+    }
+  },
+  "last_comparison": {
+    "reference": "previous adaptive FTRAN with weak immutable L wrapper",
+    "candidate": "same adaptive FTRAN with weak backing-array L proof",
+    "pairs": [
+      {
+        "pair": 1,
+        "order": "R-C",
+        "reference_seconds": 97.541186289,
+        "candidate_seconds": 99.522189811,
+        "change_percent": 2.030940567126782
+      },
+      {
+        "pair": 2,
+        "order": "C-R",
+        "reference_seconds": 98.18670815,
+        "candidate_seconds": 97.619220864,
+        "change_percent": -0.5779675240084936
+      }
+    ],
+    "reference_mean_seconds": 97.8639472195,
+    "candidate_mean_seconds": 98.5707053375,
+    "ratio_of_means_change_percent": 0.7221843570388575,
+    "whole_solve_speedup_demonstrated": false,
+    "windows_group_cpu": [
+      0,
+      12
+    ]
+  },
+  "audit_reuse_policy": "Reuse the pinned candidate audits as reference after verifying source/artifact hashes, input and numerical/solver settings. Do not repeat unchanged reference audits by default. Run fresh timed reference/candidate processes in reversed pairs for new measurements.",
+  "scope": "Isolated Float64 direct FT / native240 / dual steepest_edge / legacy / presolve / scaling auto; optimized Float32/BigFloat not established.",
+  "production_integration": false,
+  "new_numerical_runs": 0
+}

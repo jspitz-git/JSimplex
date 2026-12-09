@@ -1,0 +1,33 @@
+"""Write Czech report only after all eight jobs and recomputed summary."""
+from pathlib import Path
+import json,statistics as st,tomllib
+R=Path(__file__).resolve().parent;S=R.parent
+v=json.loads((R/'summary-statistics.json').read_text());assert v['new_processes']==8
+rows=v['resources'];pairs=v['pairs'];ci=v['conditional_interval']['conditional_95_percent_change']
+lines=['# Čtyři nové páry celého runtime.mps: původní a upravený řídký BTRAN','',
+ 'Osm nových řešení v samostatných procesech, pořadí R1–C1, C2–R2, R3–C3, C4–R4. Reference je původní řídký BTRAN, kandidát jeho již ověřená úprava správy podpory a indexu L; oba nad stejným posledním přímým FT. Historické časy ani nativní BTRAN bez adaptéru nejsou součástí tohoto srovnání. Produkční kód se neměnil, žádná integrace/commit/push.',
+ '', '| Pár | Pořadí | Reference (s) | Upravený (s) | Změna C/R | Úspora alokovaných bajtů |',
+ '|---:|:---:|---:|---:|---:|---:|']
+for p in pairs:lines.append(f"| {p['pair']} | {p['order']} | {p['reference_seconds']:.6f} | {p['candidate_seconds']:.6f} | {p['change_percent']:+.3f}% | {-p['bytes_delta']:,} B |")
+lines += ['',f"Průměr času R {v['reference']['mean']:.6f} s, C {v['candidate']['mean']:.6f} s; poměr průměrů **{v['ratio_of_means_change_percent']:+.3f}%**. Průměr párových změn {v['mean_paired_change_percent']:+.3f}%, medián {v['median_paired_change_percent']:+.3f}%, geometrický průměr {v['geometric_mean_change_percent']:+.3f}%.",
+ '', '| Rameno | Minimum–maximum (s) | Výběrová směrodatná odchylka (s) | CV |', '|:---|---:|---:|---:|']
+for arm,label in (('reference','Reference'),('candidate','Kandidát')):
+ d=v[arm];lines.append(f"| {label} | {d['min']:.6f}–{d['max']:.6f} | {d['stddev_sample']:.6f} | {d['cv_percent']:.3f}% |")
+lines += ['', f"Páry s referencí první (1,3): průměr změn {v['order_groups']['R-C']['mean_paired_change_percent']:+.3f}%; s kandidátem první (2,4): {v['order_groups']['C-R']['mean_paired_change_percent']:+.3f}%. Obrácení vyvažuje prostý efekt pořadí, nevylučuje pomalejší ani nepravidelný drift systému.",
+ '', f"Podmíněný 95% Studentův interval párového geometrického poměru je {ci[0]:+.3f}% až {ci[1]:+.3f}% (logaritmy poměrů, df=3). Předpokládá nezávislé přibližně normální párové logaritmy; čtyři páry tyto předpoklady ani nepřítomnost časového driftu nedokazují."]
+if ci[0]<=0<=ci[1]:lines += ['', 'Interval zahrnuje nulu: tato série sama stabilní změnu času spolehlivě nerozlišuje od kolísání. Snížení alokovaných bajtů je samostatné zjištění, nikoli důkaz rychlosti.']
+else:lines += ['', 'Časový výsledek je nutné vztáhnout k této jediné úloze, konfiguraci a stroji. Podmíněný interval není zárukou přínosu pro jiné úlohy ani odstranění systémového driftu.']
+lines += ['', '| Běh | Celý solve (s) | GC (s) | Kompilace (ms) | Alokované GB | Počet alokací (mil.) | Peak RSS MiB |',
+ '|:---|---:|---:|---:|---:|---:|---:|']
+for d in rows:
+ label=('R' if d['variant']=='reference' else 'C')+str(d['repeat'])
+ lines.append(f"| {label} | {d['seconds']:.6f} | {d['gc_seconds']:.6f} | {1000*d['compile_seconds']:.4f} | {d['allocated_bytes']/1e9:.9f} | {d['allocations']/1e6:.6f} | {d['peak_rss_bytes']/2**20:.2f} |")
+lines += ['', 'Kompilace a GC jsou uvnitř naměřených časů, nic se neodečítá ani neopakuje. Přesné bajty, počty, warmup i recompilation jsou v resources.csv. Peak RSS zahrnuje warmup, JIT, nativní heap a GC; není to retained memory adaptéru. Starší auditní maxima jedné vlastní kontextové paměti byla R 2 014 408 B / C 2 089 682 B (+75 274 B); jde o připnutou dřívější evidenci, nikoli nové měření retained memory. Nové plain běhy v čase neskenují paměť.',
+ '', 'Všech osm řešení je OPTIMAL, original_primal_feasible=true a poslední skutečná původní certifikace=true s alespoň jedním úspěšným voláním. Každé má 29 944 iterací, 130 refaktorizací, factory_counts=[2,130,0], skutečný přímý FT/native a žádný backend/mode fallback. Finální bitový cíl, SHA celého primálu, status/message, iterace/refaktorizace, volby, input a factory/certifikace přesně souhlasí s příslušným úplným auditem.',
+ '', 'Trajektorie obou beze změny převzatých prototypů byla úplně auditována dříve: hash zaznamenaných pivot/flip událostí, obou instrumentovaných reziduálních guardů a jejich počtů i stavů každých 80 iterací+end souhlasí. Každý z 29 912 skutečných jednotkových BTRAN byl nezávisle přepočten proti původnímu nativnímu tělu; update oracle a cílené Float32/64 testy jsou připnuté. Tato série nemění kernely, worker ani snapshot. Časované běhy zaznamenávají finální stav, nikoli všechny mezilehlé interní volby; jejich nové nezaznamenané mezistavy nelze vydávat za samostatně auditované.',
+ '', 'Float64, dual/steepest_edge/direct FT/native240, legacy, presolve=true/scaling=auto, dodatečné řádkové/sloupcové volby a adaptivní řádkový adaptér vypnuté, relax_integrality=true, Inf/typemax(Int), jedno vlákno Julia/BLAS. Stejné kontroly, tolerance, přesnost a vstup. Čtení MPS, celé afiro a 100 iterací vstupu jako warmup jsou mimo čas; celé JS.solve včetně setupu, presolve, iterací, refaktorizací, recovery, postsolve a původní certifikace uvnitř. Včetně veškeré správy podpory, údržby indexu, fallbacků a WeakKeyDict; žádné odečítání prototypové režie.',
+ '', 'Všech 164 suite zámků je děděno každým dítětem, osm procesů je sekvenčních a každý má jediný started marker/exit0; žádný retry. Plain má vypnuté Trace, pracovní čítače, oracly, stage clocks a paměťové snapshots; obě ramena mají stejnou malou factory/certificate kontrolu. Coarse Linux snímky před/po procesu zahrnují také warmup/JIT a nevysvětlují samy případné zatížení Windows.',
+ '', 'Kontrola výpočetní a paměťové práce nenašla v této měřicí sérii novou zbytečnou práci ani změnu produkce: varianty jsou byteidentické, žádné nové vektorové skeny, solves, převody ani cache uvnitř iterací/refaktorizací/certifikace. Hashování a systémové snímky probíhají mimo čas. Měří se reálný součet celé práce obou již existujících variant; nelze přičítat procenta kernelu nebo méně bajtů přímo k rychlosti celého solveru.',
+ '', 'Před spuštěním prošlo 17 Python testů acceptance/order/FD/no-retry a nezávislé review. Dřívější přerušený referenční audit kvůli chybě diagnostického pozorovatele je zachován v předchozí sérii; zde se neopakoval a nebyl vydáván za numerické selhání. Používá se původní dokončený připnutý audit. V nové sérii nebyl numerický solve zopakován.',
+ '', 'Podrobnosti: summary.csv, resources.csv, summary-statistics.json, všechny raw TOML/process/started/comparison/system/log soubory, final-verification.json a artifact-seal.json. Čtyři páry a jeden model nestačí pro plošný integrační závěr.']
+(R/'interpretation.md').write_text('\n'.join(lines)+'\n')

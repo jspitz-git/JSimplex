@@ -1,0 +1,373 @@
+{
+  "schema_version": 1,
+  "status": "current_experimental_direct_ft_prototype",
+  "designated_utc": "2026-12-03T22:04:29.157338+00:00",
+  "authorization": "User requested integration of the verified U transpose diagonal shortcut",
+  "paths_relative_to": "repository root",
+  "suite": "diagnostics/ft-upper-diagonal-integrated",
+  "selected_variant": "candidate",
+  "entrypoint": {
+    "path": "diagnostics/ft-upper-diagonal-integrated/reproduce/worker.jl",
+    "sha256": "c5d3af9b5ff9891b177faa3c69cbfbf8c5002acdeda033f8327670a77b45ae5e"
+  },
+  "working_project": "diagnostics/ft-ftran-history-integrated/snapshot",
+  "source_manifests": {
+    "sources.json": {
+      "path": "diagnostics/ft-upper-diagonal-integrated/sources.json",
+      "sha256": "63d327fa9f4865deca8a3499090a8fff36c9be83aef42ce2a16bef200c9753ae"
+    },
+    "references.json": {
+      "path": "diagnostics/ft-upper-diagonal-integrated/references.json",
+      "sha256": "a6fa087b77cffb8eeee1c69344761d88af613aead4f64ad42cb782d51fb1f226"
+    }
+  },
+  "candidate_definition": [
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/adaptive.jl",
+      "sha256": "746a249072ff0d17cc516523cf9e26f27a019933d107e36baf03014436f2b515"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/stages.jl",
+      "sha256": "114012b124bd0696ef39b77a082d495378ec04c10c468335271ed3e6067d31ad"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/select-proof.jl",
+      "sha256": "3b9d0b296dd2e085bbf3e7a7f2ef42f99b3a6470f0009b0a39a4a0c29ec290a3"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/route.jl",
+      "sha256": "da79445ea141de7cd71f2d444b6a7519249126b60169468dfa3f2ecae2d0af57"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/paired.jl",
+      "sha256": "93edda995703afdd57a297d90013a252c165b38a858418acb3cd3fb1bed55589"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/install-layout.jl",
+      "sha256": "d35a8b5a676a1ddf110a994d72d34ed72c1a77d97f586201402d1a4df886f32f"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/kernel/pair.jl",
+      "sha256": "bac9eb3716a3c5648ca87b36b93549cd271b349782c406966455b441f40a205a"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/capture-permutation.jl",
+      "sha256": "97e2520675ce31fd3dd86eb39c6268d2f42c24e60623663419743cdad1ac488c"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/grouped-history.jl",
+      "sha256": "b0ad44afc7ae5d5c8051474b9fcd7f8b6503f3f87b4e217566a6c8031e994606"
+    },
+    {
+      "path": "diagnostics/ft-spike-retention-integrated/reproduce/spike-retention.jl",
+      "sha256": "e4c78d6860b962c740964634b66ae32d5c4b3e2e1098dbe6a264eedb54bf06d6"
+    },
+    {
+      "path": "diagnostics/ft-sparse-elimination-integrated/reproduce/sparse-elimination.jl",
+      "sha256": "af5324ac5a4d12aa83b95ee5f66267933ec306b68a6c295cc7584efcf7bc415b"
+    },
+    {
+      "path": "diagnostics/ft-upper-diagonal-integrated/reproduce/upper-diagonal.jl",
+      "sha256": "539012bfca7218b35b9015d42ef62a48aab9df41c552206d0c07f01ba0632fd2"
+    }
+  ],
+  "kernel_directory": "diagnostics/ft-ftran-history-integrated/kernel",
+  "plain_environment": {
+    "JULIA_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "FT_ROW_CANDIDATE": "1",
+    "FT_ROW_ALLOC": "1",
+    "FT_ORDER_UNBOX": "1",
+    "FT_ROW_ORACLE": "0",
+    "FT_AUDIT_WORK": "0",
+    "FT_PAIR": "1",
+    "FT_PAIR_AUDIT": "0",
+    "FT_PAIR_CAPTURE": "0",
+    "FT_LIGHT": "1",
+    "FT_PAIR_SEQUENTIAL": "0",
+    "FT_SPIKE": "1",
+    "FT_SPIKE_AUDIT": "0",
+    "FT_FUSED_BUILD": "1",
+    "FT_BTRAN_EXACT": "1",
+    "FT_BTRAN_SLIM": "1",
+    "FT_BTRAN_ROW_CERT": "0",
+    "OMP_NUM_THREADS": "1",
+    "FT_SUPPORT_WORK": "0",
+    "FT_ADAPT": "1",
+    "FT_L_PROOF_VERSION": "arrays",
+    "FT_ADAPT_AUDIT": "0",
+    "FT_ADAPT_WORK": "0",
+    "FT_PAIR_LAYOUT": "interleaved",
+    "FT_REFACTOR_INTERVAL": "240"
+  },
+  "reusable_audits": {
+    "afiro": {
+      "path": "diagnostics/ft-upper-diagonal-integrated/results/afiro-240-audit-shortcut-1.toml",
+      "sha256": "a5cc7d3b335259e0854431cbeabbe5ec0f733bb10a6fbebd8c1f7d52ccedaa2d",
+      "recorded_variant": "candidate",
+      "input_sha256": "28c80012b6e7da7df5d2e1e7220ee26e4f684a34b6958f77b14f0277225d65fd",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 9,
+      "refactorizations": 1,
+      "objective_bits": "c07d0c0cdf864a4e",
+      "primal_sha256": "cab3021a905f7ffb3431f684e4d2839f403e0bc85595f89706a2c2640e11c82a",
+      "factory_counts": [
+        2,
+        1,
+        0
+      ]
+    },
+    "sc50a": {
+      "path": "diagnostics/ft-upper-diagonal-integrated/results/sc50a-240-audit-shortcut-1.toml",
+      "sha256": "be59fe340ff72506712fbae88600c96f0e627847ac59a910a79554a05986e445",
+      "recorded_variant": "candidate",
+      "input_sha256": "c4571004af37a0c7d49099f8fcc513885401784d32f712bf44e014e40348c521",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 33,
+      "refactorizations": 1,
+      "objective_bits": "c05024ce1001cdb7",
+      "primal_sha256": "91d5ead10c54b7b3b93e80e4161bfe262beacc799ac41fbc2e5bcfbb529118e4",
+      "factory_counts": [
+        2,
+        1,
+        0
+      ]
+    },
+    "runtime": {
+      "path": "diagnostics/ft-upper-diagonal-integrated/results/runtime-240-audit-shortcut-1.toml",
+      "sha256": "bdaeb71683dd224d8393e6b318cd02f6814a0942509c0b36b526273725d1c3b4",
+      "recorded_variant": "candidate",
+      "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 30440,
+      "refactorizations": 131,
+      "objective_bits": "4188858cde18ca35",
+      "primal_sha256": "0608b84a893d952f01c4dfa537a3f5573e80de78240cf6350e942a7cede52513",
+      "factory_counts": [
+        2,
+        131,
+        0
+      ]
+    }
+  },
+  "evidence": {
+    "verification": {
+      "path": "diagnostics/ft-upper-diagonal-integrated/results/summary.json",
+      "sha256": "2f5994f05213f6cdbec79fd60f6e6265affb16cc3b183269b2262e7f05fb0bb4"
+    },
+    "upper_diagonal_guards": {
+      "path": "diagnostics/ft-upper-diagonal-integrated/results/sc50a-240-audit-shortcut-1.log",
+      "sha256": "2fac583a755f0357a4fc070a1f48c5082de0d9c4172961726c041b88de969b01"
+    },
+    "medium_certificate": {
+      "path": "diagnostics/ft-upper-diagonal-integrated/results/medium-240-refactor-shortcut-1.toml",
+      "sha256": "f33794981bdf54b099821b70db45007b156d95a830df461830a1a1c19cf600ea"
+    },
+    "medium_comparison": {
+      "path": "diagnostics/ft-upper-diagonal-shortcut/results/summary.json",
+      "sha256": "b34500ce2770222a4203afb54c1a96a0db70b87e2152e85ddd729c45a1c8119a"
+    },
+    "interpretation": {
+      "path": "diagnostics/ft-upper-diagonal-integrated/README.md",
+      "sha256": "8e6a875a9f28a0df01936ab8b6d3979cff311644b8a5a73036c4afa45f34d7bf"
+    },
+    "designator": {
+      "path": "diagnostics/ft-upper-diagonal-integrated/designate.py",
+      "sha256": "5425bf27663ca9fa3e74b4aa1219f718d7e6943af254f13f25d1f6ed5b2886d3"
+    }
+  },
+  "last_comparison": {
+    "scope": "Two sequential reversed whole-solve FT/640 runtime pairs with first-alarm refactorization",
+    "whole_solve_timing_run": true,
+    "runtime_pairs": [
+      {
+        "order": [
+          "reference",
+          "shortcut"
+        ],
+        "reference_seconds": 106.828138669,
+        "candidate_seconds": 107.931044773
+      },
+      {
+        "order": [
+          "shortcut",
+          "reference"
+        ],
+        "reference_seconds": 101.677237213,
+        "candidate_seconds": 103.006126769
+      }
+    ],
+    "evidence": {
+      "path": "diagnostics/ft-upper-diagonal-integrated/results/summary.json",
+      "sha256": "2f5994f05213f6cdbec79fd60f6e6265affb16cc3b183269b2262e7f05fb0bb4"
+    }
+  },
+  "audit_reuse_policy": "Reuse the pinned candidate audits as reference after verifying source/artifact hashes, input and numerical/solver settings. Do not repeat unchanged reference audits by default. Run fresh timed reference/candidate processes in reversed pairs for new measurements.",
+  "scope": "Experimental direct FT with the guarded Float64 U transpose shortcut, sparse elimination, and retained spike in paired dual steepest edge. Legacy, native refactorization, presolve and scaling auto. FT/240 default. FT/640 runtime and FT/240 medium monitor modes verified.",
+  "production_integration": false,
+  "new_numerical_runs": 10,
+  "previous_prototype": {
+    "path": "diagnostics/ft-upper-diagonal-integrated/previous-prototype.json",
+    "sha256": "166126b720194153237078197dd34b5c6f087ef7c4089308b03dc230d888f152"
+  },
+  "previous_whole_solve_comparison": {
+    "scope": "fused FT BTRAN capture and history permutation",
+    "instrumented_btran_percent": [
+      -5.463248894549766,
+      -4.911803251158997
+    ],
+    "whole_solve_timing_run": true,
+    "plain_integrated_pairs": [
+      {
+        "pair": 1,
+        "order": "R-C",
+        "reference_seconds": 98.297376033,
+        "candidate_seconds": 99.803931298,
+        "change_percent": 1.5326505404317237
+      },
+      {
+        "pair": 2,
+        "order": "C-R",
+        "reference_seconds": 96.32273328,
+        "candidate_seconds": 97.418479311,
+        "change_percent": 1.1375778008861026
+      }
+    ]
+  },
+  "runtime_interval_audits": {
+    "640": {
+      "path": "diagnostics/ft-upper-diagonal-integrated/results/runtime-640-audit-shortcut-1.toml",
+      "sha256": "6f68d86cc43cf8d24557642a0189d9527d8daefeab747062711b34fead57e3b0",
+      "recorded_variant": "candidate",
+      "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 640, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "640"
+      },
+      "iterations": 31945,
+      "refactorizations": 53,
+      "objective_bits": "4188858cde18ca38",
+      "primal_sha256": "6ed9d94bd0f1f9e173b70976134449117597bb81f0a7d099dfa34f8f95154c2e",
+      "factory_counts": [
+        2,
+        53,
+        0
+      ]
+    }
+  },
+  "previous_comparison": {
+    "scope": "Two sequential reversed whole-solve FT/640 runtime pairs with first-alarm refactorization",
+    "whole_solve_timing_run": true,
+    "runtime_pairs": [
+      {
+        "order": [
+          "reference",
+          "skip"
+        ],
+        "reference_seconds": 104.976255852,
+        "candidate_seconds": 101.606362948
+      },
+      {
+        "order": [
+          "skip",
+          "reference"
+        ],
+        "reference_seconds": 105.725307864,
+        "candidate_seconds": 101.114111553
+      }
+    ],
+    "evidence": {
+      "path": "diagnostics/ft-sparse-elimination-integrated/results/summary.json",
+      "sha256": "1b895f0153c1a285dc779668980345baf44e96255bcca2e9c78e47fac8263505"
+    }
+  },
+  "monitor_entrypoint": {
+    "path": "diagnostics/ft-upper-diagonal-integrated/reproduce/ft-monitor-worker.jl",
+    "sha256": "06bae2ccd7ec74f10720463bbd43a68467f865006e1e1fbe3616a442df922fe8"
+  }
+}

@@ -1,0 +1,389 @@
+{
+  "schema_version": 1,
+  "status": "current_experimental_direct_ft_prototype",
+  "designated_utc": "2026-12-01T20:11:38.372754+00:00",
+  "authorization": "User requested integration of pivot spike retention into the current direct FT prototype",
+  "paths_relative_to": "repository root",
+  "suite": "diagnostics/ft-spike-retention-integrated",
+  "selected_variant": "candidate",
+  "entrypoint": {
+    "path": "diagnostics/ft-spike-retention-integrated/reproduce/worker.jl",
+    "sha256": "9cb3765ec15f31402bdefcc225f6a4a932b04202230ce5a809cb6403211f186f"
+  },
+  "working_project": "diagnostics/ft-ftran-history-integrated/snapshot",
+  "source_manifests": {
+    "sources.json": {
+      "path": "diagnostics/ft-spike-retention-integrated/sources.json",
+      "sha256": "7a9cd126c099e36c946b4c84a1f849768904bca97725344d58a03dd0d83f2b07"
+    },
+    "references.json": {
+      "path": "diagnostics/ft-spike-retention-integrated/references.json",
+      "sha256": "8ec8aed298e933e213fc4e9c99290b9a243aeb8b3ad9db07d96364106d7fb985"
+    }
+  },
+  "candidate_definition": [
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/adaptive.jl",
+      "sha256": "746a249072ff0d17cc516523cf9e26f27a019933d107e36baf03014436f2b515"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/stages.jl",
+      "sha256": "114012b124bd0696ef39b77a082d495378ec04c10c468335271ed3e6067d31ad"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/select-proof.jl",
+      "sha256": "3b9d0b296dd2e085bbf3e7a7f2ef42f99b3a6470f0009b0a39a4a0c29ec290a3"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/route.jl",
+      "sha256": "da79445ea141de7cd71f2d444b6a7519249126b60169468dfa3f2ecae2d0af57"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/paired.jl",
+      "sha256": "93edda995703afdd57a297d90013a252c165b38a858418acb3cd3fb1bed55589"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/install-layout.jl",
+      "sha256": "d35a8b5a676a1ddf110a994d72d34ed72c1a77d97f586201402d1a4df886f32f"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/kernel/pair.jl",
+      "sha256": "bac9eb3716a3c5648ca87b36b93549cd271b349782c406966455b441f40a205a"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/capture-permutation.jl",
+      "sha256": "97e2520675ce31fd3dd86eb39c6268d2f42c24e60623663419743cdad1ac488c"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/grouped-history.jl",
+      "sha256": "b0ad44afc7ae5d5c8051474b9fcd7f8b6503f3f87b4e217566a6c8031e994606"
+    },
+    {
+      "path": "diagnostics/ft-spike-retention-integrated/reproduce/spike-retention.jl",
+      "sha256": "e4c78d6860b962c740964634b66ae32d5c4b3e2e1098dbe6a264eedb54bf06d6"
+    }
+  ],
+  "kernel_directory": "diagnostics/ft-ftran-history-integrated/kernel",
+  "plain_environment": {
+    "JULIA_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "FT_ROW_CANDIDATE": "1",
+    "FT_ROW_ALLOC": "1",
+    "FT_ORDER_UNBOX": "1",
+    "FT_ROW_ORACLE": "0",
+    "FT_AUDIT_WORK": "0",
+    "FT_PAIR": "1",
+    "FT_PAIR_AUDIT": "0",
+    "FT_PAIR_CAPTURE": "0",
+    "FT_LIGHT": "1",
+    "FT_PAIR_SEQUENTIAL": "0",
+    "FT_SPIKE": "1",
+    "FT_SPIKE_AUDIT": "0",
+    "FT_FUSED_BUILD": "1",
+    "FT_BTRAN_EXACT": "1",
+    "FT_BTRAN_SLIM": "1",
+    "FT_BTRAN_ROW_CERT": "0",
+    "OMP_NUM_THREADS": "1",
+    "FT_SUPPORT_WORK": "0",
+    "FT_ADAPT": "1",
+    "FT_L_PROOF_VERSION": "arrays",
+    "FT_ADAPT_AUDIT": "0",
+    "FT_ADAPT_WORK": "0",
+    "FT_PAIR_LAYOUT": "interleaved",
+    "FT_REFACTOR_INTERVAL": "240"
+  },
+  "reusable_audits": {
+    "afiro": {
+      "path": "diagnostics/ft-spike-retention-integrated/results/afiro-240-audit-keep-1.toml",
+      "sha256": "dda4416fbef549f8d6b6d70ec7043f130fbf7cb242e3037b8871fc9af3e2168c",
+      "recorded_variant": "candidate",
+      "input_sha256": "28c80012b6e7da7df5d2e1e7220ee26e4f684a34b6958f77b14f0277225d65fd",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 9,
+      "refactorizations": 1,
+      "objective_bits": "c07d0c0cdf864a4e",
+      "primal_sha256": "cab3021a905f7ffb3431f684e4d2839f403e0bc85595f89706a2c2640e11c82a",
+      "factory_counts": [
+        2,
+        1,
+        0
+      ]
+    },
+    "sc50a": {
+      "path": "diagnostics/ft-spike-retention-integrated/results/sc50a-240-audit-keep-1.toml",
+      "sha256": "1ad9bab2f0e7a7acb25a698e6eabd736f1aa165cc43c15e63d87bd91c05ed49a",
+      "recorded_variant": "candidate",
+      "input_sha256": "c4571004af37a0c7d49099f8fcc513885401784d32f712bf44e014e40348c521",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 33,
+      "refactorizations": 1,
+      "objective_bits": "c05024ce1001cdb7",
+      "primal_sha256": "91d5ead10c54b7b3b93e80e4161bfe262beacc799ac41fbc2e5bcfbb529118e4",
+      "factory_counts": [
+        2,
+        1,
+        0
+      ]
+    },
+    "runtime": {
+      "path": "diagnostics/ft-spike-retention-integrated/results/runtime-240-audit-keep-1.toml",
+      "sha256": "ac270d4adced9a1216fe2b8f07c9f0d509f756da895e536999da74bea3560943",
+      "recorded_variant": "candidate",
+      "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 30440,
+      "refactorizations": 131,
+      "objective_bits": "4188858cde18ca35",
+      "primal_sha256": "0608b84a893d952f01c4dfa537a3f5573e80de78240cf6350e942a7cede52513",
+      "factory_counts": [
+        2,
+        131,
+        0
+      ]
+    }
+  },
+  "evidence": {
+    "verification": {
+      "path": "diagnostics/ft-spike-retention-integrated/results/summary.json",
+      "sha256": "436a8fb290b2951e37ac66785d666fa7e361ace2e448d4f2a38d834edaef32f6"
+    },
+    "regression_baseline": {
+      "path": "diagnostics/ft-spike-retention-integrated/results/spike-test-before.log",
+      "sha256": "d993166352c7fd4a187d789f1e53eb6aad1438dc2663b5d9dc107a405f7411ce"
+    },
+    "regression_integration": {
+      "path": "diagnostics/ft-spike-retention-integrated/results/spike-test-after.log",
+      "sha256": "b357883441284c99bf49e7d26caa3a1f0ae42c6f7b7a1e72f6debe7cce71d5af"
+    },
+    "interpretation": {
+      "path": "diagnostics/ft-spike-retention-integrated/README.md",
+      "sha256": "e2a582e4964c8de2bc0427ceb52618d677177a428c4751dc4bd20df1870aa4f3"
+    },
+    "designator": {
+      "path": "diagnostics/ft-spike-retention-integrated/designate.py",
+      "sha256": "8b73b24fb7f3854990e552b98c439adc66706901cf03061ac3f9d6fbe6167dc8"
+    }
+  },
+  "last_comparison": {
+    "scope": "Two sequential reversed whole-solve FT/240 runtime pairs",
+    "whole_solve_timing_run": true,
+    "runtime_pairs": [
+      {
+        "order": [
+          "reference",
+          "keep"
+        ],
+        "reference_seconds": 99.065840064,
+        "candidate_seconds": 93.696202725
+      },
+      {
+        "order": [
+          "keep",
+          "reference"
+        ],
+        "reference_seconds": 100.012965653,
+        "candidate_seconds": 92.040187551
+      }
+    ],
+    "evidence": {
+      "path": "diagnostics/ft-spike-retention-integrated/results/summary.json",
+      "sha256": "436a8fb290b2951e37ac66785d666fa7e361ace2e448d4f2a38d834edaef32f6"
+    }
+  },
+  "audit_reuse_policy": "Reuse the pinned candidate audits as reference after verifying source/artifact hashes, input and numerical/solver settings. Do not repeat unchanged reference audits by default. Run fresh timed reference/candidate processes in reversed pairs for new measurements.",
+  "scope": "Direct experimental FT, paired Float64 dual steepest edge, native factorization, legacy, presolve and scaling auto. Native240 default, native640 also validated.",
+  "production_integration": false,
+  "new_numerical_runs": 10,
+  "previous_prototype": {
+    "path": "diagnostics/ft-spike-retention-integrated/previous-prototype.json",
+    "sha256": "64bb8c85ca8722951fde9621106b78c5805651c36eaa216a941bd5467e22d1ac"
+  },
+  "previous_whole_solve_comparison": {
+    "scope": "fused FT BTRAN capture and history permutation",
+    "instrumented_btran_percent": [
+      -5.463248894549766,
+      -4.911803251158997
+    ],
+    "whole_solve_timing_run": true,
+    "plain_integrated_pairs": [
+      {
+        "pair": 1,
+        "order": "R-C",
+        "reference_seconds": 98.297376033,
+        "candidate_seconds": 99.803931298,
+        "change_percent": 1.5326505404317237
+      },
+      {
+        "pair": 2,
+        "order": "C-R",
+        "reference_seconds": 96.32273328,
+        "candidate_seconds": 97.418479311,
+        "change_percent": 1.1375778008861026
+      }
+    ]
+  },
+  "runtime_interval_audits": {
+    "640": {
+      "path": "diagnostics/ft-spike-retention-integrated/results/runtime-640-audit-keep-1.toml",
+      "sha256": "82ab66300860a2b43e74225dae93b0839717e22abadc7c763df9b33169a06234",
+      "recorded_variant": "candidate",
+      "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 640, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "640"
+      },
+      "iterations": 31945,
+      "refactorizations": 53,
+      "objective_bits": "4188858cde18ca38",
+      "primal_sha256": "6ed9d94bd0f1f9e173b70976134449117597bb81f0a7d099dfa34f8f95154c2e",
+      "factory_counts": [
+        2,
+        53,
+        0
+      ]
+    }
+  },
+  "previous_comparison": {
+    "scope": "two reversed FT/240 pairs per model, audited grouped FTRAN kernel",
+    "whole_solve_timing_run": true,
+    "runtime_pairs": [
+      {
+        "single": {
+          "reference": 11.415608973,
+          "candidate": 10.585616372,
+          "percent": -7.270681774078658
+        },
+        "paired": {
+          "reference": 9.597013873,
+          "candidate": 9.696721886,
+          "percent": 1.0389483053735882
+        },
+        "ftran": {
+          "reference": 21.012622846,
+          "candidate": 20.282338258,
+          "percent": -3.475456602215743
+        },
+        "solve": {
+          "reference": 109.621414854,
+          "candidate": 109.263133307,
+          "percent": -0.326835361026101
+        }
+      },
+      {
+        "single": {
+          "reference": 11.44533921,
+          "candidate": 10.839244551,
+          "percent": -5.295558723768046
+        },
+        "paired": {
+          "reference": 9.711351026,
+          "candidate": 9.342666623,
+          "percent": -3.796427520876655
+        },
+        "ftran": {
+          "reference": 21.156690236,
+          "candidate": 20.181911174,
+          "percent": -4.607427017772969
+        },
+        "solve": {
+          "reference": 109.77684581,
+          "candidate": 108.471392992,
+          "percent": -1.1891877639292447
+        }
+      }
+    ],
+    "evidence": {
+      "path": "diagnostics/ft-ftran-history-240/results/summary.json",
+      "sha256": "0ea68e29da0d94ac7582134994ef95a7fa4d70f54b158a5d6af9fa0dec97d3c3"
+    }
+  },
+  "monitor_entrypoint": {
+    "path": "diagnostics/ft-spike-retention-integrated/reproduce/ft-monitor-worker.jl",
+    "sha256": "4696bda099363229c9e180fb0499a772c78df7140d94d9ba02448b44f2b5a4f4"
+  }
+}

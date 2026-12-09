@@ -1,0 +1,217 @@
+{
+  "pairs": [
+    {
+      "pair": 1,
+      "order": "R-C",
+      "reference_seconds": 109.252385169,
+      "candidate_seconds": 102.949207181,
+      "ratio": 0.942306266556563,
+      "change_percent": -5.769373344343698,
+      "bytes_delta": -81065344,
+      "allocations_delta": -1552
+    },
+    {
+      "pair": 2,
+      "order": "C-R",
+      "reference_seconds": 103.369381474,
+      "candidate_seconds": 108.283155431,
+      "ratio": 1.0475360680980368,
+      "change_percent": 4.753606809803679,
+      "bytes_delta": -81075760,
+      "allocations_delta": -1560
+    },
+    {
+      "pair": 3,
+      "order": "R-C",
+      "reference_seconds": 110.302877341,
+      "candidate_seconds": 102.797947597,
+      "ratio": 0.9319607074183696,
+      "change_percent": -6.803929258163044,
+      "bytes_delta": -81079056,
+      "allocations_delta": -1557
+    },
+    {
+      "pair": 4,
+      "order": "C-R",
+      "reference_seconds": 108.129859221,
+      "candidate_seconds": 107.190783395,
+      "ratio": 0.991315295952798,
+      "change_percent": -0.8684704047202008,
+      "bytes_delta": -80999696,
+      "allocations_delta": -2221
+    }
+  ],
+  "reference": {
+    "mean": 107.76362580125,
+    "median": 108.69112219499999,
+    "stddev_sample": 3.0609210467056447,
+    "cv_percent": 2.840402801916618,
+    "min": 103.369381474,
+    "max": 110.302877341,
+    "range": 6.933495867000005
+  },
+  "candidate": {
+    "mean": 105.305273401,
+    "median": 105.069995288,
+    "stddev_sample": 2.843745185636954,
+    "cv_percent": 2.70047747258396,
+    "min": 102.797947597,
+    "max": 108.283155431,
+    "range": 5.4852078339999935
+  },
+  "ratio_of_means_change_percent": -2.2812450694485564,
+  "mean_paired_change_percent": -2.1720415493558187,
+  "median_paired_change_percent": -3.318921874531955,
+  "geometric_mean_change_percent": -2.2779388392202806,
+  "conditional_interval": {
+    "df": 3,
+    "t_critical": 3.1824463052837064,
+    "conditional_95_percent_change": [
+      -10.261142508576771,
+      6.415453733895299
+    ],
+    "assumptions": "independent approximately normal paired log ratios; four pairs cannot validate assumptions or exclude temporal drift"
+  },
+  "order_groups": {
+    "R-C": {
+      "pairs": [
+        1,
+        3
+      ],
+      "mean_paired_change_percent": -6.286651301253372
+    },
+    "C-R": {
+      "pairs": [
+        2,
+        4
+      ],
+      "mean_paired_change_percent": 1.942568202541739
+    }
+  },
+  "historical_timings_included": false,
+  "resources": [
+    {
+      "name": "runtime-reference-plain-repeat1",
+      "variant": "reference",
+      "repeat": 1,
+      "seconds": 109.252385169,
+      "gc_seconds": 4.057316043,
+      "compile_seconds": 0.0045062,
+      "recompile_seconds": 0.0,
+      "allocated_bytes": 16043209944,
+      "allocations": 207540242,
+      "peak_rss_bytes": 2920660992,
+      "warmup_seconds": 30.576626481,
+      "iterations": 29944,
+      "refactorizations": 130
+    },
+    {
+      "name": "runtime-candidate-plain-repeat1",
+      "variant": "candidate",
+      "repeat": 1,
+      "seconds": 102.949207181,
+      "gc_seconds": 3.326695622,
+      "compile_seconds": 0.0041403,
+      "recompile_seconds": 0.0,
+      "allocated_bytes": 15962144600,
+      "allocations": 207538690,
+      "peak_rss_bytes": 2755182592,
+      "warmup_seconds": 29.324695018,
+      "iterations": 29944,
+      "refactorizations": 130
+    },
+    {
+      "name": "runtime-candidate-plain-repeat2",
+      "variant": "candidate",
+      "repeat": 2,
+      "seconds": 108.283155431,
+      "gc_seconds": 3.715232025,
+      "compile_seconds": 0.0042815,
+      "recompile_seconds": 0.0,
+      "allocated_bytes": 15962589448,
+      "allocations": 207538683,
+      "peak_rss_bytes": 2689556480,
+      "warmup_seconds": 29.500010068,
+      "iterations": 29944,
+      "refactorizations": 130
+    },
+    {
+      "name": "runtime-reference-plain-repeat2",
+      "variant": "reference",
+      "repeat": 2,
+      "seconds": 103.369381474,
+      "gc_seconds": 3.259891904,
+      "compile_seconds": 0.0038835,
+      "recompile_seconds": 0.0,
+      "allocated_bytes": 16043665208,
+      "allocations": 207540243,
+      "peak_rss_bytes": 2811453440,
+      "warmup_seconds": 29.537941268,
+      "iterations": 29944,
+      "refactorizations": 130
+    },
+    {
+      "name": "runtime-reference-plain-repeat3",
+      "variant": "reference",
+      "repeat": 3,
+      "seconds": 110.302877341,
+      "gc_seconds": 3.608033561,
+      "compile_seconds": 0.0044051,
+      "recompile_seconds": 0.0,
+      "allocated_bytes": 16043590632,
+      "allocations": 207540243,
+      "peak_rss_bytes": 2684862464,
+      "warmup_seconds": 29.945841723,
+      "iterations": 29944,
+      "refactorizations": 130
+    },
+    {
+      "name": "runtime-candidate-plain-repeat3",
+      "variant": "candidate",
+      "repeat": 3,
+      "seconds": 102.797947597,
+      "gc_seconds": 3.272621034,
+      "compile_seconds": 0.0031227,
+      "recompile_seconds": 0.0,
+      "allocated_bytes": 15962511576,
+      "allocations": 207538686,
+      "peak_rss_bytes": 2718285824,
+      "warmup_seconds": 29.723157712,
+      "iterations": 29944,
+      "refactorizations": 130
+    },
+    {
+      "name": "runtime-candidate-plain-repeat4",
+      "variant": "candidate",
+      "repeat": 4,
+      "seconds": 107.190783395,
+      "gc_seconds": 3.607078412,
+      "compile_seconds": 0.0045254,
+      "recompile_seconds": 0.0,
+      "allocated_bytes": 15962796456,
+      "allocations": 207538687,
+      "peak_rss_bytes": 2675572736,
+      "warmup_seconds": 30.336671213,
+      "iterations": 29944,
+      "refactorizations": 130
+    },
+    {
+      "name": "runtime-reference-plain-repeat4",
+      "variant": "reference",
+      "repeat": 4,
+      "seconds": 108.129859221,
+      "gc_seconds": 3.506540567,
+      "compile_seconds": 0.0044038,
+      "recompile_seconds": 0.0,
+      "allocated_bytes": 16043796152,
+      "allocations": 207540908,
+      "peak_rss_bytes": 2702884864,
+      "warmup_seconds": 29.588859841,
+      "iterations": 29944,
+      "refactorizations": 130
+    }
+  ],
+  "new_processes": 8,
+  "audit_comparisons_all_true": true,
+  "timed_intermediate_states_recorded": false
+}

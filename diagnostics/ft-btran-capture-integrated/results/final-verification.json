@@ -1,0 +1,126 @@
+{
+  "passed": true,
+  "checked_utc": "2026-11-20T19:27:38.627891+00:00",
+  "production_source_and_test_hashes": 615,
+  "stored_factor_checks": 190,
+  "stored_factors": 14,
+  "timings": {
+    "reference-1": {
+      "seconds": 98.297376033,
+      "warmup_seconds": 29.425384975,
+      "gc_seconds": 3.20672074,
+      "compile_seconds": 0.0037201,
+      "allocated_bytes": 15963285608,
+      "allocations": 207539487,
+      "peak_rss_bytes": 2667032576
+    },
+    "candidate-1": {
+      "seconds": 99.803931298,
+      "warmup_seconds": 29.018799956,
+      "gc_seconds": 2.918131427,
+      "compile_seconds": 0.0043094,
+      "allocated_bytes": 15962922568,
+      "allocations": 207539482,
+      "peak_rss_bytes": 2750259200
+    },
+    "candidate-2": {
+      "seconds": 97.418479311,
+      "warmup_seconds": 28.236118355,
+      "gc_seconds": 3.104601002,
+      "compile_seconds": 0.0035794,
+      "allocated_bytes": 15963372312,
+      "allocations": 207539485,
+      "peak_rss_bytes": 2676776960
+    },
+    "reference-2": {
+      "seconds": 96.32273328,
+      "warmup_seconds": 29.098123404,
+      "gc_seconds": 2.931519411,
+      "compile_seconds": 0.003286099,
+      "allocated_bytes": 15963109912,
+      "allocations": 207539487,
+      "peak_rss_bytes": 2700345344
+    }
+  },
+  "timing_pairs": [
+    {
+      "pair": 1,
+      "order": "R-C",
+      "reference_seconds": 98.297376033,
+      "candidate_seconds": 99.803931298,
+      "change_percent": 1.5326505404317237
+    },
+    {
+      "pair": 2,
+      "order": "C-R",
+      "reference_seconds": 96.32273328,
+      "candidate_seconds": 97.418479311,
+      "change_percent": 1.1375778008861026
+    }
+  ],
+  "comparison_audits": {
+    "afiro": {
+      "enabled": true,
+      "calls": 9,
+      "entries": 171
+    },
+    "sc50a": {
+      "enabled": true,
+      "calls": 33,
+      "entries": 1419
+    },
+    "runtime": {
+      "enabled": true,
+      "calls": 29912,
+      "entries": 673358552
+    }
+  },
+  "original_certificate": true,
+  "runtime": {
+    "path": "diagnostics/ft-btran-capture-integrated/results/audit-runtime.toml",
+    "sha256": "1456974cc18b8a67c7ef8aa52c9165ffb04a3418c92cb1a3f66cef23fb89a0ca",
+    "recorded_variant": "candidate",
+    "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
+    "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+    "core_options": {
+      "presolve_column_dominance": "false",
+      "native_pivot_policy": ":default",
+      "simplex_strategy": ":legacy",
+      "basis_refactorization": ":native",
+      "time_limit": "Inf",
+      "partial_pricing": "false",
+      "scaling": ":auto",
+      "presolve_row_sparsification": "false",
+      "dual_row_adapter": "false",
+      "zero_tolerance": "1.0e-12",
+      "primal_tolerance": "1.0e-7",
+      "iteration_limit": "9223372036854775807",
+      "pricing": ":steepest_edge",
+      "log_level": "Debug",
+      "verbose": "false",
+      "algorithm": ":dual",
+      "presolve": "true",
+      "presolve_column_merging": "false",
+      "dual_tolerance": "1.0e-7",
+      "refactorization_interval": "240"
+    },
+    "iterations": 29944,
+    "refactorizations": 130,
+    "objective_bits": "4188858cde18ca3a",
+    "primal_sha256": "495572f0fb38771539f35a9e73a3ab7673c6df809f7925068c41b26e4de35a3d",
+    "factory_counts": [
+      2,
+      130,
+      0
+    ]
+  },
+  "prior_instrumented_experiment": {
+    "path": "diagnostics/ft-btran-fused-capture/results/summary.json",
+    "sha256": "9a7243286808ee0b2b42feac3cce4b4599872855813d0d3ba007f8907b0466bb"
+  },
+  "launch_sources": {
+    "path": "diagnostics/ft-btran-capture-integrated/results/launch-sources.json",
+    "sha256": "766efaab1cb1f092700eea9ab18743857e08c1b7b499937c6ad00ee7af5fc407"
+  },
+  "desktop_environment": "WSL ARM64, one guest CPU, one Julia/BLAS thread"
+}

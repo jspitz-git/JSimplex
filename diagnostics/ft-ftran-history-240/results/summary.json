@@ -1,0 +1,768 @@
+{
+  "verified": true,
+  "guest_cpu": 0,
+  "sources": {
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-night-screen/reference.json": "d7d882be87975fa679f53dff7f068d8f3c878637aff9794e22e609cb7facafef",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-night-screen/run.py": "7d2334ac79e6023b32e87cc7d3a1d01c95206769be297fbfba677decaa4f2444",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-night-screen/worker.jl": "bcb62a9d99366954f5e63d197572fe504605e797febd1a738e155c5001cea03b",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-night-screen/probes.jl": "30d0853588f2522b72e1cae1c2b6940ecf6137cffb4e1118ef227208b7df7b70",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-btran-history-integrated/reproduce/worker.jl": "b9e485639b410a017cbb80ef6afd8889e42ff0d8536bd07aabbb4c0795c4124c",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-btran-history-integrated/reproduce/reference.json": "bff2dec815e5d047982ba89ce19a524eea1263ac1a170e9e2d36a970cb182a94",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-btran-history-integrated/sources.json": "8459cf311a9909f71138571cbed3067706fdbd2308fc99a1d38a33187317fa13",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-btran-history-integrated/references.json": "82296e86b0dc2c48bba96bcf6a86bf99bb2261dd209b4c9dbc1512dfd7c3a260",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-btran-history-integrated/reproduce/adaptive.jl": "1468788fb1406c4cfdac6f80dd1afac9ac61095b77760c3de6754777e08ed9cf",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-btran-history-integrated/reproduce/stages.jl": "114012b124bd0696ef39b77a082d495378ec04c10c468335271ed3e6067d31ad",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-btran-history-integrated/reproduce/select-proof.jl": "3b9d0b296dd2e085bbf3e7a7f2ef42f99b3a6470f0009b0a39a4a0c29ec290a3",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-btran-history-integrated/reproduce/route.jl": "da79445ea141de7cd71f2d444b6a7519249126b60169468dfa3f2ecae2d0af57",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-btran-history-integrated/reproduce/paired.jl": "847b09d2a449fd2d256ef815608822498eda91b0b457126b8a37ec6e395b3e06",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-btran-history-integrated/reproduce/install-layout.jl": "d35a8b5a676a1ddf110a994d72d34ed72c1a77d97f586201402d1a4df886f32f",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-btran-history-integrated/kernel/pair.jl": "bac9eb3716a3c5648ca87b36b93549cd271b349782c406966455b441f40a205a",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-btran-history-integrated/reproduce/capture-permutation.jl": "97e2520675ce31fd3dd86eb39c6268d2f42c24e60623663419743cdad1ac488c",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-btran-history-integrated/reproduce/grouped-history.jl": "7f7190e65464ae95c9b0409a0ccc6dad0bfd4a5ac50dc1d6529d9e5d575e403b",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-btran-history-integrated/results/final-verification.json": "3680d0742d1f1807ed59a2d21fdedbe1b610edb621b17365a097c943392f2702",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-btran-history-integrated/results/interpretation.md": "975ac6dd31237196a28047021c6e96853a9c67cff0dd5d9d5b29d54bf5a4ca2d",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-btran-history-integrated/results/fixed-pairs.csv": "b3f3d5c163d94cec184adb8415f1a85fa31b9c67eb725e74898a2d9dfca9649b",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-btran-grouped-history/results/interpretation.md": "a786bee116d2bc855f50b7047eb7e09b46efe797bed61ab37a43cb6f718cb381",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-btran-upper-replay/results/interpretation.md": "db92d8f13c6493268e1a8a6df514cc914b77230183fd52bb868770abab76aa1b",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-btran-history-integrated/verify-and-designate.py": "25bf08d1b72efe0e707a4a32ff300ddc10a54cab35a646dd91bfb7539178cda0",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-btran-history-integrated/replay.jl": "eeddb447ce112194651eee8564d684c0cc208a7596fde8de57fe8a575c34d5d1",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-btran-history-integrated/results/audit-afiro-240.toml": "1e3dc00e55a669779a931f440009a4bb91df060e05965e7b69faba969421ea48",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-btran-history-integrated/results/audit-sc50a-240.toml": "63a05632f0e70b819c05702409b64035d49f49e5dfea999b86d93bd284d6ca85",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-btran-history-integrated/results/audit-runtime-240.toml": "318d1ab0244320a595ef6a5a3e57b06b06b29a037288f4c361085a2a3b799c33",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-btran-history-integrated/results/audit-runtime-640.toml": "0b95b83f55f6c9dc2353fc8535dee52bcdbce3d26aeb83574091f79ebbe9f4b0",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-ftran-history-240/reference.json": "d7d882be87975fa679f53dff7f068d8f3c878637aff9794e22e609cb7facafef",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-ftran-history-240/worker.jl": "ebcba4c1f655cc39ea51b69981659183aa24db7eb62f81a39c344ecaab403bec",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-ftran-history-240/run.py": "78e817b1b53c23817c6ae72f0ed1ca4b6ab37ce2b8c99cca3d0af0e065c61475",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-btran-history-integrated/inputs/runtime.mps": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-btran-history-integrated/inputs/sc50a.mps": "c4571004af37a0c7d49099f8fcc513885401784d32f712bf44e014e40348c521",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-local-incidence-large-miplib/inputs/net12.mps": "c868d2fbb64bd340b8875501e7183118058989dd0ffe941a86c44c51401ec216",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-local-incidence-large-miplib/inputs/bab5.mps": "1761de52692e3901daad624c16b02b66225a1165bb388c5aae1d82f7fa2aa756",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-night-screen/results/full-640-forward-alt-1.toml": "b3c3221eb7be633721a96144a4556e23706a3311bf025fae298ca8032a94678e",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-night-screen/results/full-640-forward-alt-1.started.json": "3411b60e3b3ac01f06e2f09d0a8401012b271962a5a9426973de22a5bb0af9ec",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-night-screen/results/full-640-forward-alt-1.process.json": "863bb46f7314520e1232b9f8cf79baeccfdeabeeea21ab5ee870a85c9766859a",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-night-screen/results/full-640-forward-alt-2.toml": "7d55d155662032d28da77e24c009666f6ce55afb688a281c7f98dcc9cceba624",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-night-screen/results/full-640-forward-alt-2.started.json": "5fda3f2e46e1b5cbf45efa2aed4c3302148ad80de6003088ec76c1e35ab6b446",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-night-screen/results/full-640-forward-alt-2.process.json": "3554f57ae957cd6838c81d758551822176480f34fafa0a46a5d69fe1bf406248",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-night-screen/results/audit-640-forward.toml": "9a858e9fc3b2a599f0e0019cb179840e86ceeac32e6b7b9fff1d74409b834027",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-night-screen/results/audit-640-forward.started.json": "8291d0f438d31eb62f8b7144c5dddc20a6ae0c712836e3d28ee420517f5e3bd4",
+    "/home/jspitz/JSimplex.jl/diagnostics/ft-night-screen/results/audit-640-forward.process.json": "24abb0659ff9b1ee6a089c326a0d5542ccb1378b4a759fad62e7ab8154756782"
+  },
+  "models": {
+    "runtime": {
+      "pairs": [
+        {
+          "single": {
+            "reference": 11.415608973,
+            "candidate": 10.585616372,
+            "percent": -7.270681774078658
+          },
+          "paired": {
+            "reference": 9.597013873,
+            "candidate": 9.696721886,
+            "percent": 1.0389483053735882
+          },
+          "ftran": {
+            "reference": 21.012622846,
+            "candidate": 20.282338258,
+            "percent": -3.475456602215743
+          },
+          "solve": {
+            "reference": 109.621414854,
+            "candidate": 109.263133307,
+            "percent": -0.326835361026101
+          }
+        },
+        {
+          "single": {
+            "reference": 11.44533921,
+            "candidate": 10.839244551,
+            "percent": -5.295558723768046
+          },
+          "paired": {
+            "reference": 9.711351026,
+            "candidate": 9.342666623,
+            "percent": -3.796427520876655
+          },
+          "ftran": {
+            "reference": 21.156690236,
+            "candidate": 20.181911174,
+            "percent": -4.607427017772969
+          },
+          "solve": {
+            "reference": 109.77684581,
+            "candidate": 108.471392992,
+            "percent": -1.1891877639292447
+          }
+        }
+      ],
+      "shape": {
+        "nonzeros": 277210,
+        "columns": 47148,
+        "rows": 43021
+      },
+      "iterations": 29944,
+      "refactors": 130,
+      "oracle_checks": 29912,
+      "audit_hashes": {
+        "reference": {
+          "path": "diagnostics/ft-btran-history-integrated/results/audit-runtime-240.toml",
+          "sha256": "318d1ab0244320a595ef6a5a3e57b06b06b29a037288f4c361085a2a3b799c33",
+          "recorded_variant": "candidate",
+          "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
+          "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+          "core_options": {
+            "presolve_column_dominance": "false",
+            "native_pivot_policy": ":default",
+            "simplex_strategy": ":legacy",
+            "basis_refactorization": ":native",
+            "time_limit": "Inf",
+            "partial_pricing": "false",
+            "scaling": ":auto",
+            "presolve_row_sparsification": "false",
+            "dual_row_adapter": "false",
+            "zero_tolerance": "1.0e-12",
+            "primal_tolerance": "1.0e-7",
+            "iteration_limit": "9223372036854775807",
+            "pricing": ":steepest_edge",
+            "log_level": "Debug",
+            "verbose": "false",
+            "algorithm": ":dual",
+            "presolve": "true",
+            "presolve_column_merging": "false",
+            "dual_tolerance": "1.0e-7",
+            "refactorization_interval": "240"
+          },
+          "iterations": 29944,
+          "refactorizations": 130,
+          "objective_bits": "4188858cde18ca3a",
+          "primal_sha256": "495572f0fb38771539f35a9e73a3ab7673c6df809f7925068c41b26e4de35a3d",
+          "factory_counts": [
+            2,
+            130,
+            0
+          ]
+        },
+        "candidate": {
+          "path": "diagnostics/ft-ftran-history-240/results/runtime-audit-forward.toml",
+          "sha256": "968e2815f86b145e35cb65b6eaa501b652a3fa36c1e41f0c8eba7e926e76bdc6"
+        }
+      },
+      "guard_counts": [
+        31426,
+        770,
+        29698,
+        16
+      ],
+      "calls": {
+        "single_calls": 23036,
+        "paired_calls": 18517
+      },
+      "work": {
+        "calls": 60070,
+        "terms": 740156405,
+        "groups": 10671722,
+        "index_scan_delta": 1681,
+        "reference_group_bytes": 21888,
+        "candidate_group_bytes": 21888
+      },
+      "runs": {
+        "reference-1": {
+          "single": 11.415608973,
+          "paired": 9.597013873,
+          "ftran": 21.012622846,
+          "solve": 109.621414854,
+          "warmup_seconds": 33.014353977,
+          "compile_seconds": 0.0056829,
+          "recompile_seconds": 0.0,
+          "gc_seconds": 3.533087086,
+          "allocations": 207539622,
+          "allocated_bytes": 15963324944,
+          "peak_rss_bytes": 2660339712,
+          "single_calls": 23036,
+          "paired_calls": 18517,
+          "report": {
+            "path": "diagnostics/ft-ftran-history-240/results/runtime-reference-1.toml",
+            "sha256": "87909c7df87addb4a0e8ddf3e2539f573c28bf3a88ff1460905dd16b88f454b4"
+          }
+        },
+        "forward-1": {
+          "single": 10.585616372,
+          "paired": 9.696721886,
+          "ftran": 20.282338258,
+          "solve": 109.263133307,
+          "warmup_seconds": 32.830053755,
+          "compile_seconds": 0.0039716,
+          "recompile_seconds": 0.0,
+          "gc_seconds": 3.505876503,
+          "allocations": 207540283,
+          "allocated_bytes": 15963099856,
+          "peak_rss_bytes": 2775777280,
+          "single_calls": 23036,
+          "paired_calls": 18517,
+          "report": {
+            "path": "diagnostics/ft-ftran-history-240/results/runtime-forward-1.toml",
+            "sha256": "bf1644b0e4486173f92e4adae00aa422179fdac759b1c22ee9b7c5cd07c6f3f2"
+          }
+        },
+        "forward-2": {
+          "single": 10.839244551,
+          "paired": 9.342666623,
+          "ftran": 20.181911174,
+          "solve": 108.471392992,
+          "warmup_seconds": 32.947213216,
+          "compile_seconds": 0.0037589,
+          "recompile_seconds": 0.0,
+          "gc_seconds": 3.497220916,
+          "allocations": 207539625,
+          "allocated_bytes": 15963547984,
+          "peak_rss_bytes": 2597826560,
+          "single_calls": 23036,
+          "paired_calls": 18517,
+          "report": {
+            "path": "diagnostics/ft-ftran-history-240/results/runtime-forward-2.toml",
+            "sha256": "0d1d2e6acb6eb15256411110c4a7e19e40a9541164afb2864a6128e84ccaad1f"
+          }
+        },
+        "reference-2": {
+          "single": 11.44533921,
+          "paired": 9.711351026,
+          "ftran": 21.156690236,
+          "solve": 109.77684581,
+          "warmup_seconds": 33.161052118,
+          "compile_seconds": 0.0036961,
+          "recompile_seconds": 0.0,
+          "gc_seconds": 3.435225931,
+          "allocations": 207539623,
+          "allocated_bytes": 15963327840,
+          "peak_rss_bytes": 2737152000,
+          "single_calls": 23036,
+          "paired_calls": 18517,
+          "report": {
+            "path": "diagnostics/ft-ftran-history-240/results/runtime-reference-2.toml",
+            "sha256": "6a02ddfd686ad4b2e44ba99cd425483abfb2c728812cf125d527c9f492fbc835"
+          }
+        }
+      }
+    },
+    "sc50a": {
+      "pairs": [
+        {
+          "single": {
+            "reference": 3.27e-05,
+            "candidate": 5.98e-05,
+            "percent": 82.87461773700304
+          },
+          "paired": {
+            "reference": 3.44e-05,
+            "candidate": 3.57e-05,
+            "percent": 3.779069767441845
+          },
+          "ftran": {
+            "reference": 6.71e-05,
+            "candidate": 9.55e-05,
+            "percent": 42.324888226527555
+          },
+          "solve": {
+            "reference": 0.0021694,
+            "candidate": 0.002083801,
+            "percent": -3.9457453673826914
+          }
+        },
+        {
+          "single": {
+            "reference": 2.42e-05,
+            "candidate": 2.49e-05,
+            "percent": 2.892561983471076
+          },
+          "paired": {
+            "reference": 3.69e-05,
+            "candidate": 3.48e-05,
+            "percent": -5.691056910569115
+          },
+          "ftran": {
+            "reference": 6.11e-05,
+            "candidate": 5.97e-05,
+            "percent": -2.2913256955810035
+          },
+          "solve": {
+            "reference": 0.002125,
+            "candidate": 0.0020623,
+            "percent": -2.950588235294127
+          }
+        }
+      ],
+      "shape": {
+        "nonzeros": 130,
+        "columns": 48,
+        "rows": 50
+      },
+      "iterations": 33,
+      "refactors": 1,
+      "oracle_checks": 33,
+      "audit_hashes": {
+        "reference": {
+          "path": "diagnostics/ft-btran-history-integrated/results/audit-sc50a-240.toml",
+          "sha256": "63a05632f0e70b819c05702409b64035d49f49e5dfea999b86d93bd284d6ca85",
+          "recorded_variant": "candidate",
+          "input_sha256": "c4571004af37a0c7d49099f8fcc513885401784d32f712bf44e014e40348c521",
+          "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+          "core_options": {
+            "presolve_column_dominance": "false",
+            "native_pivot_policy": ":default",
+            "simplex_strategy": ":legacy",
+            "basis_refactorization": ":native",
+            "time_limit": "Inf",
+            "partial_pricing": "false",
+            "scaling": ":auto",
+            "presolve_row_sparsification": "false",
+            "dual_row_adapter": "false",
+            "zero_tolerance": "1.0e-12",
+            "primal_tolerance": "1.0e-7",
+            "iteration_limit": "9223372036854775807",
+            "pricing": ":steepest_edge",
+            "log_level": "Debug",
+            "verbose": "false",
+            "algorithm": ":dual",
+            "presolve": "true",
+            "presolve_column_merging": "false",
+            "dual_tolerance": "1.0e-7",
+            "refactorization_interval": "240"
+          },
+          "iterations": 33,
+          "refactorizations": 1,
+          "objective_bits": "c05024ce1001cdb7",
+          "primal_sha256": "91d5ead10c54b7b3b93e80e4161bfe262beacc799ac41fbc2e5bcfbb529118e4",
+          "factory_counts": [
+            2,
+            1,
+            0
+          ]
+        },
+        "candidate": {
+          "path": "diagnostics/ft-ftran-history-240/results/sc50a-audit-forward.toml",
+          "sha256": "1a2be7578869d9066919c90e695fb23056dc02d562bbe0f3b1f9b55f3bff1c43"
+        }
+      },
+      "guard_counts": [
+        33,
+        0,
+        33,
+        0
+      ],
+      "calls": {
+        "single_calls": 8,
+        "paired_calls": 33
+      },
+      "work": {
+        "calls": 74,
+        "terms": 3279,
+        "groups": 1584,
+        "index_scan_delta": 0,
+        "reference_group_bytes": 2144,
+        "candidate_group_bytes": 2144
+      },
+      "runs": {
+        "reference-1": {
+          "single": 3.27e-05,
+          "paired": 3.44e-05,
+          "ftran": 6.71e-05,
+          "solve": 0.0021694,
+          "warmup_seconds": 19.909486411,
+          "compile_seconds": 0.0,
+          "recompile_seconds": 0.0,
+          "gc_seconds": 0.0,
+          "allocations": 40793,
+          "allocated_bytes": 2200792,
+          "peak_rss_bytes": 2116730880,
+          "single_calls": 8,
+          "paired_calls": 33,
+          "report": {
+            "path": "diagnostics/ft-ftran-history-240/results/sc50a-reference-1.toml",
+            "sha256": "0c8cdfdd675557df6f2bb7f5ebce1e8f60e1e08700638269db8bd2603f34effd"
+          }
+        },
+        "forward-1": {
+          "single": 5.98e-05,
+          "paired": 3.57e-05,
+          "ftran": 9.55e-05,
+          "solve": 0.002083801,
+          "warmup_seconds": 20.788719195,
+          "compile_seconds": 0.0,
+          "recompile_seconds": 0.0,
+          "gc_seconds": 0.0,
+          "allocations": 40793,
+          "allocated_bytes": 2194552,
+          "peak_rss_bytes": 2389037056,
+          "single_calls": 8,
+          "paired_calls": 33,
+          "report": {
+            "path": "diagnostics/ft-ftran-history-240/results/sc50a-forward-1.toml",
+            "sha256": "24a1dec98459ba60b00ba39304253706643e3f97ea80367894fa5c580cbe41ff"
+          }
+        },
+        "forward-2": {
+          "single": 2.49e-05,
+          "paired": 3.48e-05,
+          "ftran": 5.97e-05,
+          "solve": 0.0020623,
+          "warmup_seconds": 20.052794102,
+          "compile_seconds": 0.0,
+          "recompile_seconds": 0.0,
+          "gc_seconds": 0.0,
+          "allocations": 40793,
+          "allocated_bytes": 2198776,
+          "peak_rss_bytes": 2124754944,
+          "single_calls": 8,
+          "paired_calls": 33,
+          "report": {
+            "path": "diagnostics/ft-ftran-history-240/results/sc50a-forward-2.toml",
+            "sha256": "9bb837b942395b2f99d002eb3ff6518c5c5b619702de68a6bb229e848b36c623"
+          }
+        },
+        "reference-2": {
+          "single": 2.42e-05,
+          "paired": 3.69e-05,
+          "ftran": 6.11e-05,
+          "solve": 0.002125,
+          "warmup_seconds": 20.534585057,
+          "compile_seconds": 0.0,
+          "recompile_seconds": 0.0,
+          "gc_seconds": 0.0,
+          "allocations": 40793,
+          "allocated_bytes": 2198632,
+          "peak_rss_bytes": 2207096832,
+          "single_calls": 8,
+          "paired_calls": 33,
+          "report": {
+            "path": "diagnostics/ft-ftran-history-240/results/sc50a-reference-2.toml",
+            "sha256": "67728a7f74ce712d7fb4a5f7c69d904b7310217ebb89f445799b701cd626ef80"
+          }
+        }
+      }
+    },
+    "net12": {
+      "pairs": [
+        {
+          "single": {
+            "reference": 0.0956008,
+            "candidate": 0.096603001,
+            "percent": 1.0483186333168693
+          },
+          "paired": {
+            "reference": 1.60322899,
+            "candidate": 1.539833811,
+            "percent": -3.95421860479207
+          },
+          "ftran": {
+            "reference": 1.69882979,
+            "candidate": 1.636436812,
+            "percent": -3.6727033142031296
+          },
+          "solve": {
+            "reference": 7.595440069,
+            "candidate": 7.584682046,
+            "percent": -0.14163791567400885
+          }
+        },
+        {
+          "single": {
+            "reference": 0.098195499,
+            "candidate": 0.093458,
+            "percent": -4.82455820098231
+          },
+          "paired": {
+            "reference": 1.648436378,
+            "candidate": 1.516852799,
+            "percent": -7.982326813222018
+          },
+          "ftran": {
+            "reference": 1.746631877,
+            "candidate": 1.610310799,
+            "percent": -7.804797324216017
+          },
+          "solve": {
+            "reference": 7.748802923,
+            "candidate": 7.537910908,
+            "percent": -2.721607674058024
+          }
+        }
+      ],
+      "shape": {
+        "nonzeros": 80384,
+        "columns": 14115,
+        "rows": 14021
+      },
+      "iterations": 7001,
+      "refactors": 29,
+      "oracle_checks": 7001,
+      "audit_hashes": {
+        "reference": {
+          "path": "diagnostics/ft-ftran-history-240/results/net12-audit-reference.toml",
+          "sha256": "1cfbe552761aacc214dec5435332af15853ac0e60827527cbe61507db241ac91"
+        },
+        "candidate": {
+          "path": "diagnostics/ft-ftran-history-240/results/net12-audit-forward.toml",
+          "sha256": "90996ebaae7cd1d4b1d7ec9b98522efdc46638363ac5fab02a412099bdd6cab6"
+        }
+      },
+      "guard_counts": [
+        7001,
+        0,
+        7001,
+        0
+      ],
+      "calls": {
+        "single_calls": 560,
+        "paired_calls": 7001
+      },
+      "work": {
+        "calls": 14562,
+        "terms": 63570484,
+        "groups": 4825359,
+        "index_scan_delta": 0,
+        "reference_group_bytes": 21888,
+        "candidate_group_bytes": 21888
+      },
+      "runs": {
+        "reference-1": {
+          "single": 0.0956008,
+          "paired": 1.60322899,
+          "ftran": 1.69882979,
+          "solve": 7.595440069,
+          "warmup_seconds": 19.758559977,
+          "compile_seconds": 0.0,
+          "recompile_seconds": 0.0,
+          "gc_seconds": 0.0416115,
+          "allocations": 4795022,
+          "allocated_bytes": 790331328,
+          "peak_rss_bytes": 2124005376,
+          "single_calls": 560,
+          "paired_calls": 7001,
+          "report": {
+            "path": "diagnostics/ft-ftran-history-240/results/net12-reference-1.toml",
+            "sha256": "be8d9e7764282dcb5a7373a1fabfac38e631086f6911214c8b088cd313fc3459"
+          }
+        },
+        "forward-1": {
+          "single": 0.096603001,
+          "paired": 1.539833811,
+          "ftran": 1.636436812,
+          "solve": 7.584682046,
+          "warmup_seconds": 20.425833519,
+          "compile_seconds": 0.0,
+          "recompile_seconds": 0.0,
+          "gc_seconds": 0.039211601,
+          "allocations": 4795021,
+          "allocated_bytes": 790334096,
+          "peak_rss_bytes": 2269069312,
+          "single_calls": 560,
+          "paired_calls": 7001,
+          "report": {
+            "path": "diagnostics/ft-ftran-history-240/results/net12-forward-1.toml",
+            "sha256": "e3fba941c04c4aa6431e20510f1494c0654bf239cc4f37501a64480207c69ad5"
+          }
+        },
+        "forward-2": {
+          "single": 0.093458,
+          "paired": 1.516852799,
+          "ftran": 1.610310799,
+          "solve": 7.537910908,
+          "warmup_seconds": 20.28545675,
+          "compile_seconds": 0.0,
+          "recompile_seconds": 0.0,
+          "gc_seconds": 0.0399307,
+          "allocations": 4795023,
+          "allocated_bytes": 790331072,
+          "peak_rss_bytes": 2143416320,
+          "single_calls": 560,
+          "paired_calls": 7001,
+          "report": {
+            "path": "diagnostics/ft-ftran-history-240/results/net12-forward-2.toml",
+            "sha256": "19650c94f018f5eff7d50533d734d64eb241787bd8e850ae166bc17ecff230ff"
+          }
+        },
+        "reference-2": {
+          "single": 0.098195499,
+          "paired": 1.648436378,
+          "ftran": 1.746631877,
+          "solve": 7.748802923,
+          "warmup_seconds": 21.206771925,
+          "compile_seconds": 0.0,
+          "recompile_seconds": 0.0,
+          "gc_seconds": 0.0,
+          "allocations": 4794925,
+          "allocated_bytes": 790328848,
+          "peak_rss_bytes": 2511364096,
+          "single_calls": 560,
+          "paired_calls": 7001,
+          "report": {
+            "path": "diagnostics/ft-ftran-history-240/results/net12-reference-2.toml",
+            "sha256": "9076e9db821b9caede372f5d94530b30aa8dc9d3087b321498b15938b77cc97d"
+          }
+        }
+      }
+    },
+    "bab5": {
+      "pairs": [
+        {
+          "single": {
+            "reference": 0.147532199,
+            "candidate": 0.1403036,
+            "percent": -4.899675493889988
+          },
+          "paired": {
+            "reference": 1.368722183,
+            "candidate": 1.278227794,
+            "percent": -6.611596577009671
+          },
+          "ftran": {
+            "reference": 1.516254382,
+            "candidate": 1.418531394,
+            "percent": -6.445025924416425
+          },
+          "solve": {
+            "reference": 10.821974277,
+            "candidate": 10.554875666,
+            "percent": -2.4681135268235455
+          }
+        },
+        {
+          "single": {
+            "reference": 0.148788302,
+            "candidate": 0.139208199,
+            "percent": -6.438747449379456
+          },
+          "paired": {
+            "reference": 1.374585906,
+            "candidate": 1.289481992,
+            "percent": -6.19124011300608
+          },
+          "ftran": {
+            "reference": 1.523374208,
+            "candidate": 1.428690191,
+            "percent": -6.215414210294934
+          },
+          "solve": {
+            "reference": 10.840886933,
+            "candidate": 10.682341847,
+            "percent": -1.462473384141516
+          }
+        }
+      ],
+      "shape": {
+        "nonzeros": 155520,
+        "columns": 21600,
+        "rows": 4964
+      },
+      "iterations": 15241,
+      "refactors": 64,
+      "oracle_checks": 15241,
+      "audit_hashes": {
+        "reference": {
+          "path": "diagnostics/ft-ftran-history-240/results/bab5-audit-reference.toml",
+          "sha256": "f667b1abb0cfa9fe0f47f6f21ec0354bc1606b9a54eab265a934a4eaebd6db78"
+        },
+        "candidate": {
+          "path": "diagnostics/ft-ftran-history-240/results/bab5-audit-forward.toml",
+          "sha256": "07dbaf61f204d71337431310713eb6230131ee9dac683e65b639243380810ef0"
+        }
+      },
+      "guard_counts": [
+        15241,
+        0,
+        15241,
+        0
+      ],
+      "calls": {
+        "single_calls": 2950,
+        "paired_calls": 15241
+      },
+      "work": {
+        "calls": 33432,
+        "terms": 63464420,
+        "groups": 5027782,
+        "index_scan_delta": 0,
+        "reference_group_bytes": 21888,
+        "candidate_group_bytes": 21888
+      },
+      "runs": {
+        "reference-1": {
+          "single": 0.147532199,
+          "paired": 1.368722183,
+          "ftran": 1.516254382,
+          "solve": 10.821974277,
+          "warmup_seconds": 21.774758885,
+          "compile_seconds": 0.0,
+          "recompile_seconds": 0.0,
+          "gc_seconds": 0.0475523,
+          "allocations": 5140446,
+          "allocated_bytes": 796797408,
+          "peak_rss_bytes": 2573758464,
+          "single_calls": 2950,
+          "paired_calls": 15241,
+          "report": {
+            "path": "diagnostics/ft-ftran-history-240/results/bab5-reference-1.toml",
+            "sha256": "57d72f91a08c5f75d200884664e48d6245b741dd474f4d9096130d69833e2ade"
+          }
+        },
+        "forward-1": {
+          "single": 0.1403036,
+          "paired": 1.278227794,
+          "ftran": 1.418531394,
+          "solve": 10.554875666,
+          "warmup_seconds": 21.337104283,
+          "compile_seconds": 0.0,
+          "recompile_seconds": 0.0,
+          "gc_seconds": 0.045313999,
+          "allocations": 5140438,
+          "allocated_bytes": 796800048,
+          "peak_rss_bytes": 2486706176,
+          "single_calls": 2950,
+          "paired_calls": 15241,
+          "report": {
+            "path": "diagnostics/ft-ftran-history-240/results/bab5-forward-1.toml",
+            "sha256": "feab95a79d68dce80f352fd16202c7461c81b9c825158d0aa64e2b809ad4b001"
+          }
+        },
+        "forward-2": {
+          "single": 0.139208199,
+          "paired": 1.289481992,
+          "ftran": 1.428690191,
+          "solve": 10.682341847,
+          "warmup_seconds": 20.904102675,
+          "compile_seconds": 0.0,
+          "recompile_seconds": 0.0,
+          "gc_seconds": 0.0440424,
+          "allocations": 5140460,
+          "allocated_bytes": 796804384,
+          "peak_rss_bytes": 2315440128,
+          "single_calls": 2950,
+          "paired_calls": 15241,
+          "report": {
+            "path": "diagnostics/ft-ftran-history-240/results/bab5-forward-2.toml",
+            "sha256": "fa20c138216df0c1db88efc1f14123ad2f05a9b1e4893477a439698a7471f362"
+          }
+        },
+        "reference-2": {
+          "single": 0.148788302,
+          "paired": 1.374585906,
+          "ftran": 1.523374208,
+          "solve": 10.840886933,
+          "warmup_seconds": 20.602315699,
+          "compile_seconds": 0.0,
+          "recompile_seconds": 0.0,
+          "gc_seconds": 0.0518814,
+          "allocations": 5140458,
+          "allocated_bytes": 796803744,
+          "peak_rss_bytes": 2152247296,
+          "single_calls": 2950,
+          "paired_calls": 15241,
+          "report": {
+            "path": "diagnostics/ft-ftran-history-240/results/bab5-reference-2.toml",
+            "sha256": "cc774588a1b96362f74ce95b85f7b4270916755fee4d3c875b6370496a52f1c5"
+          }
+        }
+      }
+    }
+  }
+}

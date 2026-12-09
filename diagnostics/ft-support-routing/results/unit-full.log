@@ -1,0 +1,52 @@
+ERROR: LoadError: Some tests did not pass: 671 passed, 3 failed, 0 errored, 0 broken.
+in expression starting at /home/jspitz/JSimplex.jl/diagnostics/ft-support-routing/reproduce/unit-full.jl:87
+
+Nonfinite replay and dirty upper: Test Failed at /home/jspitz/JSimplex.jl/diagnostics/ft-support-routing/reproduce/test-helpers.jl:52
+  Expression: joint_equal(f.joint, g.joint)
+   Evaluated: joint_equal(Main.ChainFT.JointCache{Float64}([0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0  …  0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0  …  0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0  …  0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], JSimplex.SolveQualityScratch{Float64, Float64}([0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0  …  0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0  …  0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0  …  0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0  …  0, 0, 0, 0, 0, 0, 0, 0, 0, 0], Float64[], Float64[]), Int64[], 0, -1, false, true, 0.0, :unattempted, false), Main.ChainFT.JointCache{Float64}([-0.5, 0.0625, 0.0078125, -0.0009765625, -0.0001220703125, 1.52587890625e-5, 1.9073486328125e-6, -2.384185791015625e-7, -0.0, 0.0  …  -0.0, 0.0, -0.0, 0.0, -0.0, 0.0, -0.0, 0.0, -0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0  …  0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0  …  0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], JSimplex.SolveQualityScratch{Float64, Float64}([0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0  …  0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0  …  0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0  …  0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0  …  0, 0, 0, 0, 0, 0, 0, 0, 0, 0], Float64[], Float64[]), Int64[], 1, 0, true, true, 0.0, :unattempted, false))
+  Stacktrace:
+   [1] top-level scope
+     @ ~/JSimplex.jl/diagnostics/ft-support-routing/reproduce/unit-full.jl:87
+   [2] include(mod::Module, _path::String)
+     @ Base ./Base.jl:309
+   [3] exec_options(opts::Base.JLOptions)
+     @ Base ./client.jl:344
+   [4] _start()
+     @ Base ./client.jl:577
+
+Nonfinite replay and dirty upper: Test Failed at /home/jspitz/JSimplex.jl/diagnostics/ft-support-routing/reproduce/unit-full.jl:30
+  Expression: get(c, "upper_environment_fallback", 0) == 1
+   Evaluated: 0 == 1
+  Stacktrace:
+   [1] top-level scope
+     @ ~/JSimplex.jl/diagnostics/ft-support-routing/reproduce/unit-full.jl:87
+   [2] include(mod::Module, _path::String)
+     @ Base ./Base.jl:309
+   [3] exec_options(opts::Base.JLOptions)
+     @ Base ./client.jl:344
+   [4] _start()
+     @ Base ./client.jl:577
+
+Copy, refactorization and weak ownership: Test Failed at /home/jspitz/JSimplex.jl/diagnostics/ft-support-routing/reproduce/unit-full.jl:75
+  Expression: weak.value === nothing
+   Evaluated: Main.ChainFT.Factor{Float64, JSimplex.TrialLowerBackend}(JSimplex.TrialLowerBackend(sparse([1, 2, 2, 3, 3, 4, 4, 5, 5, 6  …  124, 124, 125, 125, 126, 126, 127, 127, 128, 128], [1, 1, 2, 2, 3, 3, 4, 4, 5, 5  …  123, 124, 124, 125, 125, 126, 126, 127, 127, 128], [1.0, -0.25, 1.0, 0.25, 1.0, -0.25, 1.0, 0.25, 1.0, -0.25  …  -0.25, 1.0, 0.25, 1.0, -0.25, 1.0, 0.25, 1.0, -0.25, 1.0], 128, 128), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10  …  119, 120, 121, 122, 123, 124, 125, 126, 127, 128], [0.5, 2.0, 0.5, 2.0, 0.5, 2.0, 0.5, 2.0, 0.5, 2.0  …  0.5, 2.0, 0.5, 2.0, 0.5, 2.0, 0.5, 2.0, 0.5, 2.0], false, nothing, false, nothing, [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0  …  0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]), JSimplex.PackedUpperColumn{Float64, JSimplex.UpperRowIndices}[JSimplex.PackedUpperColumn{Float64, JSimplex.UpperRowIndices}([1], [-2.0]), JSimplex.PackedUpperColumn{Float64, JSimplex.UpperRowIndices}([1, 2], [0.25, 2.0]), JSimplex.PackedUpperColumn{Float64, JSimplex.UpperRowIndices}([2, 3], [0.25, -2.0]), JSimplex.PackedUpperColumn{Float64, JSimplex.UpperRowIndices}([3, 4], [0.25, 2.0]), JSimplex.PackedUpperColumn{Float64, JSimplex.UpperRowIndices}([4, 5], [0.25, -2.0]), JSimplex.PackedUpperColumn{Float64, JSimplex.UpperRowIndices}([5, 6], [0.25, 2.0]), JSimplex.PackedUpperColumn{Float64, JSimplex.UpperRowIndices}([6, 7], [0.25, -2.0]), JSimplex.PackedUpperColumn{Float64, JSimplex.UpperRowIndices}([7, 8], [0.25, 2.0]), JSimplex.PackedUpperColumn{Float64, JSimplex.UpperRowIndices}([9], [-2.0]), JSimplex.PackedUpperColumn{Float64, JSimplex.UpperRowIndices}([9, 10], [0.25, 2.0])  …  JSimplex.PackedUpperColumn{Float64, JSimplex.UpperRowIndices}([118, 119], [0.25, -2.0]), JSimplex.PackedUpperColumn{Float64, JSimplex.UpperRowIndices}([119, 120], [0.25, 2.0]), JSimplex.PackedUpperColumn{Float64, JSimplex.UpperRowIndices}([121], [-2.0]), JSimplex.PackedUpperColumn{Float64, JSimplex.UpperRowIndices}([121, 122], [0.25, 2.0]), JSimplex.PackedUpperColumn{Float64, JSimplex.UpperRowIndices}([122, 123], [0.25, -2.0]), JSimplex.PackedUpperColumn{Float64, JSimplex.UpperRowIndices}([123, 124], [0.25, 2.0]), JSimplex.PackedUpperColumn{Float64, JSimplex.UpperRowIndices}([124, 125], [0.25, -2.0]), JSimplex.PackedUpperColumn{Float64, JSimplex.UpperRowIndices}([125, 126], [0.25, 2.0]), JSimplex.PackedUpperColumn{Float64, JSimplex.UpperRowIndices}([126, 127], [0.25, -2.0]), JSimplex.PackedUpperColumn{Float64, JSimplex.UpperRowIndices}([127, 128], [0.25, 2.0])], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10  …  119, 120, 121, 122, 123, 124, 125, 126, 127, 128], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10  …  119, 120, 121, 122, 123, 124, 125, 126, 127, 128], JSimplex.ForrestTomlinUpdate{Float64}[], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0  …  0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0  …  0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [[1, 2], [2, 3], [3, 4], [4, 5], [5, 6], [6, 7], [7, 8], [8], [9, 10], [10, 11]  …  [119, 120], [120], [121, 122], [122, 123], [123, 124], [124, 125], [125, 126], [126, 127], [127, 128], [128]], JSimplex.ForrestTomlinUpdate{Float64}[], 0, nothing, JSimplex.TriangularRowCache{Float64}([1, 2, 3, 4, 5, 6, 7, 8, 9, 10  …  119, 120, 121, 122, 123, 124, 125, 126, 127, 128], Tuple{Int64, Int64, Float64}[], 0, false, Int64[], true, 1, true, false, Int64[], nothing), Int64[], Bool[0, 0, 0, 0, 0, 0, 0, 0, 0, 0  …  0, 0, 0, 0, 0, 0, 0, 0, 0, 0], Int64[], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0  …  0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 0, Main.ChainFT.JointCache{Float64}([0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0  …  0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0  …  0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0  …  0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], JSimplex.SolveQualityScratch{Float64, Float64}([0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0  …  0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0  …  0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0  …  0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0  …  0, 0, 0, 0, 0, 0, 0, 0, 0, 0], Float64[], Float64[]), Int64[], 0, -1, false, true, 0.0, :unattempted, false), Main.RowValues.Cache{Float64}([[-2.0, 0.25], [2.0, 0.25], [-2.0, 0.25], [2.0, 0.25], [-2.0, 0.25], [2.0, 0.25], [-2.0, 0.25], [2.0], [-2.0, 0.25], [2.0, 0.25]  …  [-2.0, 0.25], [2.0], [-2.0, 0.25], [2.0, 0.25], [-2.0, 0.25], [2.0, 0.25], [-2.0, 0.25], [2.0, 0.25], [-2.0, 0.25], [2.0]], UInt64[0xcb73f42566ef8870, 0xd772c235feed22b5, 0xa371dd1a96eb568f, 0x64d6380a99b40fa8, 0x74d5f9fab9b399e4, 0x40e05e7651c864b4, 0xf41dc4e8b8433b1a, 0x43396f48567a908c, 0x4c97388469361e88, 0x1b3443bb867035a7  …  0xf8f59bc24216cc45, 0x54d36d0b79d26f7e, 0x582ffd3a808b9588, 0xb321139eb66dc2ef, 0x53adbab6778711b0, 0xaed2ed77add177fd, 0xf35b8b59b6e2af88, 0x4e1593bc6c56c0f4, 0xe33e080716a7aa3f, 0x3fb56c83cf9673df], 0x7b300594466b2067, 0, true)) === nothing
+  Stacktrace:
+   [1] top-level scope
+     @ ~/JSimplex.jl/diagnostics/ft-support-routing/reproduce/unit-full.jl:87
+   [2] include(mod::Module, _path::String)
+     @ Base ./Base.jl:309
+   [3] exec_options(opts::Base.JLOptions)
+     @ Base ./client.jl:344
+   [4] _start()
+     @ Base ./client.jl:577
+Test Summary:                                                | Pass  Fail  Total  Time
+Sparse support routing contracts                             |  671     3    674  1.1s
+  Sparse U/L, signs, scale/permutation and original residual |  483          483  0.1s
+  Explicit stored zeros and signed zeros                     |   14           14  0.0s
+  Dense graph limits and short suffix                        |   24           24  0.0s
+  Nonfinite replay and dirty upper                           |   30     2     32  0.5s
+  History, swaps, alias and ordinary RHS                     |   88           88  0.0s
+  Floating-point environment                                 |   16           16  0.0s
+  Copy, refactorization and weak ownership                   |   15     1     16  0.4s
+  Float32 retains native path                                |    1            1  0.0s
+RNG of the outermost testset: Random.Xoshiro(0xfbeeb2105c39c109, 0x4d6b648cb04d9165, 0xe96b3edd9dfeabac, 0x90abffc0dbd0ca48, 0x67fd185085d1578c)

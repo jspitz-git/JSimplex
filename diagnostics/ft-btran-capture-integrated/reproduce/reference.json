@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "status": "current_experimental_direct_ft_prototype",
+  "designated_utc": "2026-11-20T11:24:28.302213+00:00",
+  "authorization": "User: Tato optimalizace asi stoj\u00ed za integraci do prototypu FT.",
+  "paths_relative_to": "repository root",
+  "suite": "diagnostics/ft-pair-layout-integrated",
+  "selected_variant": "candidate",
+  "entrypoint": {
+    "path": "diagnostics/ft-pair-layout-integrated/reproduce/worker.jl",
+    "sha256": "c892f98bb32fcedf1d6272c677f326f0c9a8e2c65e5f282ea14c1b4e2b3d4465"
+  },
+  "working_project": "diagnostics/ft-pair-layout-integrated/snapshot",
+  "source_manifests": {
+    "sources.json": {
+      "path": "diagnostics/ft-pair-layout-integrated/sources.json",
+      "sha256": "dd9242db9ec232b44f5906371c53e2db3c37cba055517acb0e5da9a0f23ebaa2"
+    },
+    "references.json": {
+      "path": "diagnostics/ft-pair-layout-integrated/references.json",
+      "sha256": "e8ecf8c725a72b7020a613414df295257a406d1ec2f447c6ddd74d658990793f"
+    }
+  },
+  "candidate_definition": [
+    {
+      "path": "diagnostics/ft-pair-layout-integrated/reproduce/adaptive.jl",
+      "sha256": "1468788fb1406c4cfdac6f80dd1afac9ac61095b77760c3de6754777e08ed9cf"
+    },
+    {
+      "path": "diagnostics/ft-pair-layout-integrated/reproduce/stages.jl",
+      "sha256": "114012b124bd0696ef39b77a082d495378ec04c10c468335271ed3e6067d31ad"
+    },
+    {
+      "path": "diagnostics/ft-pair-layout-integrated/reproduce/select-proof.jl",
+      "sha256": "3b9d0b296dd2e085bbf3e7a7f2ef42f99b3a6470f0009b0a39a4a0c29ec290a3"
+    },
+    {
+      "path": "diagnostics/ft-pair-layout-integrated/reproduce/route.jl",
+      "sha256": "1febdc6acfbcc7eda327e37dcd0c61f2197cd3bd45e2b4b9493dcbb6b27c3253"
+    },
+    {
+      "path": "diagnostics/ft-pair-layout-integrated/reproduce/paired.jl",
+      "sha256": "847b09d2a449fd2d256ef815608822498eda91b0b457126b8a37ec6e395b3e06"
+    },
+    {
+      "path": "diagnostics/ft-pair-layout-integrated/reproduce/install-layout.jl",
+      "sha256": "d35a8b5a676a1ddf110a994d72d34ed72c1a77d97f586201402d1a4df886f32f"
+    },
+    {
+      "path": "diagnostics/ft-pair-layout-integrated/kernel/pair.jl",
+      "sha256": "bac9eb3716a3c5648ca87b36b93549cd271b349782c406966455b441f40a205a"
+    }
+  ],
+  "kernel_directory": "diagnostics/ft-pair-layout-integrated/kernel",
+  "plain_environment": {
+    "JULIA_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "FT_ROW_CANDIDATE": "1",
+    "FT_ROW_ALLOC": "1",
+    "FT_ORDER_UNBOX": "1",
+    "FT_ROW_ORACLE": "0",
+    "FT_AUDIT_WORK": "0",
+    "FT_PAIR": "1",
+    "FT_PAIR_AUDIT": "0",
+    "FT_PAIR_CAPTURE": "0",
+    "FT_LIGHT": "1",
+    "FT_PAIR_SEQUENTIAL": "0",
+    "FT_SPIKE": "1",
+    "FT_SPIKE_AUDIT": "0",
+    "FT_FUSED_BUILD": "1",
+    "FT_BTRAN_EXACT": "1",
+    "FT_BTRAN_SLIM": "1",
+    "FT_BTRAN_ROW_CERT": "0",
+    "OMP_NUM_THREADS": "1",
+    "FT_SUPPORT_WORK": "0",
+    "FT_ADAPT": "1",
+    "FT_L_PROOF_VERSION": "arrays",
+    "FT_ADAPT_AUDIT": "0",
+    "FT_ADAPT_WORK": "0",
+    "FT_PAIR_LAYOUT": "interleaved"
+  },
+  "reusable_audits": {
+    "afiro": {
+      "path": "diagnostics/ft-pair-layout-integrated/results/afiro-candidate-audit.toml",
+      "sha256": "8f03107dd979b650759d3227e292bcce17d9ef513bcbc1a44d69f64a843b679a",
+      "recorded_variant": "candidate",
+      "input_sha256": "28c80012b6e7da7df5d2e1e7220ee26e4f684a34b6958f77b14f0277225d65fd",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 9,
+      "refactorizations": 1,
+      "objective_bits": "c07d0c0cdf864a4e",
+      "primal_sha256": "cab3021a905f7ffb3431f684e4d2839f403e0bc85595f89706a2c2640e11c82a",
+      "factory_counts": [
+        2,
+        1,
+        0
+      ]
+    },
+    "sc50a": {
+      "path": "diagnostics/ft-pair-layout-integrated/results/sc50a-candidate-audit.toml",
+      "sha256": "7ad9ea93683a20d6f356a70dba3ee36f6a561dd7b94fb92a5c424a6d9a7585d7",
+      "recorded_variant": "candidate",
+      "input_sha256": "c4571004af37a0c7d49099f8fcc513885401784d32f712bf44e014e40348c521",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 33,
+      "refactorizations": 1,
+      "objective_bits": "c05024ce1001cdb7",
+      "primal_sha256": "91d5ead10c54b7b3b93e80e4161bfe262beacc799ac41fbc2e5bcfbb529118e4",
+      "factory_counts": [
+        2,
+        1,
+        0
+      ]
+    },
+    "runtime": {
+      "path": "diagnostics/ft-pair-layout-integrated/results/runtime-candidate-audit.toml",
+      "sha256": "f6b668fe9d1590be644d688c540aec22f381cb6e219ff3cca8ae3f823ae0da20",
+      "recorded_variant": "candidate",
+      "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 29944,
+      "refactorizations": 130,
+      "objective_bits": "4188858cde18ca3a",
+      "primal_sha256": "495572f0fb38771539f35a9e73a3ab7673c6df809f7925068c41b26e4de35a3d",
+      "factory_counts": [
+        2,
+        130,
+        0
+      ]
+    }
+  },
+  "evidence": {
+    "final-verification.json": {
+      "path": "diagnostics/ft-pair-layout-integrated/results/final-verification.json",
+      "sha256": "10face5a374698c4480410297c14e01ee726c105dae46de157fa51fd89a7abbd"
+    },
+    "review.md": {
+      "path": "diagnostics/ft-pair-layout-integrated/results/review.md",
+      "sha256": "cb9298ccbd835b4969554a16486a0930afe954a1f02cd0840f4914d74694d6b0"
+    },
+    "interpretation.md": {
+      "path": "diagnostics/ft-pair-layout-integrated/results/interpretation.md",
+      "sha256": "e992539d7ef7904c9ad94a13ad895c9e805cb6d12e9b634b208544c9f954660e"
+    },
+    "scalar-replay": {
+      "path": "diagnostics/ft-pair-simd/results/final-verification.json",
+      "sha256": "5b54c1a59b1006ba23fe4ee460a1649aa0318673f51e896658895586f01e4319"
+    }
+  },
+  "last_comparison": {
+    "scope": "paired FTRAN on 14 stored states",
+    "scalar_vs_reference_percent": [
+      -2.624903711987847,
+      -5.462269771371641
+    ],
+    "whole_solve_timing_run": false
+  },
+  "audit_reuse_policy": "Reuse the pinned candidate audits as reference after verifying source/artifact hashes, input and numerical/solver settings. Do not repeat unchanged reference audits by default. Run fresh timed reference/candidate processes in reversed pairs for new measurements.",
+  "scope": "Isolated Float64 direct FT / native240 / dual steepest_edge / legacy / presolve / scaling auto; optimized Float32/BigFloat not established.",
+  "production_integration": false,
+  "new_numerical_runs": 3,
+  "previous_prototype": {
+    "path": "diagnostics/ft-pair-layout-integrated/reproduce/reference.json",
+    "sha256": "7e2cf4c7a81f6d548915e1dbe837392f372bbf9e877b3f9f8273c24e2d55c4ef"
+  },
+  "previous_whole_solve_comparison": {
+    "reference": "previous adaptive FTRAN with weak immutable L wrapper",
+    "candidate": "same adaptive FTRAN with weak backing-array L proof",
+    "pairs": [
+      {
+        "pair": 1,
+        "order": "R-C",
+        "reference_seconds": 97.541186289,
+        "candidate_seconds": 99.522189811,
+        "change_percent": 2.030940567126782
+      },
+      {
+        "pair": 2,
+        "order": "C-R",
+        "reference_seconds": 98.18670815,
+        "candidate_seconds": 97.619220864,
+        "change_percent": -0.5779675240084936
+      }
+    ],
+    "reference_mean_seconds": 97.8639472195,
+    "candidate_mean_seconds": 98.5707053375,
+    "ratio_of_means_change_percent": 0.7221843570388575,
+    "whole_solve_speedup_demonstrated": false,
+    "windows_group_cpu": [
+      0,
+      12
+    ]
+  }
+}

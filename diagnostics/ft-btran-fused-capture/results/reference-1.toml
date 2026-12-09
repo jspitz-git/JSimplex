@@ -1,0 +1,334 @@
+basis_update = "forrest_tomlin"
+repeat = 1
+arm = "prototype"
+light_handoff = true
+julia_threads = 1
+implementation = "adaptive-FTRAN-on-latest-directFT"
+original_primal_feasible = true
+original_certificate_true_calls = 1
+original_certificate_last = true
+numerical_options = "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)"
+blas_threads = 1
+mode = "plain"
+allocated_bytes = 15963563080
+factory_counts = [2, 130, 0]
+production_edits = false
+iterations = 29944
+blas = "LBTConfig([ILP64] libopenblas64_.so)"
+oracle_active = false
+btran_overlay_loaded = true
+warmup_seconds = 29.891513414
+objective_bits = "4188858cde18ca3a"
+actual_factor_type = "Main.ChainFT.Factor{Float64, JSimplex.TrialLowerBackend}"
+lower_proof_version = "arrays"
+problem = "runtime"
+gc_seconds = 3.161580164
+recompile_seconds = 0.0
+backend_fallbacks = 0
+kernel_lineage = "kernel"
+order_unboxed = true
+primal_sha256 = "495572f0fb38771539f35a9e73a3ab7673c6df809f7925068c41b26e4de35a3d"
+objective = 5.142569176210447e7
+input_sha256 = "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68"
+allocations = 207539486
+refactorizations = 130
+mode_failures = 0
+seconds = 99.764981247
+compile_seconds = 0.0036494
+peak_rss_bytes = 0x9f69a000
+original_certificate_calls = 1
+architecture = "aarch64"
+variant = "candidate"
+prototype_sources_loaded = true
+julia = "1.13.0"
+cache_exact_build = true
+timed_audit = false
+status = "OPTIMAL"
+message = "optimal solution found"
+slim_overlay_loaded = true
+
+[joint_work]
+
+[paired_rhs_layout]
+audit_calls = 0
+audit_fallbacks = 0
+simd = false
+interleaved = true
+observed_payload_max_bytes = 0
+live_payload_bytes = 715232
+
+[ast_body_checks]
+original_certificate_body = true
+prototype_pinned_unchanged = true
+
+[paired_ftran]
+samples = []
+plain_numeric_scratch_bytes = 357616
+enabled = true
+live_states = 1
+oracle = false
+
+    [paired_ftran.counts]
+
+[btran]
+enabled = true
+audit_oracle_factors = 0
+audit = false
+
+    [btran.source_checks]
+    native_commit_prefix_tail_inverse = true
+    original_capture_body = true
+    root_original_native_fallback_inverse = true
+    original_admission_inverse = true
+
+    [btran.counts]
+
+[spike_source_checks]
+rotation_inverse = true
+lookup_and_reconstruction_original = true
+saved_root_body = true
+all_original_guard_prefix = true
+root_inverse = true
+native_inverse = true
+
+[lower_proof_source_checks]
+original_L_validation_loop_byteexact = true
+
+[adaptive_ftran]
+enabled = true
+plain_numeric_scratch_bytes = 0
+density_threshold = "1/5 performance only"
+proofs_hold_only_weak_lower = true
+audit = false
+work_instrumented = false
+audit_scratch_bytes = 0
+proof_contexts_alive = 2
+
+    [adaptive_ftran.stage_counts]
+
+    [adaptive_ftran.counts]
+
+    [adaptive_ftran.source_checks]
+    pair_upper_stage_only = true
+    pair_lower_stage_only = true
+    finish_dispatch = true
+    pair_seed_init = true
+    pair_seed_existing_scaling = true
+    pair_upper_seed_existing_copy = true
+    pair_dispatch = true
+    single_lower_call_only = true
+    finish_seed_during_existing_copy = true
+    single_upper_stage_only = true
+
+[pair_source_checks]
+dse_inverse = true
+iteration_inverse = true
+weights_inverse = true
+
+[sparse_route]
+version = "candidate"
+enabled = true
+work_instrumented = false
+
+    [sparse_route.source_checks]
+    prepared_lower_copy_inverse = true
+
+    [sparse_route.counts]
+
+[reuse_slim]
+samples = []
+enabled = true
+row_certificate = false
+audit = false
+
+    [reuse_slim.source_checks]
+    explicit_owned_scratch_input = true
+    original_quality_row_body_saved = true
+    chain_and_fused_builder_inverse = true
+    reference_atomic_refactor_body_saved = true
+    original_admission_and_quality_enclosure_unchanged = true
+    original_certificate_body_saved = true
+
+    [reuse_slim.counts]
+
+[row_source_inverses]
+sized-defer = true
+setter-row = true
+setter-delete = true
+build-stage = true
+build-publish = true
+native-context = true
+setter-insert = true
+root-exception-commit = true
+native-remove = true
+complete-eliminate-inverse = true
+complete-setter-inverse = true
+native-owned-rotation = true
+root-kernel = true
+complete-chain-inverse = true
+setter-overwrite = true
+native-eliminate = true
+owned-construction = true
+complete-root-inverse = true
+root-joint = true
+chain-load = true
+root-context = true
+native-insert = true
+eliminate-setters = true
+owned-field = true
+sized-no-growth = true
+root-result = true
+sized-fill = true
+complete-native-inverse = true
+eliminate-context = true
+main-row-getter = true
+setter-avoid-duplicate-maps = true
+setter-context = true
+native-setter = true
+build-existing-pass = true
+
+[btran_stages]
+fused = false
+
+    [btran_stages.stages.lower]
+    inclusive_ns = 0x012efbff06
+    work = 0
+    self_ns = 0xe73b3589
+    calls = 42140
+
+    [btran_stages.stages.history_permute]
+    inclusive_ns = 0x343748ad
+    work = 715244759
+    self_ns = 0x343748ad
+    calls = 31319
+
+    [btran_stages.stages.history_sync]
+    inclusive_ns = 0x0c710608
+    work = 0
+    self_ns = 0x0c710608
+    calls = 31319
+
+    [btran_stages.stages.upper_columns]
+    inclusive_ns = 0x5e10510a
+    work = 0
+    self_ns = 0x5e10510a
+    calls = 31319
+
+    [btran_stages.stages.fused_capture]
+    inclusive_ns = 0x00
+    work = 0
+    self_ns = 0x00
+    calls = 0
+
+    [btran_stages.stages.rhs]
+    inclusive_ns = 0x0d350bac
+    work = 0
+    self_ns = 0x0d350bac
+    calls = 31319
+
+    [btran_stages.stages.history_replay]
+    inclusive_ns = 0x29cdef57
+    work = 474753281
+    self_ns = 0x29cdef57
+    calls = 31319
+
+    [btran_stages.stages.upper_sparse]
+    inclusive_ns = 0xd857c2ea
+    work = 0
+    self_ns = 0xd857c2ea
+    calls = 27518
+
+    [btran_stages.stages.btran]
+    inclusive_ns = 0x032b633da3
+    work = 0
+    self_ns = 0x04eb06f8
+    calls = 31319
+
+    [btran_stages.stages.capture]
+    inclusive_ns = 0x20f0e391
+    work = 0
+    self_ns = 0x20f0e391
+    calls = 31319
+
+    [btran_stages.stages.upper_native]
+    inclusive_ns = 0x3c223c42
+    work = 0
+    self_ns = 0x3ba7e9ce
+    calls = 6195
+
+    [btran_stages.stages.upper_graph]
+    inclusive_ns = 0x303544ec
+    work = 0
+    self_ns = 0x303544ec
+    calls = 27518
+
+    [btran_stages.stages.upper]
+    inclusive_ns = 0x01a6a0d3d9
+    work = 0
+    self_ns = 0x045b912b
+    calls = 31319
+
+    [btran_stages.hooks]
+    lower = 4
+    history_permute = 3
+    history_sync = 3
+    upper_columns = 8
+    rhs = 8
+    history_replay = 3
+    upper_sparse = 1
+    btran = 4
+    capture = 6
+    upper_native = 3
+    upper_graph = 1
+    upper = 8
+
+[core_options]
+presolve_column_dominance = "false"
+native_pivot_policy = ":default"
+simplex_strategy = ":legacy"
+basis_refactorization = ":native"
+time_limit = "Inf"
+partial_pricing = "false"
+scaling = ":auto"
+presolve_row_sparsification = "false"
+dual_row_adapter = "false"
+zero_tolerance = "1.0e-12"
+primal_tolerance = "1.0e-7"
+iteration_limit = "9223372036854775807"
+pricing = ":steepest_edge"
+log_level = "Debug"
+verbose = "false"
+algorithm = ":dual"
+presolve = "true"
+presolve_column_merging = "false"
+dual_tolerance = "1.0e-7"
+refactorization_interval = "240"
+
+[spike]
+new_retained_numeric_plain_bytes = 0
+enabled = true
+audit = false
+audit_scratch_bytes = 0
+
+    [spike.counts]
+
+[fused_source_checks]
+original_canonical_finite_diagonal_predicates = true
+existing_backend_constructor_inverse = true
+original_scaling_helper_and_unit_lower_predicate = true
+cold_factory_and_atomic_refactor_only = true
+
+[order_source_checks]
+complete-eliminate-inverse-order-consumer = true
+transpose-original-branches-preserved = true
+complete-setter-inverse-order-consumer = true
+affected-union-original-inverse = true
+complete-native-inverse-order-consumer = true
+
+[fused_build]
+samples = []
+enabled = true
+audit = false
+new_retained_numeric_bytes = 0
+
+    [fused_build.counts]

@@ -1,0 +1,626 @@
+{
+  "runtime-replay": {
+    "model": "runtime",
+    "status": "OPTIMAL",
+    "iterations": 31565,
+    "refactorizations": 53,
+    "objective_bits": "4188858cde18ca4c",
+    "primal_sha256": "0c696b11eca104d709c865ed477acd481448072f1af89dd87eb29d918268cbad",
+    "bitwise_replay_checks": true,
+    "samples": 48,
+    "sparse_samples": 44,
+    "gap_samples": 28,
+    "repeats": 16,
+    "allocations": 0,
+    "bytes": 0,
+    "compile_seconds": 0.0,
+    "sparse_work": {
+      "active_columns": 980980,
+      "before_seed": 363871,
+      "reached": 8362,
+      "negative_zeros": 808681
+    },
+    "age_range": [
+      17,
+      639
+    ],
+    "dimension_range": [
+      22351,
+      22351
+    ],
+    "comparisons": {
+      "all": {
+        "trusted": [
+          {
+            "order": [
+              "reference",
+              "trusted"
+            ],
+            "times_ms": {
+              "reference": 89.634686,
+              "trusted": 84.706684
+            },
+            "aggregate_change_percent": -5.4978738922564,
+            "median_state_change_percent": -5.926071559582979
+          },
+          {
+            "order": [
+              "trusted",
+              "reference"
+            ],
+            "times_ms": {
+              "trusted": 86.829585,
+              "reference": 85.920182
+            },
+            "aggregate_change_percent": 1.0584276928091274,
+            "median_state_change_percent": -1.610252457716771
+          }
+        ],
+        "prefix": [
+          {
+            "order": [
+              "reference",
+              "prefix"
+            ],
+            "times_ms": {
+              "reference": 90.333988,
+              "prefix": 84.983587
+            },
+            "aggregate_change_percent": -5.922910211824151,
+            "median_state_change_percent": -2.3789017379832913
+          },
+          {
+            "order": [
+              "prefix",
+              "reference"
+            ],
+            "times_ms": {
+              "prefix": 82.930683,
+              "reference": 86.159786
+            },
+            "aggregate_change_percent": -3.747807590887009,
+            "median_state_change_percent": -3.319226013661508
+          }
+        ],
+        "gaps": [
+          {
+            "order": [
+              "reference",
+              "gaps"
+            ],
+            "times_ms": {
+              "reference": 86.833284,
+              "gaps": 77.426588
+            },
+            "aggregate_change_percent": -10.833053371561995,
+            "median_state_change_percent": -13.89639215625456
+          },
+          {
+            "order": [
+              "gaps",
+              "reference"
+            ],
+            "times_ms": {
+              "gaps": 75.785788,
+              "reference": 87.878683
+            },
+            "aggregate_change_percent": -13.760896940160105,
+            "median_state_change_percent": -14.623002050269069
+          }
+        ]
+      },
+      "sparse": {
+        "trusted": [
+          {
+            "order": [
+              "reference",
+              "trusted"
+            ],
+            "times_ms": {
+              "reference": 84.174786,
+              "trusted": 79.117184
+            },
+            "aggregate_change_percent": -6.008452459861314,
+            "median_state_change_percent": -6.0994916164688835
+          },
+          {
+            "order": [
+              "trusted",
+              "reference"
+            ],
+            "times_ms": {
+              "trusted": 81.365685,
+              "reference": 79.924583
+            },
+            "aggregate_change_percent": 1.803077283493626,
+            "median_state_change_percent": -1.772081240379464
+          }
+        ],
+        "prefix": [
+          {
+            "order": [
+              "reference",
+              "prefix"
+            ],
+            "times_ms": {
+              "reference": 84.781488,
+              "prefix": 79.459487
+            },
+            "aggregate_change_percent": -6.277314925163857,
+            "median_state_change_percent": -4.304068889909146
+          },
+          {
+            "order": [
+              "prefix",
+              "reference"
+            ],
+            "times_ms": {
+              "prefix": 77.374285,
+              "reference": 80.705084
+            },
+            "aggregate_change_percent": -4.127124135079274,
+            "median_state_change_percent": -4.125864104948512
+          }
+        ],
+        "gaps": [
+          {
+            "order": [
+              "reference",
+              "gaps"
+            ],
+            "times_ms": {
+              "reference": 81.408183,
+              "gaps": 71.942388
+            },
+            "aggregate_change_percent": -11.627571886722986,
+            "median_state_change_percent": -15.985771359770286
+          },
+          {
+            "order": [
+              "gaps",
+              "reference"
+            ],
+            "times_ms": {
+              "gaps": 70.218688,
+              "reference": 82.357983
+            },
+            "aggregate_change_percent": -14.73967010581112,
+            "median_state_change_percent": -16.50801909658969
+          }
+        ]
+      },
+      "gap_branch": {
+        "trusted": [
+          {
+            "order": [
+              "reference",
+              "trusted"
+            ],
+            "times_ms": {
+              "reference": 31.783994,
+              "trusted": 29.429795
+            },
+            "aggregate_change_percent": -7.406869633816315,
+            "median_state_change_percent": -9.880446879067389
+          },
+          {
+            "order": [
+              "trusted",
+              "reference"
+            ],
+            "times_ms": {
+              "trusted": 28.408794,
+              "reference": 28.830892
+            },
+            "aggregate_change_percent": -1.4640476610990771,
+            "median_state_change_percent": -0.1910815330229687
+          }
+        ],
+        "prefix": [
+          {
+            "order": [
+              "reference",
+              "prefix"
+            ],
+            "times_ms": {
+              "reference": 31.146396,
+              "prefix": 29.699295
+            },
+            "aggregate_change_percent": -4.646126633720316,
+            "median_state_change_percent": -2.2374891441785225
+          },
+          {
+            "order": [
+              "prefix",
+              "reference"
+            ],
+            "times_ms": {
+              "prefix": 28.594495,
+              "reference": 29.036093
+            },
+            "aggregate_change_percent": -1.5208588841480797,
+            "median_state_change_percent": -0.6566258148800352
+          }
+        ],
+        "gaps": [
+          {
+            "order": [
+              "reference",
+              "gaps"
+            ],
+            "times_ms": {
+              "reference": 30.131491,
+              "gaps": 23.755094
+            },
+            "aggregate_change_percent": -21.16190333893534,
+            "median_state_change_percent": -20.451673461671973
+          },
+          {
+            "order": [
+              "gaps",
+              "reference"
+            ],
+            "times_ms": {
+              "gaps": 22.429396,
+              "reference": 29.272593
+            },
+            "aggregate_change_percent": -23.377488287422988,
+            "median_state_change_percent": -23.561104273309752
+          }
+        ]
+      },
+      "fallback": {
+        "trusted": [
+          {
+            "order": [
+              "reference",
+              "trusted"
+            ],
+            "times_ms": {
+              "reference": 5.4599,
+              "trusted": 5.5895
+            },
+            "aggregate_change_percent": 2.373669847433102,
+            "median_state_change_percent": 2.4611959093702063
+          },
+          {
+            "order": [
+              "trusted",
+              "reference"
+            ],
+            "times_ms": {
+              "trusted": 5.4639,
+              "reference": 5.995599
+            },
+            "aggregate_change_percent": -8.868154791539595,
+            "median_state_change_percent": -0.8073668271551149
+          }
+        ],
+        "prefix": [
+          {
+            "order": [
+              "reference",
+              "prefix"
+            ],
+            "times_ms": {
+              "reference": 5.5525,
+              "prefix": 5.5241
+            },
+            "aggregate_change_percent": -0.5114813147230945,
+            "median_state_change_percent": -0.29007285452820053
+          },
+          {
+            "order": [
+              "prefix",
+              "reference"
+            ],
+            "times_ms": {
+              "prefix": 5.556398,
+              "reference": 5.454702
+            },
+            "aggregate_change_percent": 1.8643731591569956,
+            "median_state_change_percent": 1.4223471086772688
+          }
+        ],
+        "gaps": [
+          {
+            "order": [
+              "reference",
+              "gaps"
+            ],
+            "times_ms": {
+              "reference": 5.425101,
+              "gaps": 5.4842
+            },
+            "aggregate_change_percent": 1.0893622072658093,
+            "median_state_change_percent": 1.8349541088942045
+          },
+          {
+            "order": [
+              "gaps",
+              "reference"
+            ],
+            "times_ms": {
+              "gaps": 5.5671,
+              "reference": 5.5207
+            },
+            "aggregate_change_percent": 0.8404731284076261,
+            "median_state_change_percent": 0.5892763955825941
+          }
+        ]
+      }
+    }
+  },
+  "medium-replay": {
+    "model": "medium",
+    "status": "ITERATION_LIMIT",
+    "iterations": 12000,
+    "refactorizations": 50,
+    "objective_bits": null,
+    "primal_sha256": null,
+    "bitwise_replay_checks": true,
+    "samples": 48,
+    "sparse_samples": 48,
+    "gap_samples": 48,
+    "repeats": 6,
+    "allocations": 0,
+    "bytes": 0,
+    "compile_seconds": 0.0,
+    "sparse_work": {
+      "active_columns": 16486176,
+      "before_seed": 4047998,
+      "reached": 394,
+      "negative_zeros": 16436126
+    },
+    "age_range": [
+      4,
+      237
+    ],
+    "dimension_range": [
+      343462,
+      343462
+    ],
+    "comparisons": {
+      "all": {
+        "trusted": [
+          {
+            "order": [
+              "reference",
+              "trusted"
+            ],
+            "times_ms": {
+              "reference": 761.584189,
+              "trusted": 744.420297
+            },
+            "aggregate_change_percent": -2.253709077460908,
+            "median_state_change_percent": -3.2418823780714145
+          },
+          {
+            "order": [
+              "trusted",
+              "reference"
+            ],
+            "times_ms": {
+              "trusted": 763.517593,
+              "reference": 795.421087
+            },
+            "aggregate_change_percent": -4.010893666438586,
+            "median_state_change_percent": -3.2027065628492224
+          }
+        ],
+        "prefix": [
+          {
+            "order": [
+              "reference",
+              "prefix"
+            ],
+            "times_ms": {
+              "reference": 790.900795,
+              "prefix": 732.370292
+            },
+            "aggregate_change_percent": -7.400486049580968,
+            "median_state_change_percent": -6.7954014976535255
+          },
+          {
+            "order": [
+              "prefix",
+              "reference"
+            ],
+            "times_ms": {
+              "prefix": 737.995698,
+              "reference": 795.938494
+            },
+            "aggregate_change_percent": -7.279808231011375,
+            "median_state_change_percent": -7.461937481897846
+          }
+        ],
+        "gaps": [
+          {
+            "order": [
+              "reference",
+              "gaps"
+            ],
+            "times_ms": {
+              "reference": 775.113494,
+              "gaps": 704.106694
+            },
+            "aggregate_change_percent": -9.160826195086214,
+            "median_state_change_percent": -9.167524325704745
+          },
+          {
+            "order": [
+              "gaps",
+              "reference"
+            ],
+            "times_ms": {
+              "gaps": 701.444799,
+              "reference": 782.700688
+            },
+            "aggregate_change_percent": -10.381476629032937,
+            "median_state_change_percent": -11.158294721918605
+          }
+        ]
+      },
+      "sparse": {
+        "trusted": [
+          {
+            "order": [
+              "reference",
+              "trusted"
+            ],
+            "times_ms": {
+              "reference": 761.584189,
+              "trusted": 744.420297
+            },
+            "aggregate_change_percent": -2.253709077460908,
+            "median_state_change_percent": -3.2418823780714145
+          },
+          {
+            "order": [
+              "trusted",
+              "reference"
+            ],
+            "times_ms": {
+              "trusted": 763.517593,
+              "reference": 795.421087
+            },
+            "aggregate_change_percent": -4.010893666438586,
+            "median_state_change_percent": -3.2027065628492224
+          }
+        ],
+        "prefix": [
+          {
+            "order": [
+              "reference",
+              "prefix"
+            ],
+            "times_ms": {
+              "reference": 790.900795,
+              "prefix": 732.370292
+            },
+            "aggregate_change_percent": -7.400486049580968,
+            "median_state_change_percent": -6.7954014976535255
+          },
+          {
+            "order": [
+              "prefix",
+              "reference"
+            ],
+            "times_ms": {
+              "prefix": 737.995698,
+              "reference": 795.938494
+            },
+            "aggregate_change_percent": -7.279808231011375,
+            "median_state_change_percent": -7.461937481897846
+          }
+        ],
+        "gaps": [
+          {
+            "order": [
+              "reference",
+              "gaps"
+            ],
+            "times_ms": {
+              "reference": 775.113494,
+              "gaps": 704.106694
+            },
+            "aggregate_change_percent": -9.160826195086214,
+            "median_state_change_percent": -9.167524325704745
+          },
+          {
+            "order": [
+              "gaps",
+              "reference"
+            ],
+            "times_ms": {
+              "gaps": 701.444799,
+              "reference": 782.700688
+            },
+            "aggregate_change_percent": -10.381476629032937,
+            "median_state_change_percent": -11.158294721918605
+          }
+        ]
+      },
+      "gap_branch": {
+        "trusted": [
+          {
+            "order": [
+              "reference",
+              "trusted"
+            ],
+            "times_ms": {
+              "reference": 761.584189,
+              "trusted": 744.420297
+            },
+            "aggregate_change_percent": -2.253709077460908,
+            "median_state_change_percent": -3.2418823780714145
+          },
+          {
+            "order": [
+              "trusted",
+              "reference"
+            ],
+            "times_ms": {
+              "trusted": 763.517593,
+              "reference": 795.421087
+            },
+            "aggregate_change_percent": -4.010893666438586,
+            "median_state_change_percent": -3.2027065628492224
+          }
+        ],
+        "prefix": [
+          {
+            "order": [
+              "reference",
+              "prefix"
+            ],
+            "times_ms": {
+              "reference": 790.900795,
+              "prefix": 732.370292
+            },
+            "aggregate_change_percent": -7.400486049580968,
+            "median_state_change_percent": -6.7954014976535255
+          },
+          {
+            "order": [
+              "prefix",
+              "reference"
+            ],
+            "times_ms": {
+              "prefix": 737.995698,
+              "reference": 795.938494
+            },
+            "aggregate_change_percent": -7.279808231011375,
+            "median_state_change_percent": -7.461937481897846
+          }
+        ],
+        "gaps": [
+          {
+            "order": [
+              "reference",
+              "gaps"
+            ],
+            "times_ms": {
+              "reference": 775.113494,
+              "gaps": 704.106694
+            },
+            "aggregate_change_percent": -9.160826195086214,
+            "median_state_change_percent": -9.167524325704745
+          },
+          {
+            "order": [
+              "gaps",
+              "reference"
+            ],
+            "times_ms": {
+              "gaps": 701.444799,
+              "reference": 782.700688
+            },
+            "aggregate_change_percent": -10.381476629032937,
+            "median_state_change_percent": -11.158294721918605
+          }
+        ]
+      }
+    }
+  }
+}

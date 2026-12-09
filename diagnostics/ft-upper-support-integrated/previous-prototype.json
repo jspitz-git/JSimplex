@@ -1,0 +1,447 @@
+{
+  "schema_version": 1,
+  "status": "current_experimental_direct_ft_prototype",
+  "designated_utc": "2026-12-04T18:07:54.139018+00:00",
+  "authorization": "User requested integration of the verified U diagonal sign cache",
+  "paths_relative_to": "repository root",
+  "suite": "diagnostics/ft-upper-signs-full",
+  "selected_variant": "candidate",
+  "entrypoint": {
+    "path": "diagnostics/ft-upper-signs-full/reproduce/direct-worker.jl",
+    "sha256": "3028be32682250ccd4963edaa18fcad83f072aa08fc777454dcf91ee28c15312"
+  },
+  "working_project": "diagnostics/ft-ftran-history-integrated/snapshot",
+  "source_manifests": {
+    "sources.json": {
+      "path": "diagnostics/ft-upper-signs-full/sources.json",
+      "sha256": "fa46f7f64d99fb486bfadeb2ab706194f3357c2549241330f4bd90db1b3d6d4e"
+    },
+    "references.json": {
+      "path": "diagnostics/ft-upper-signs-full/references.json",
+      "sha256": "7a771bff277397d0e6a454c8050259c82b3b57e7b86cb0efcebb4c0cf58b5b41"
+    }
+  },
+  "candidate_definition": [
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/adaptive.jl",
+      "sha256": "746a249072ff0d17cc516523cf9e26f27a019933d107e36baf03014436f2b515"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/stages.jl",
+      "sha256": "114012b124bd0696ef39b77a082d495378ec04c10c468335271ed3e6067d31ad"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/select-proof.jl",
+      "sha256": "3b9d0b296dd2e085bbf3e7a7f2ef42f99b3a6470f0009b0a39a4a0c29ec290a3"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/route.jl",
+      "sha256": "da79445ea141de7cd71f2d444b6a7519249126b60169468dfa3f2ecae2d0af57"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/paired.jl",
+      "sha256": "93edda995703afdd57a297d90013a252c165b38a858418acb3cd3fb1bed55589"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/install-layout.jl",
+      "sha256": "d35a8b5a676a1ddf110a994d72d34ed72c1a77d97f586201402d1a4df886f32f"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/kernel/pair.jl",
+      "sha256": "bac9eb3716a3c5648ca87b36b93549cd271b349782c406966455b441f40a205a"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/capture-permutation.jl",
+      "sha256": "97e2520675ce31fd3dd86eb39c6268d2f42c24e60623663419743cdad1ac488c"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/grouped-history.jl",
+      "sha256": "b0ad44afc7ae5d5c8051474b9fcd7f8b6503f3f87b4e217566a6c8031e994606"
+    },
+    {
+      "path": "diagnostics/ft-spike-retention-integrated/reproduce/spike-retention.jl",
+      "sha256": "e4c78d6860b962c740964634b66ae32d5c4b3e2e1098dbe6a264eedb54bf06d6"
+    },
+    {
+      "path": "diagnostics/ft-sparse-elimination-integrated/reproduce/sparse-elimination.jl",
+      "sha256": "af5324ac5a4d12aa83b95ee5f66267933ec306b68a6c295cc7584efcf7bc415b"
+    },
+    {
+      "path": "diagnostics/ft-upper-diagonal-integrated/reproduce/upper-diagonal.jl",
+      "sha256": "539012bfca7218b35b9015d42ef62a48aab9df41c552206d0c07f01ba0632fd2"
+    },
+    {
+      "path": "diagnostics/ft-upper-gaps-integrated/reproduce/upper-gaps.jl",
+      "sha256": "60dda81dd2556896befdf472524f077245d6ccb51b77154c773f8b31d0ff995d"
+    },
+    {
+      "path": "diagnostics/ft-upper-signs-full/reproduce/cache.jl",
+      "sha256": "9d5ce6364811829c09553c307f041c71ada180e7168a4d49f6193a6a742f5e46"
+    },
+    {
+      "path": "diagnostics/ft-upper-signs-search/signs.jl",
+      "sha256": "79d807791d15cf9707a77db9b279ab2542010936944e0921d35ec597d2063745"
+    }
+  ],
+  "kernel_directory": "diagnostics/ft-ftran-history-integrated/kernel",
+  "plain_environment": {
+    "JULIA_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "FT_ROW_CANDIDATE": "1",
+    "FT_ROW_ALLOC": "1",
+    "FT_ORDER_UNBOX": "1",
+    "FT_ROW_ORACLE": "0",
+    "FT_AUDIT_WORK": "0",
+    "FT_PAIR": "1",
+    "FT_PAIR_AUDIT": "0",
+    "FT_PAIR_CAPTURE": "0",
+    "FT_LIGHT": "1",
+    "FT_PAIR_SEQUENTIAL": "0",
+    "FT_SPIKE": "1",
+    "FT_SPIKE_AUDIT": "0",
+    "FT_FUSED_BUILD": "1",
+    "FT_BTRAN_EXACT": "1",
+    "FT_BTRAN_SLIM": "1",
+    "FT_BTRAN_ROW_CERT": "0",
+    "OMP_NUM_THREADS": "1",
+    "FT_SUPPORT_WORK": "0",
+    "FT_ADAPT": "1",
+    "FT_L_PROOF_VERSION": "arrays",
+    "FT_ADAPT_AUDIT": "0",
+    "FT_ADAPT_WORK": "0",
+    "FT_PAIR_LAYOUT": "interleaved",
+    "FT_REFACTOR_INTERVAL": "240"
+  },
+  "reusable_audits": {
+    "afiro": {
+      "path": "diagnostics/ft-upper-signs-full/results/afiro-240-audit-integrated-1.toml",
+      "sha256": "0d532d964a379d9ce36f4460d39263632ddc6f192de57370cd45c3fcdc75c9f8",
+      "input_sha256": "28c80012b6e7da7df5d2e1e7220ee26e4f684a34b6958f77b14f0277225d65fd",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 9,
+      "refactorizations": 1,
+      "objective_bits": "c07d0c0cdf864a4e",
+      "primal_sha256": "cab3021a905f7ffb3431f684e4d2839f403e0bc85595f89706a2c2640e11c82a",
+      "factory_counts": [
+        2,
+        1,
+        0
+      ],
+      "original_certificate_last": true,
+      "original_primal_feasible": true,
+      "diagonal_signs": {
+        "rebuilds": 0,
+        "reused_buffers": 0,
+        "invalidations": 0,
+        "dirty_refreshes": 0,
+        "uses": 0,
+        "checked_diagonals": 0,
+        "audited": true
+      },
+      "recorded_variant": "candidate",
+      "start_receipt": {
+        "path": "diagnostics/ft-upper-signs-full/results/afiro-240-audit-integrated-1.started.json",
+        "sha256": "765842193cb5d4cbea327c3fd099da45396d362e9e2a188bac0f19993cf6abf0"
+      },
+      "process_receipt": {
+        "path": "diagnostics/ft-upper-signs-full/results/afiro-240-audit-integrated-1.process.json",
+        "sha256": "883fda4c42988ca698eed991255f5b1293378d260829093c744afb34632a25f2"
+      },
+      "cpu": 3
+    },
+    "sc50a": {
+      "path": "diagnostics/ft-upper-signs-full/results/sc50a-240-audit-integrated-1.toml",
+      "sha256": "787a29b9eb745185bfe441467a5496f9db50492494452ba370afc6f8ba9cc7a2",
+      "input_sha256": "c4571004af37a0c7d49099f8fcc513885401784d32f712bf44e014e40348c521",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 33,
+      "refactorizations": 1,
+      "objective_bits": "c05024ce1001cdb7",
+      "primal_sha256": "91d5ead10c54b7b3b93e80e4161bfe262beacc799ac41fbc2e5bcfbb529118e4",
+      "factory_counts": [
+        2,
+        1,
+        0
+      ],
+      "original_certificate_last": true,
+      "original_primal_feasible": true,
+      "diagonal_signs": {
+        "rebuilds": 0,
+        "reused_buffers": 0,
+        "invalidations": 0,
+        "dirty_refreshes": 0,
+        "uses": 0,
+        "checked_diagonals": 0,
+        "audited": true
+      },
+      "recorded_variant": "candidate",
+      "start_receipt": {
+        "path": "diagnostics/ft-upper-signs-full/results/sc50a-240-audit-integrated-1.started.json",
+        "sha256": "eec890089dcc14fa770923e374d8f249d094d38cbd11cf89e20968089dcd51a1"
+      },
+      "process_receipt": {
+        "path": "diagnostics/ft-upper-signs-full/results/sc50a-240-audit-integrated-1.process.json",
+        "sha256": "efbd5fdbbc38af623d6b7dbfade6850055c0a8fef63307a10fa9fa4e158fbada"
+      },
+      "cpu": 3
+    },
+    "runtime": {
+      "path": "diagnostics/ft-upper-signs-full/results/runtime-240-audit-integrated-1.toml",
+      "sha256": "c30877364d421207106e3ff4aa69bd0bdc98f60aa6a2907584ef4ec69032fa9e",
+      "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 30440,
+      "refactorizations": 131,
+      "objective_bits": "4188858cde18ca35",
+      "primal_sha256": "0608b84a893d952f01c4dfa537a3f5573e80de78240cf6350e942a7cede52513",
+      "factory_counts": [
+        2,
+        131,
+        0
+      ],
+      "original_certificate_last": true,
+      "original_primal_feasible": true,
+      "diagonal_signs": {
+        "rebuilds": 128,
+        "reused_buffers": 126,
+        "invalidations": 126,
+        "dirty_refreshes": 29988,
+        "uses": 19615,
+        "checked_diagonals": 5494984,
+        "audited": true
+      },
+      "recorded_variant": "candidate",
+      "start_receipt": {
+        "path": "diagnostics/ft-upper-signs-full/results/runtime-240-audit-integrated-1.started.json",
+        "sha256": "5e06483230e56e5d1b38bb783cd71186874ff6e325c5fd2eeb10c26f0083eca6"
+      },
+      "process_receipt": {
+        "path": "diagnostics/ft-upper-signs-full/results/runtime-240-audit-integrated-1.process.json",
+        "sha256": "5dc015950257edce2da288569adf2b4f5c2de5ea22d0216f556410b3b3c9c7a9"
+      },
+      "cpu": 2
+    }
+  },
+  "evidence": {
+    "verification": {
+      "path": "diagnostics/ft-upper-signs-full/results/integration-verification.json",
+      "sha256": "2aa31556d63eb11221e4961d0209d92827f2218bcdf892dd7f4b4edae97e8cd6"
+    },
+    "medium_certificate": {
+      "path": "diagnostics/ft-upper-signs-full/results/medium-signs-2.toml",
+      "sha256": "6d81487d575354baf121a340fa9383bfdf7ceb140f773437bc6dcf6020960a5b"
+    },
+    "medium_pivot_trace": {
+      "path": "diagnostics/ft-upper-signs-full/results/medium-signs-2.toml.trajectory.tsv",
+      "sha256": "41a878b7fbab571eabdc3d11877cead060a05104f52f22195d0e6b2d7bf05582"
+    },
+    "whole_solve_comparison": {
+      "path": "diagnostics/ft-upper-signs-full/results/summary.json",
+      "sha256": "edc7c9d039d0730ffcb970f0992a947be4aa0aea474ea701153aeb755bd3e403"
+    },
+    "interpretation": {
+      "path": "diagnostics/ft-upper-signs-full/README.md",
+      "sha256": "cb79b074cf9f494e92a097fd4007e6fc1507b1a155688fcd360eb666889b9485"
+    },
+    "designator": {
+      "path": "diagnostics/ft-upper-signs-full/designate.py",
+      "sha256": "e43ec8465b203d10f05c4e91224807dc642c61dd65e2a24936a18629d86e9709"
+    }
+  },
+  "last_comparison": {
+    "scope": "Two sequential reversed whole-solve medium FT/240 pairs",
+    "whole_solve_timing_run": true,
+    "medium_pairs": [
+      {
+        "order": [
+          "reference",
+          "signs"
+        ],
+        "reference_seconds": 6121.015094256,
+        "candidate_seconds": 5413.981183778
+      },
+      {
+        "order": [
+          "signs",
+          "reference"
+        ],
+        "reference_seconds": 5688.99525401,
+        "candidate_seconds": 5069.903092225
+      }
+    ],
+    "evidence": {
+      "path": "diagnostics/ft-upper-signs-full/results/summary.json",
+      "sha256": "edc7c9d039d0730ffcb970f0992a947be4aa0aea474ea701153aeb755bd3e403"
+    }
+  },
+  "audit_reuse_policy": "Reuse the pinned candidate audits as reference after verifying source/artifact hashes, input and numerical/solver settings. Do not repeat unchanged reference audits by default. Run fresh timed reference/candidate processes in reversed pairs for new measurements.",
+  "scope": "Experimental direct FT with a cached physical U diagonal sign template for the guarded Float64 sparse unit BTRAN, sparse elimination, and retained spike in paired dual steepest edge. Legacy, native refactorization, presolve and scaling auto. FT/240 default. Certified on medium FT/240 with first-alarm BTRAN refactorization.",
+  "production_integration": false,
+  "new_numerical_runs": 5,
+  "previous_prototype": {
+    "path": "diagnostics/ft-upper-signs-full/previous-prototype.json",
+    "sha256": "e0f7efe57745c9b1c4b1313100ea872478f7e2bd6017445a69fb037bc6553107"
+  },
+  "previous_whole_solve_comparison": {
+    "scope": "fused FT BTRAN capture and history permutation",
+    "instrumented_btran_percent": [
+      -5.463248894549766,
+      -4.911803251158997
+    ],
+    "whole_solve_timing_run": true,
+    "plain_integrated_pairs": [
+      {
+        "pair": 1,
+        "order": "R-C",
+        "reference_seconds": 98.297376033,
+        "candidate_seconds": 99.803931298,
+        "change_percent": 1.5326505404317237
+      },
+      {
+        "pair": 2,
+        "order": "C-R",
+        "reference_seconds": 96.32273328,
+        "candidate_seconds": 97.418479311,
+        "change_percent": 1.1375778008861026
+      }
+    ]
+  },
+  "runtime_interval_audits": {
+    "640": {
+      "path": "diagnostics/ft-upper-signs-full/results/runtime-signs-1.toml",
+      "sha256": "b38262e44c7e0ac4665bda7afb03ce081e9548881ee30cc67e7541713fbf850e",
+      "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 640, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "640"
+      },
+      "iterations": 31945,
+      "refactorizations": 53,
+      "objective_bits": "4188858cde18ca38",
+      "primal_sha256": "6ed9d94bd0f1f9e173b70976134449117597bb81f0a7d099dfa34f8f95154c2e",
+      "factory_counts": [
+        2,
+        53,
+        0
+      ],
+      "original_certificate_last": true,
+      "original_primal_feasible": true,
+      "diagonal_signs": {
+        "rebuilds": 52,
+        "reused_buffers": 50,
+        "invalidations": 50,
+        "dirty_refreshes": 31733,
+        "uses": 20320,
+        "checked_diagonals": 3952765,
+        "audited": true
+      },
+      "recorded_variant": "candidate",
+      "start_receipt": {
+        "path": "diagnostics/ft-upper-signs-full/results/runtime-signs-1.started.json",
+        "sha256": "27494a7ad52461ca83368ad349c92853f589a4400bc6b78f49e215012c4d1018"
+      },
+      "process_receipt": {
+        "path": "diagnostics/ft-upper-signs-full/results/runtime-signs-1.process.json",
+        "sha256": "9b4c7f3303e8c537d8dde87900b11aa0bdd03df163d8a636e37ef2816a12110d"
+      },
+      "cpu": 2
+    }
+  },
+  "previous_comparison": {
+    "scope": "Fixed-state U transpose replay on medium FT/240 and runtime FT/640",
+    "whole_solve_timing_run": false,
+    "evidence": {
+      "path": "diagnostics/ft-upper-sweep-search/results/summary.json",
+      "sha256": "d5aecec6253fbbda11930aa6e07d85607bec4b7ce066f4ade3c782710ce9f802"
+    }
+  },
+  "monitor_entrypoint": {
+    "path": "diagnostics/ft-upper-signs-full/reproduce/ft-monitor-worker.jl",
+    "sha256": "359e2de8adfa4e5c2299f5eebdbd6ba72ce4e8cedc8cbd145cf5ed97591f0d66"
+  }
+}

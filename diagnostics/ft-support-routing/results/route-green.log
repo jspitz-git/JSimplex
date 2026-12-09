@@ -1,0 +1,18 @@
+ERROR: LoadError: Some tests did not pass: 1 passed, 1 failed, 0 errored, 0 broken.
+in expression starting at /home/jspitz/JSimplex.jl/diagnostics/ft-support-routing/reproduce/unit.jl:17
+
+Sparse route skips unreachable upper coefficients: Test Failed at /home/jspitz/JSimplex.jl/diagnostics/ft-support-routing/reproduce/unit.jl:14
+  Expression: get(SparseRoute.COUNTS, "upper_sparse", 0) == 1
+   Evaluated: 2 == 1
+  Stacktrace:
+   [1] top-level scope
+     @ ~/JSimplex.jl/diagnostics/ft-support-routing/reproduce/unit.jl:17
+   [2] include(mod::Module, _path::String)
+     @ Base ./Base.jl:309
+   [3] exec_options(opts::Base.JLOptions)
+     @ Base ./client.jl:344
+   [4] _start()
+     @ Base ./client.jl:577
+Test Summary:                                     | Pass  Fail  Total  Time
+Sparse route skips unreachable upper coefficients |    1     1      2  0.5s
+RNG of the outermost testset: Random.Xoshiro(0x3227944389d4c6cf, 0x93c23c6a56403ebc, 0xee113fac547ececb, 0x1a67a1581fe3d15d, 0x4c99f149124a4685)

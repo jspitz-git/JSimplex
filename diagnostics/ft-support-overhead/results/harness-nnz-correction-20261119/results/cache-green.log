@@ -1,0 +1,20 @@
+ERROR: LoadError: ParseError:
+# Error @ /home/jspitz/JSimplex.jl/diagnostics/ft-support-overhead/reproduce/route.jl:83:72
+ for i in n:-1:2;p[i]=p[i-1];end;p[1]=1
+ c.lower_ok=true;note("lower_graph_builds");note("lower_build_entries",2e+n);note("lower_pointer_restore_entries",n);true
+#                                                                      └─┘ ── invalid numeric constant
+Stacktrace:
+ [1] top-level scope
+   @ ~/JSimplex.jl/diagnostics/ft-support-overhead/reproduce/route.jl:83
+ [2] include(mapexpr::Function, mod::Module, _path::String)
+   @ Base ./Base.jl:310
+ [3] top-level scope
+   @ ~/JSimplex.jl/diagnostics/ft-support-overhead/reproduce/cache-unit.jl:1
+ [4] include(mod::Module, _path::String)
+   @ Base ./Base.jl:309
+ [5] exec_options(opts::Base.JLOptions)
+   @ Base ./client.jl:344
+ [6] _start()
+   @ Base ./client.jl:577
+in expression starting at /home/jspitz/JSimplex.jl/diagnostics/ft-support-overhead/reproduce/route.jl:83
+in expression starting at /home/jspitz/JSimplex.jl/diagnostics/ft-support-overhead/reproduce/cache-unit.jl:1

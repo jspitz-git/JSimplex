@@ -1,0 +1,100 @@
+mode_failures = 0
+factory_counts = [1, 0, 0]
+error = """UndefVarError: `nnz` not defined in `Main.FullOracle`\nSuggestion: check for spelling errors or missing imports.\nHint: a global variable of this name also exists in SparseArrays.\nStacktrace:\n [1] top-level scope\n   @ ~/JSimplex.jl/diagnostics/ft-support-overhead/reproduce/worker.jl:118\n [2] include(mod::Module, _path::String)\n   @ Base ./Base.jl:309\n [3] exec_options(opts::Base.JLOptions)\n   @ Base ./client.jl:344\n [4] _start()\n   @ Base ./client.jl:577"""
+
+[paired_ftran]
+samples = []
+plain_numeric_scratch_bytes = 357616
+enabled = true
+live_states = 1
+oracle = true
+
+    [paired_ftran.counts]
+    pairs_computed = 240
+    pairs_consumed = 240
+    oracle_equal = 240
+
+[route_counts]
+lower_identity_or_unsupported = 238
+native_upper_terms = 882
+history_operations_scanned = 9848
+history_permutation_entries = 5431293
+contexts = 1
+support_mapping_entries = 5319538
+lower_validation_entries = 44702
+lower_copy_and_scale_entries = 10862586
+upper_graph_visits = 486
+unit_work_initialization_entries = 5364240
+lower_columns_scanned = 5431293
+upper_signed_zero_stores = 5318442
+upper_terms = 2270
+upper_sparse = 238
+identity_lower = 1
+native_lower_terms = 0
+upper_columns_scanned = 5318793
+upper_column_divisions = 45045
+upper_short_suffix = 2
+
+[fused_build]
+enabled = true
+audit = true
+new_retained_numeric_bytes = 0
+
+    [[fused_build.samples]]
+    row_value_capacity = 22351
+    dimension = 22351
+    upper_entries = 22351
+    upper_capacity = 22351
+    upper_index_capacity = 22351
+    row_index_capacity = 22351
+
+    [fused_build.counts]
+    dimensions = 22351
+    fused_builds = 1
+    upper_entries = 22351
+    scaling_verifications = 1
+    native_factorizations = 1
+    builds = 1
+
+[spike]
+new_retained_numeric_plain_bytes = 0
+enabled = true
+audit = true
+audit_scratch_bytes = 178808
+
+    [spike.counts]
+    oracle_borrow_equal = 121
+    reconstructions = 119
+    borrow_hits = 121
+    borrowed_elements = 2704471
+
+[btran]
+enabled = true
+audit_oracle_factors = 1
+audit = true
+
+    [btran.source_checks]
+    native_commit_prefix_tail_inverse = true
+    original_capture_body = true
+    root_original_native_fallback_inverse = true
+    original_admission_inverse = true
+
+    [btran.counts]
+    native_pivot_additions = 26
+    certificate_divisions = 86
+    oracle_initializations = 1
+    oracle_reuse_equal = 212
+    admission_attempts = 240
+    quality_accepted = 213
+    oracle_update_equal = 240
+    oracle_canonical_checks = 4
+    reason_multiplier_bound = 27
+    union_columns = 86
+    reason_accepted = 212
+    mark_clear_elements = 213
+    certificate_additions = 22
+    captured_elements = 5364240
+    union_incidence_entries = 394
+    certificate_coefficient_reads = 926
+    captures = 240
+    reason_multiplier_bits = 1
