@@ -1,7 +1,13 @@
 # Aktuální prototyp přímého FT
 
 Aktuální experimentální verze je v
-[ft-upper-fresh-refresh-integrated](ft-upper-fresh-refresh-integrated/README.md).
+[ft-upper-refresh-buffer-integrated](ft-upper-refresh-buffer-integrated/README.md).
+
+Po úspěšné refaktorizaci Float64 stejné dimenze lze převzít buffer
+úplného seznamu aktivních sloupců U. Převzatý seznam se vyprázdní.
+Při první certifikované obnově se indexy zapisují přímo do vlastněné
+kapacity a současně se ověří diagonály a uloží jejich znaménka.
+Při odmítnutí kandidáta pokračuje původní obnova.
 
 Po refaktorizaci může první úplná obnova seznamu U současně
 vyplnit už vlastněné pole znamének diagonál. Znaménka se
@@ -58,9 +64,9 @@ přesné využití a řídkou větev BTRANu a adaptivní FTRAN. Proloženou cest
 volí `FT_PAIR_LAYOUT=interleaved`.
 
 Běžný vstup je
-[reproduce/direct-worker.jl](ft-upper-fresh-refresh-integrated/reproduce/direct-worker.jl).
+[reproduce/direct-worker.jl](ft-upper-refresh-buffer-integrated/reproduce/direct-worker.jl).
 Vstup pro ověření `medium.mps` je
-[reproduce/medium-worker.jl](ft-upper-fresh-refresh-integrated/reproduce/medium-worker.jl).
+[reproduce/medium-worker.jl](ft-upper-refresh-buffer-integrated/reproduce/medium-worker.jl).
 Přesné zdroje, konfigurace, audity a hashe jsou v
 [current-direct-ft.json](current-direct-ft.json).
 
@@ -83,23 +89,22 @@ zopakovalo v měřených párech 172 925 iterací, 744 refaktorizací,
 bitově shodný cíl, otisk primárního řešení a shodu všech 2 883
 kontrolních bodů. Ověření přebírá certifikaci této měřené větve
 po porovnání výpočetních definic a ověření vstupního programu.
-První obnovy se zkrátily o 0,79 s a 6,51 s a součet všech
-obnov o 0,59 s a 4,68 s. Měření celého řešení vykazovalo
-velký rozptyl mezi referencemi.
-[Ověření vstupů a certifikace](ft-upper-fresh-refresh-integrated/results/integration-verification.json)
-· [Měřené páry na medium.mps](ft-upper-fresh-refresh/results/summary.json)
+Obnovy U se zkrátily o 7,11 s a 4,46 s. Celé řešení se v obou
+měřených párech zkrátilo o 18,91 s a 24,69 s.
+[Ověření vstupů a certifikace](ft-upper-refresh-buffer-integrated/results/integration-verification.json)
+· [Měřené páry na medium.mps](ft-upper-refresh-buffer-full/README.md)
 
 ## Navazující měření
 
 Při shodných zdrojích, vstupu a nastavení lze převzít audit s hashem
 v aktuálním manifestu. Výkonnostní srovnání použije čerstvá měření v obrácených
 párech. Předchozí manifest je v
-[archivované referenci](ft-upper-fresh-refresh-integrated/previous-prototype.json).
+[archivované referenci](ft-upper-refresh-buffer-integrated/previous-prototype.json).
 
 ## Monitor korekcí BTRANu
 
 Diagnostiku zapnete použitím
-[`reproduce/ft-monitor-worker.jl`](ft-upper-fresh-refresh-integrated/reproduce/ft-monitor-worker.jl)
+[`reproduce/ft-monitor-worker.jl`](ft-upper-refresh-buffer-integrated/reproduce/ft-monitor-worker.jl)
 se stejnými argumenty a nastavením jako pro běžný vstup. Výchozí režim
 `passive` pouze pozoruje. Volba `FT_BTRAN_MONITOR_MODE=refactor`
 refaktorizuje při první výstraze v každém cyklu. Výsledný TOML obsahuje
@@ -111,10 +116,11 @@ Aktuální manifest uvádí cestu v položce `monitor_entrypoint.path`.
 ## Ověření uložených auditů na experimentální větvi
 
 Příkaz z kořene repozitáře ověří výchozí commit, chráněné zdroje
-a všech sedm uložených běhů.
+a uložené běhy aktuálního i předchozího prototypu. Ověří také podklady
+obou párů na `medium.mps`.
 
 ```sh
-python3 -B diagnostics/ft-upper-fresh-refresh-integrated/verify-descendant.py
+python3 -B diagnostics/ft-upper-refresh-buffer-integrated/reproduce/audit.py
 ```
 
 Kopii repozitáře můžete umístit na libovolnou cestu. Ověřovací skript

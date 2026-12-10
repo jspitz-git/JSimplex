@@ -1,0 +1,95 @@
+{
+  "report_sha256": "92a4d96278ab6f1fe93ef3fc116cd656c84d351eff214f0b181acdfd2e85ce4c",
+  "iterations": 6000,
+  "refactorizations": 25,
+  "seconds": 131.334565929,
+  "warmup_seconds": 31.048058543,
+  "compile_seconds": 0.0585824,
+  "allocations": 165387346,
+  "allocated_bytes": 18929088104,
+  "peak_rss_bytes": 3485138944,
+  "trace_matches": true,
+  "trace_records": 100,
+  "preparation": {
+    "live_ns": 82699599,
+    "adopted": 25,
+    "bulk_uses": 25,
+    "mode": "replay",
+    "first_refreshes": 25
+  },
+  "replay_states": 12,
+  "pairs": {
+    "reuse -> fresh": {
+      "repeats": 72,
+      "totals": [
+        {
+          "ns": 221505002,
+          "allocations": 0,
+          "bytes": 0,
+          "compile_seconds": 0.0
+        },
+        {
+          "ns": 1434797210,
+          "allocations": 1882,
+          "bytes": 701283040,
+          "compile_seconds": 0.0
+        }
+      ],
+      "change_pct": 547.7493496964009
+    },
+    "fresh -> reuse": {
+      "repeats": 72,
+      "totals": [
+        {
+          "ns": 629669199,
+          "allocations": 1878,
+          "bytes": 701282976,
+          "compile_seconds": 0.0
+        },
+        {
+          "ns": 226603704,
+          "allocations": 0,
+          "bytes": 0,
+          "compile_seconds": 0.0
+        }
+      ],
+      "change_pct": -64.01226161929512
+    },
+    "bulk -> reuse": {
+      "repeats": 72,
+      "totals": [
+        {
+          "ns": 203473704,
+          "allocations": 0,
+          "bytes": 0,
+          "compile_seconds": 0.0
+        },
+        {
+          "ns": 225559102,
+          "allocations": 0,
+          "bytes": 0,
+          "compile_seconds": 0.0
+        }
+      ],
+      "change_pct": 10.854177992454495
+    },
+    "reuse -> bulk": {
+      "repeats": 72,
+      "totals": [
+        {
+          "ns": 224632404,
+          "allocations": 0,
+          "bytes": 0,
+          "compile_seconds": 0.0
+        },
+        {
+          "ns": 208063002,
+          "allocations": 0,
+          "bytes": 0,
+          "compile_seconds": 0.0
+        }
+      ],
+      "change_pct": -7.376229655628852
+    }
+  }
+}

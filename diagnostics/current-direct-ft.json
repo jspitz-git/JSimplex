@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "status": "current_experimental_direct_ft_prototype",
-  "designated_utc": "2026-12-09T08:04:11.671646+00:00",
-  "authorization": "User requested integration of the verified combined first upper refresh",
+  "designated_utc": "2026-12-10T07:34:47.147715+00:00",
+  "authorization": "User requested integration of the measured active U buffer reuse and bulk refresh",
   "paths_relative_to": "repository root",
-  "suite": "diagnostics/ft-upper-fresh-refresh-integrated",
+  "suite": "diagnostics/ft-upper-refresh-buffer-integrated",
   "selected_variant": "candidate",
   "entrypoint": {
-    "path": "diagnostics/ft-upper-fresh-refresh-integrated/reproduce/direct-worker.jl",
-    "sha256": "7ddc1764a8fcbd7780820d81def661b61b2b9ef23aa4fe530e62fd46b6dc5cd5"
+    "path": "diagnostics/ft-upper-refresh-buffer-integrated/reproduce/direct-worker.jl",
+    "sha256": "1062782a86120824661b76bc288151eea8b58408965d8c7fe6be79a7bc663788"
   },
   "working_project": "diagnostics/ft-ftran-history-integrated/snapshot",
   "source_manifests": {
     "sources.json": {
-      "path": "diagnostics/ft-upper-fresh-refresh-integrated/sources.json",
-      "sha256": "ddefdc05dcb181eafb3a82abf595573f4adbebd86c1f325eef1b240e6f4b6b7e"
+      "path": "diagnostics/ft-upper-refresh-buffer-integrated/sources.json",
+      "sha256": "4df6740fad540653f189d0fd075f3b4ab8bb222da90fb3b5e6f150bdc18c21b6"
     },
     "references.json": {
-      "path": "diagnostics/ft-upper-fresh-refresh-integrated/references.json",
-      "sha256": "7d35d9cde9574d1b078b18dae3f04b3ac39c5b223791079744307e68aba91ea4"
+      "path": "diagnostics/ft-upper-refresh-buffer-integrated/references.json",
+      "sha256": "634ae6a2880b60d971f6b57023fb1983cd6e3842bc730f3c8ade9ffe8c198d40"
     }
   },
   "candidate_definition": [
@@ -93,6 +93,10 @@
     {
       "path": "diagnostics/ft-upper-fresh-refresh-integrated/reproduce/fresh-refresh.jl",
       "sha256": "7715da7e7e6df360125a5ab67928e1cb795f82f812cf4712a9ced642fb818f1e"
+    },
+    {
+      "path": "diagnostics/ft-upper-refresh-buffer-integrated/reproduce/upper-buffer.jl",
+      "sha256": "5a393dc4b90ac2701628a7ff250d43e6bcfd5ffdf5b6935a8e32005b9a52b345"
     }
   ],
   "kernel_directory": "diagnostics/ft-ftran-history-integrated/kernel",
@@ -126,8 +130,8 @@
   },
   "reusable_audits": {
     "afiro": {
-      "path": "diagnostics/ft-upper-fresh-refresh-integrated/results/afiro-240-audit-integrated-1.toml",
-      "sha256": "8eddef7625343242376b3b66b76c4d0d68630c662102c84d84862d117f96fa45",
+      "path": "diagnostics/ft-upper-refresh-buffer-integrated/results/afiro-240-audit.toml",
+      "sha256": "7404d1b487617ed96e10c50b1c89450f0d763858f5fa711ea3cd879a06bd45fc",
       "input_sha256": "28c80012b6e7da7df5d2e1e7220ee26e4f684a34b6958f77b14f0277225d65fd",
       "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
       "core_options": {
@@ -197,21 +201,26 @@
         "builds": 0,
         "audits": 0
       },
+      "upper_refresh_buffer": {
+        "adoptions": 1,
+        "counted": true,
+        "bulk_refreshes": 0
+      },
       "recorded_variant": "candidate",
       "start_receipt": {
-        "path": "diagnostics/ft-upper-fresh-refresh-integrated/results/afiro-240-audit-integrated-1.started.json",
-        "sha256": "e1eb9031100f2cbfeef0d6d107b3cdde35d6d80e9e538dd3d3ef25085628f750"
+        "path": "diagnostics/ft-upper-refresh-buffer-integrated/results/afiro-240-audit.started.json",
+        "sha256": "bbd299caa3684764e2b2f90d426d65457071cf2809d090c9cdb4752ca50ac9bb"
       },
       "process_receipt": {
-        "path": "diagnostics/ft-upper-fresh-refresh-integrated/results/afiro-240-audit-integrated-1.process.json",
-        "sha256": "bf5d385930d76aff5ada51983fab09e69a7bd0cd5abdaffce6ef2efb89fcf1c3"
+        "path": "diagnostics/ft-upper-refresh-buffer-integrated/results/afiro-240-audit.process.json",
+        "sha256": "e6f39ba79435368f00c92f233e5f6575dfb99eee1bbf80dc5f0f077ad725df07"
       },
       "cpu": 2,
       "exact_unit_btran_checks": 9
     },
     "sc50a": {
-      "path": "diagnostics/ft-upper-fresh-refresh-integrated/results/sc50a-240-audit-integrated-1.toml",
-      "sha256": "e92bd6d77c2004dea077edcbae73bcd9997635e004482ce86ce660ac15c9a8bf",
+      "path": "diagnostics/ft-upper-refresh-buffer-integrated/results/sc50a-240-audit.toml",
+      "sha256": "975ccf5821dc27959c3ad0683ed3025a85cb847fa7eb56ff9c8919ad908eb1aa",
       "input_sha256": "c4571004af37a0c7d49099f8fcc513885401784d32f712bf44e014e40348c521",
       "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
       "core_options": {
@@ -281,21 +290,26 @@
         "builds": 0,
         "audits": 0
       },
+      "upper_refresh_buffer": {
+        "adoptions": 1,
+        "counted": true,
+        "bulk_refreshes": 0
+      },
       "recorded_variant": "candidate",
       "start_receipt": {
-        "path": "diagnostics/ft-upper-fresh-refresh-integrated/results/sc50a-240-audit-integrated-1.started.json",
-        "sha256": "85c8cca4fd0f6ac400d687d853a67152075dc29fa056b7b69992ef483c381dd9"
+        "path": "diagnostics/ft-upper-refresh-buffer-integrated/results/sc50a-240-audit.started.json",
+        "sha256": "afa7a20e69efee7f26295c36679e0ab6d18102c1ef8a999a15b35a91cbaaf6dc"
       },
       "process_receipt": {
-        "path": "diagnostics/ft-upper-fresh-refresh-integrated/results/sc50a-240-audit-integrated-1.process.json",
-        "sha256": "2f0c8dd1487e84934da083e486f78ec805ef8ae0b3f28ec36cf071870399197e"
+        "path": "diagnostics/ft-upper-refresh-buffer-integrated/results/sc50a-240-audit.process.json",
+        "sha256": "ebcacb2f21be204144152da8786c652af210564422fba173c592ac2337b0e83d"
       },
-      "cpu": 2,
+      "cpu": 3,
       "exact_unit_btran_checks": 33
     },
     "runtime": {
-      "path": "diagnostics/ft-upper-fresh-refresh-integrated/results/runtime-240-audit-integrated-1.toml",
-      "sha256": "0d4e15d1473663cea4dad423a6d5e3f9b9ad507f28cee8cfad6c9f5cef7733f6",
+      "path": "diagnostics/ft-upper-refresh-buffer-integrated/results/runtime-240-audit.toml",
+      "sha256": "36af7bc652506c6732a2fd04fb9af3c7c2468e2289db6824cf66d9fe4f0cd9d0",
       "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
       "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
       "core_options": {
@@ -365,14 +379,19 @@
         "builds": 126,
         "audits": 126
       },
+      "upper_refresh_buffer": {
+        "adoptions": 3,
+        "counted": true,
+        "bulk_refreshes": 2
+      },
       "recorded_variant": "candidate",
       "start_receipt": {
-        "path": "diagnostics/ft-upper-fresh-refresh-integrated/results/runtime-240-audit-integrated-1.started.json",
-        "sha256": "f878a6f0379ab5ebc130e86178863f49451dc9799c42f375407119da1329b11d"
+        "path": "diagnostics/ft-upper-refresh-buffer-integrated/results/runtime-240-audit.started.json",
+        "sha256": "88c36de85e86b1b3f64b04f08cf8942b06084075312427914bfb7aba5e34ecc1"
       },
       "process_receipt": {
-        "path": "diagnostics/ft-upper-fresh-refresh-integrated/results/runtime-240-audit-integrated-1.process.json",
-        "sha256": "972d94fbb7960f58a9fd1abad33b324f8bebbc7ca462133b71838dc5b372e5a0"
+        "path": "diagnostics/ft-upper-refresh-buffer-integrated/results/runtime-240-audit.process.json",
+        "sha256": "231952fb1a77f9a6f0b9013c79b180404d64cc905f4288d750bd11b0c0d0da55"
       },
       "cpu": 2,
       "exact_unit_btran_checks": 30404
@@ -380,75 +399,79 @@
   },
   "evidence": {
     "verification": {
-      "path": "diagnostics/ft-upper-fresh-refresh-integrated/results/integration-verification.json",
-      "sha256": "a076f5e153b3d06ed61e59fc606b2a591c890856a87f3a855c7891d9e0950fbc"
+      "path": "diagnostics/ft-upper-refresh-buffer-integrated/results/integration-verification.json",
+      "sha256": "72c7911ffbce7aa62595b54edd0da1eeef011aa66b7af47b8fa800628aea89de"
     },
     "medium_certificate": {
-      "path": "diagnostics/ft-upper-fresh-refresh/results/medium-fused-2.toml",
-      "sha256": "89cd3e79e3509b920cbe82793da7d0c6404ae21fe50d428f27ba4b8a386b2fc3"
+      "path": "diagnostics/ft-upper-refresh-buffer-full/results/medium-bulk-2.toml",
+      "sha256": "03e12fc89ab6087fdb9dac580d5b47e2231bb462bdd65e92e6e616e9e5e514df"
     },
     "medium_pivot_trace": {
-      "path": "diagnostics/ft-upper-fresh-refresh/results/medium-fused-2.toml.trajectory.tsv",
+      "path": "diagnostics/ft-upper-refresh-buffer-full/results/medium-bulk-2.toml.trajectory.tsv",
       "sha256": "41a878b7fbab571eabdc3d11877cead060a05104f52f22195d0e6b2d7bf05582"
     },
     "whole_solve_comparison": {
-      "path": "diagnostics/ft-upper-fresh-refresh/results/summary.json",
-      "sha256": "f16eafd6fd2a5217361a85e2412532b8c719e9f337fcfae4a283285831144ba0"
+      "path": "diagnostics/ft-upper-refresh-buffer-full/results/summary.json",
+      "sha256": "9f84736cd23926640e65b04db5bbf5c88a455b69b8326610d6168af39b067880"
+    },
+    "medium_prefix": {
+      "path": "diagnostics/ft-upper-refresh-buffer-integrated/results/medium-prefix.verified.json",
+      "sha256": "5874963f11c90bdc5f49cc3353ed30e8589dae12cd8d97d940e1b769ef78a351"
     },
     "matching_solve_transforms": {
-      "path": "diagnostics/ft-upper-fresh-refresh-integrated/reproduce/compare-live.jl",
-      "sha256": "df3a15cdd2f57cbc47d500fcf3806eca3f93b579501be29a771c30827402ff4c"
+      "path": "diagnostics/ft-upper-refresh-buffer-integrated/reproduce/compare-live.jl",
+      "sha256": "87cff1e43b68a907c7b26977319be698628c4b3517d12c94bb74386dfbec22da"
     },
     "branch_check": {
-      "path": "diagnostics/ft-upper-fresh-refresh-integrated/reproduce/branch-check.jl",
-      "sha256": "4a9337e68d604d2f923eed2a7c01a7a9efe615197858b2e4b0b8c4c50093d1d9"
+      "path": "diagnostics/ft-upper-refresh-buffer-integrated/reproduce/branch-check.jl",
+      "sha256": "afcba48ff4855b0b69b247467291acd90653ef4544211cae14a32cbb714d5e2c"
     },
     "interpretation": {
-      "path": "diagnostics/ft-upper-fresh-refresh-integrated/README.md",
-      "sha256": "09826261010c66f87a7eecf2e7e56c682145cf3f77325a70cfc5e10abdbf3b95"
+      "path": "diagnostics/ft-upper-refresh-buffer-integrated/README.md",
+      "sha256": "a2a54d3fc40669c9c11ce94d5613037da30df92419f26b9af7f06b8dabed31d4"
     },
     "designator": {
-      "path": "diagnostics/ft-upper-fresh-refresh-integrated/designate.py",
-      "sha256": "3b450659f0f0aff7f38ff280062590881e9a9d69f1947944880148b2b75d8320"
+      "path": "diagnostics/ft-upper-refresh-buffer-integrated/designate.py",
+      "sha256": "00787e716304831d3beb4029ed4a5e378772933c09eac8f74aa7799a3b01aa51"
     }
   },
   "last_comparison": {
     "scope": "Two sequential reversed whole-solve medium FT/240 pairs",
     "whole_solve_timing_run": true,
+    "evidence": {
+      "path": "diagnostics/ft-upper-refresh-buffer-full/results/summary.json",
+      "sha256": "9f84736cd23926640e65b04db5bbf5c88a455b69b8326610d6168af39b067880"
+    },
     "medium_pairs": [
       {
         "order": [
           "reference",
-          "fused"
+          "bulk"
         ],
-        "reference_seconds": 4284.215149598,
-        "candidate_seconds": 4281.095681618,
-        "reference_refresh_seconds": 44.022190736,
-        "candidate_refresh_seconds": 43.433836435
+        "reference_seconds": 4261.344971392,
+        "candidate_seconds": 4242.432391754,
+        "reference_refresh_seconds": 43.472379864,
+        "candidate_refresh_seconds": 36.362308584
       },
       {
         "order": [
-          "fused",
+          "bulk",
           "reference"
         ],
-        "reference_seconds": 4455.941276591,
-        "candidate_seconds": 4288.03746672,
-        "reference_refresh_seconds": 48.276254366,
-        "candidate_refresh_seconds": 43.595346641
+        "reference_seconds": 4250.234734356,
+        "candidate_seconds": 4225.544823834,
+        "reference_refresh_seconds": 40.387156388,
+        "candidate_refresh_seconds": 35.924449829
       }
-    ],
-    "evidence": {
-      "path": "diagnostics/ft-upper-fresh-refresh/results/summary.json",
-      "sha256": "f16eafd6fd2a5217361a85e2412532b8c719e9f337fcfae4a283285831144ba0"
-    }
+    ]
   },
   "audit_reuse_policy": "Reuse the pinned candidate audits as reference after verifying source/artifact hashes, input and numerical/solver settings. Do not repeat unchanged reference audits by default. Run fresh timed reference/candidate processes in reversed pairs for new measurements.",
-  "scope": "Experimental direct FT with a combined first refresh for the active U list and diagonal signs after refactorization. The sign template becomes usable at its original first use. Includes lazy signed zeros, support-based U refresh, sparse elimination and retained spike in paired dual steepest edge. Legacy, native refactorization, presolve and scaling auto. FT/240 default. Full medium numerical evidence reused from the matching timed candidate with first-alarm BTRAN refactorization.",
+  "scope": "Experimental Float64 direct FT with reuse of owned active U index storage on same-size refactorization and bulk writes during the original certified first combined index/sign refresh. The diagonal tests, delayed sign publication and original fallback remain in place. FT/240 default.",
   "production_integration": false,
   "new_numerical_runs": 7,
   "previous_prototype": {
-    "path": "diagnostics/ft-upper-fresh-refresh-integrated/previous-prototype.json",
-    "sha256": "ae3d23c90afd6fa6547df49b8f8ebc3e5fe67473478e4f6ae97c2ed228eb38b9"
+    "path": "diagnostics/ft-upper-refresh-buffer-integrated/previous-prototype.json",
+    "sha256": "2f2684fadb04019c4f088228ca334009ff1c5797a3ec76b4d72c8022c4da59cd"
   },
   "previous_whole_solve_comparison": {
     "scope": "fused FT BTRAN capture and history permutation",
@@ -476,8 +499,8 @@
   },
   "runtime_interval_audits": {
     "640": {
-      "path": "diagnostics/ft-upper-fresh-refresh-integrated/results/runtime-640-audit-integrated-1.toml",
-      "sha256": "a76b46e2b759b8732ec865183bddd7d6fd3be81d6f683eb12dca66e246de739e",
+      "path": "diagnostics/ft-upper-refresh-buffer-integrated/results/runtime-640-audit.toml",
+      "sha256": "421e4dcb406df2112464aff4cb649fcf43aba17a2a97a231ec7d0dab3953aa15",
       "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
       "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 640, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
       "core_options": {
@@ -547,16 +570,21 @@
         "builds": 50,
         "audits": 50
       },
+      "upper_refresh_buffer": {
+        "adoptions": 1,
+        "counted": true,
+        "bulk_refreshes": 0
+      },
       "recorded_variant": "candidate",
       "start_receipt": {
-        "path": "diagnostics/ft-upper-fresh-refresh-integrated/results/runtime-640-audit-integrated-1.started.json",
-        "sha256": "8cc34c966936a8e023ed927d16e206d6eaae1fafbd90d75fbe6fa8c5154c606a"
+        "path": "diagnostics/ft-upper-refresh-buffer-integrated/results/runtime-640-audit.started.json",
+        "sha256": "2d4a009b79fb930217656bc62f993c800d3238561de175237e7e5f011978f17a"
       },
       "process_receipt": {
-        "path": "diagnostics/ft-upper-fresh-refresh-integrated/results/runtime-640-audit-integrated-1.process.json",
-        "sha256": "a15e5be557f0426ae8d72d1b137583927e4b2191d4adab2823e5dbe3b09161ce"
+        "path": "diagnostics/ft-upper-refresh-buffer-integrated/results/runtime-640-audit.process.json",
+        "sha256": "e11051e99d9f314360b21ff5e8f87cf8041170d6dbcd648292807d026a2f93f4"
       },
-      "cpu": 2,
+      "cpu": 3,
       "exact_unit_btran_checks": 31909
     }
   },
@@ -567,31 +595,35 @@
       {
         "order": [
           "reference",
-          "lazy"
+          "fused"
         ],
-        "reference_seconds": 4849.755882898,
-        "candidate_seconds": 4755.102638371
+        "reference_seconds": 4284.215149598,
+        "candidate_seconds": 4281.095681618,
+        "reference_refresh_seconds": 44.022190736,
+        "candidate_refresh_seconds": 43.433836435
       },
       {
         "order": [
-          "lazy",
+          "fused",
           "reference"
         ],
-        "reference_seconds": 4914.16660238,
-        "candidate_seconds": 4801.531593728
+        "reference_seconds": 4455.941276591,
+        "candidate_seconds": 4288.03746672,
+        "reference_refresh_seconds": 48.276254366,
+        "candidate_refresh_seconds": 43.595346641
       }
     ],
     "evidence": {
-      "path": "diagnostics/ft-upper-lazy-zeros-full/results/summary.json",
-      "sha256": "77b2eedf1f8c68fd16f5a8d90d8e4361460832e821e7a205f2cc5ceeffefbe00"
+      "path": "diagnostics/ft-upper-fresh-refresh/results/summary.json",
+      "sha256": "f16eafd6fd2a5217361a85e2412532b8c719e9f337fcfae4a283285831144ba0"
     }
   },
   "monitor_entrypoint": {
-    "path": "diagnostics/ft-upper-fresh-refresh-integrated/reproduce/ft-monitor-worker.jl",
-    "sha256": "3b0d4446fad4464f2da289a139c44ccab06c93a6091a8f40416f8de557bfe17d"
+    "path": "diagnostics/ft-upper-refresh-buffer-integrated/reproduce/ft-monitor-worker.jl",
+    "sha256": "f03d805532a2114e9f7b2b77a46b8267894ac22c823296c0c2ca9f4f09542bb1"
   },
   "medium_entrypoint": {
-    "path": "diagnostics/ft-upper-fresh-refresh-integrated/reproduce/medium-worker.jl",
-    "sha256": "0ec9783f4ee22804a6ee4daabfce2235a3b368820d05f310e895efa07f6fff6d"
+    "path": "diagnostics/ft-upper-refresh-buffer-integrated/reproduce/medium-worker.jl",
+    "sha256": "858e80601e5d58fa98f89bab68fb6d763cf511f39eff614b0f5008fa935debdc"
   }
 }
