@@ -1,0 +1,1751 @@
+{
+  "solve_seconds": 246.247769135,
+  "warmup_seconds": 29.496886901,
+  "compile_seconds": 0.016085807,
+  "gc_seconds": 12.857117643,
+  "allocations": 234047625,
+  "allocated_bytes": 27258893720,
+  "iterations": 12000,
+  "refactorizations": 50,
+  "forward_seconds": 77.359207251,
+  "forward_pct": 31.415191099087476,
+  "pair_fallback_calls": 0,
+  "pair_fallback_seconds": 0.0,
+  "routes": {
+    "single": {
+      "calls": 187,
+      "seconds": 1.233605836,
+      "pct_of_solve": 0.500961223053234,
+      "us_per_call": 6596.822652406417,
+      "other_seconds": 0.001012001,
+      "stages": {
+        "spike_save": {
+          "calls": 187,
+          "seconds": 3.16e-05,
+          "work_proxy": 0,
+          "pct_of_route": 0.002561596182331939,
+          "us_per_call": 0.16898395721925133
+        },
+        "spike_begin": {
+          "calls": 187,
+          "seconds": 0.293485913,
+          "work_proxy": 0,
+          "pct_of_route": 23.790898554082393,
+          "us_per_call": 1569.443385026738
+        },
+        "lower_checks": {
+          "calls": 187,
+          "seconds": 0.020100402,
+          "work_proxy": 0,
+          "pct_of_route": 1.6294023109663693,
+          "us_per_call": 107.4887807486631
+        },
+        "upper_index": {
+          "calls": 187,
+          "seconds": 0.148282096,
+          "work_proxy": 0,
+          "pct_of_route": 12.020216804486648,
+          "us_per_call": 792.9523850267379
+        },
+        "history": {
+          "calls": 187,
+          "seconds": 0.000567,
+          "work_proxy": 191420,
+          "pct_of_route": 0.045962817575386374,
+          "us_per_call": 3.0320855614973263
+        },
+        "upper": {
+          "calls": 187,
+          "seconds": 0.536130845,
+          "work_proxy": 64227394,
+          "pct_of_route": 43.46046600577204,
+          "us_per_call": 2867.0098663101608
+        },
+        "upper_input": {
+          "calls": 187,
+          "seconds": 0.06872169,
+          "work_proxy": 64227394,
+          "pct_of_route": 5.57079806162655,
+          "us_per_call": 367.49566844919786
+        },
+        "output": {
+          "calls": 187,
+          "seconds": 0.063555998,
+          "work_proxy": 64227394,
+          "pct_of_route": 5.152050691173935,
+          "us_per_call": 339.87164705882356
+        },
+        "spike_finish": {
+          "calls": 187,
+          "seconds": 2.97e-05,
+          "work_proxy": 0,
+          "pct_of_route": 0.002407576158710715,
+          "us_per_call": 0.1588235294117647
+        },
+        "history_sync": {
+          "calls": 187,
+          "seconds": 3.86e-05,
+          "work_proxy": 0,
+          "pct_of_route": 0.00312903837462066,
+          "us_per_call": 0.20641711229946524
+        },
+        "input": {
+          "calls": 187,
+          "seconds": 0.068146891,
+          "work_proxy": 64227394,
+          "pct_of_route": 5.524203032385784,
+          "us_per_call": 364.4218770053476
+        },
+        "lower": {
+          "calls": 187,
+          "seconds": 0.0335031,
+          "work_proxy": 9815,
+          "pct_of_route": 2.715867501781177,
+          "us_per_call": 179.16096256684492
+        },
+        "backend_lower_fallback": {
+          "calls": 0,
+          "seconds": 0.0,
+          "work_proxy": 0,
+          "pct_of_route": 0.0,
+          "us_per_call": null
+        },
+        "logical_upper": {
+          "calls": 0,
+          "seconds": 0.0,
+          "work_proxy": 0,
+          "pct_of_route": 0.0,
+          "us_per_call": null
+        }
+      }
+    },
+    "pair": {
+      "calls": 12000,
+      "seconds": 76.125601415,
+      "pct_of_solve": 30.914229876034245,
+      "us_per_call": 6343.800117916667,
+      "other_seconds": 5.329296469,
+      "stages": {
+        "history": {
+          "calls": 12000,
+          "seconds": 0.028294303,
+          "work_proxy": 10759349,
+          "pct_of_route": 0.03716792048151203,
+          "us_per_call": 2.357858583333333
+        },
+        "spike_finish": {
+          "calls": 12000,
+          "seconds": 2.303476643,
+          "work_proxy": 4121544000,
+          "pct_of_route": 3.0258895827207435,
+          "us_per_call": 191.95638691666667
+        },
+        "lower_checks": {
+          "calls": 12000,
+          "seconds": 0.040727296,
+          "work_proxy": 0,
+          "pct_of_route": 0.053500130367410116,
+          "us_per_call": 3.3939413333333333
+        },
+        "upper_input": {
+          "calls": 12000,
+          "seconds": 5.879188277,
+          "work_proxy": 4121544000,
+          "pct_of_route": 7.723010613669252,
+          "us_per_call": 489.93235641666666
+        },
+        "spike_begin": {
+          "calls": 12000,
+          "seconds": 0.009623298,
+          "work_proxy": 0,
+          "pct_of_route": 0.012641342493359664,
+          "us_per_call": 0.8019415
+        },
+        "buffers": {
+          "calls": 12000,
+          "seconds": 0.002314101,
+          "work_proxy": 0,
+          "pct_of_route": 0.0030398459348578927,
+          "us_per_call": 0.19284174999999998
+        },
+        "upper_index": {
+          "calls": 12000,
+          "seconds": 0.0021918,
+          "work_proxy": 0,
+          "pct_of_route": 0.0028791890760262967,
+          "us_per_call": 0.18265
+        },
+        "input": {
+          "calls": 12000,
+          "seconds": 6.694736515,
+          "work_proxy": 4121544000,
+          "pct_of_route": 8.794329884506963,
+          "us_per_call": 557.8947095833333
+        },
+        "upper": {
+          "calls": 12000,
+          "seconds": 41.002217286,
+          "work_proxy": 4121544000,
+          "pct_of_route": 53.8612720607299,
+          "us_per_call": 3416.8514405
+        },
+        "history_sync": {
+          "calls": 12000,
+          "seconds": 0.0025424,
+          "work_proxy": 0,
+          "pct_of_route": 0.003339743729760588,
+          "us_per_call": 0.21186666666666668
+        },
+        "spike_save": {
+          "calls": 12000,
+          "seconds": 3.574062123,
+          "work_proxy": 4121544000,
+          "pct_of_route": 4.694954202747036,
+          "us_per_call": 297.83851025
+        },
+        "output": {
+          "calls": 12000,
+          "seconds": 7.695973683,
+          "work_proxy": 4121544000,
+          "pct_of_route": 10.109573573081242,
+          "us_per_call": 641.3311402500001
+        },
+        "lower": {
+          "calls": 12000,
+          "seconds": 3.560957221,
+          "work_proxy": 636720,
+          "pct_of_route": 4.677739360753791,
+          "us_per_call": 296.7464350833333
+        }
+      }
+    }
+  },
+  "upper_screen": {
+    "fixtures": 12,
+    "paired_calls": 12000,
+    "samples": [
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          21377709,
+          20654709
+        ],
+        "physical_ns": [
+          20403812,
+          20219209
+        ],
+        "lane_updates": 0,
+        "entries": 0,
+        "diagonal_only": 343462,
+        "second_only": 317184,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 343462,
+        "plus": 0,
+        "age": 0,
+        "skip_zero_second": false,
+        "both": 26278,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 0,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 1,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          20436709,
+          22075809
+        ],
+        "physical_ns": [
+          19821310,
+          19061011
+        ],
+        "lane_updates": 59027,
+        "entries": 42825,
+        "diagonal_only": 343217,
+        "second_only": 327555,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 301111,
+        "plus": 0,
+        "age": 7,
+        "skip_zero_second": false,
+        "both": 15907,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 42825,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 248,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          21798000,
+          22279400
+        ],
+        "physical_ns": [
+          22253101,
+          20817601
+        ],
+        "lane_updates": 43551,
+        "entries": 43551,
+        "diagonal_only": 342970,
+        "second_only": 343455,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 300852,
+        "plus": 0,
+        "age": 14,
+        "skip_zero_second": false,
+        "both": 7,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 43551,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 495,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          16064501,
+          15457300
+        ],
+        "physical_ns": [
+          15703600,
+          16423300
+        ],
+        "lane_updates": 49184,
+        "entries": 44285,
+        "diagonal_only": 342775,
+        "second_only": 339050,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 300677,
+        "plus": 3,
+        "age": 21,
+        "skip_zero_second": false,
+        "both": 4412,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 44285,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 742,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          19151086,
+          21258987
+        ],
+        "physical_ns": [
+          19164588,
+          19616288
+        ],
+        "lane_updates": 44504,
+        "entries": 44476,
+        "diagonal_only": 342732,
+        "second_only": 343435,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 300610,
+        "plus": 20,
+        "age": 28,
+        "skip_zero_second": false,
+        "both": 27,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 44476,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 989,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          16624376,
+          19381974
+        ],
+        "physical_ns": [
+          17327275,
+          18695372
+        ],
+        "lane_updates": 45098,
+        "entries": 45074,
+        "diagonal_only": 342486,
+        "second_only": 343435,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 300349,
+        "plus": 20,
+        "age": 35,
+        "skip_zero_second": false,
+        "both": 27,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 45074,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 1236,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          14909600,
+          15106800
+        ],
+        "physical_ns": [
+          13532898,
+          14403099
+        ],
+        "lane_updates": 45723,
+        "entries": 45695,
+        "diagonal_only": 342239,
+        "second_only": 343435,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 300090,
+        "plus": 20,
+        "age": 42,
+        "skip_zero_second": false,
+        "both": 27,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 45695,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 1483,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          12896688,
+          14414785
+        ],
+        "physical_ns": [
+          12420888,
+          13699288
+        ],
+        "lane_updates": 46333,
+        "entries": 46325,
+        "diagonal_only": 341992,
+        "second_only": 343451,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 299827,
+        "plus": 20,
+        "age": 49,
+        "skip_zero_second": false,
+        "both": 11,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 46325,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 1730,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          20297393,
+          21267494
+        ],
+        "physical_ns": [
+          20281694,
+          20031493
+        ],
+        "lane_updates": 46948,
+        "entries": 46924,
+        "diagonal_only": 341745,
+        "second_only": 343439,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 299565,
+        "plus": 20,
+        "age": 56,
+        "skip_zero_second": false,
+        "both": 23,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 46924,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 1977,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          17742292,
+          18308291
+        ],
+        "physical_ns": [
+          17801689,
+          18467191
+        ],
+        "lane_updates": 47520,
+        "entries": 47520,
+        "diagonal_only": 341498,
+        "second_only": 343455,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 299301,
+        "plus": 20,
+        "age": 63,
+        "skip_zero_second": false,
+        "both": 7,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 47520,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 2224,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          14921026,
+          17172030
+        ],
+        "physical_ns": [
+          13323527,
+          14940728
+        ],
+        "lane_updates": 48131,
+        "entries": 48125,
+        "diagonal_only": 341251,
+        "second_only": 343453,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 299038,
+        "plus": 20,
+        "age": 70,
+        "skip_zero_second": false,
+        "both": 9,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 48125,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 2471,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          14660194,
+          15823700
+        ],
+        "physical_ns": [
+          13187900,
+          13430794
+        ],
+        "lane_updates": 48747,
+        "entries": 48743,
+        "diagonal_only": 341004,
+        "second_only": 343455,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 298777,
+        "plus": 20,
+        "age": 77,
+        "skip_zero_second": false,
+        "both": 7,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 48743,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 2718,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          18742021,
+          17191918
+        ],
+        "physical_ns": [
+          17244818,
+          16851818
+        ],
+        "lane_updates": 49372,
+        "entries": 49354,
+        "diagonal_only": 340757,
+        "second_only": 343441,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 298513,
+        "plus": 20,
+        "age": 84,
+        "skip_zero_second": false,
+        "both": 21,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 49354,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 2965,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          22345300,
+          21166901
+        ],
+        "physical_ns": [
+          19450800,
+          19631800
+        ],
+        "lane_updates": 49988,
+        "entries": 49972,
+        "diagonal_only": 340510,
+        "second_only": 343443,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 298249,
+        "plus": 20,
+        "age": 91,
+        "skip_zero_second": false,
+        "both": 19,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 49972,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 3212,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          13783100,
+          15524903
+        ],
+        "physical_ns": [
+          12603906,
+          14392904
+        ],
+        "lane_updates": 50575,
+        "entries": 50575,
+        "diagonal_only": 340263,
+        "second_only": 343455,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 297986,
+        "plus": 20,
+        "age": 98,
+        "skip_zero_second": false,
+        "both": 7,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 50575,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 3459,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          16107106,
+          15470206
+        ],
+        "physical_ns": [
+          15021904,
+          14683204
+        ],
+        "lane_updates": 51191,
+        "entries": 51179,
+        "diagonal_only": 340016,
+        "second_only": 343447,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 297723,
+        "plus": 20,
+        "age": 105,
+        "skip_zero_second": false,
+        "both": 15,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 51179,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 3706,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          22253206,
+          23092108
+        ],
+        "physical_ns": [
+          20896108,
+          22089307
+        ],
+        "lane_updates": 51820,
+        "entries": 51792,
+        "diagonal_only": 339769,
+        "second_only": 343435,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 297461,
+        "plus": 20,
+        "age": 112,
+        "skip_zero_second": false,
+        "both": 27,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 51792,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 3953,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          18971304,
+          17700905
+        ],
+        "physical_ns": [
+          17712703,
+          15626200
+        ],
+        "lane_updates": 52425,
+        "entries": 52397,
+        "diagonal_only": 339522,
+        "second_only": 343435,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 297198,
+        "plus": 20,
+        "age": 119,
+        "skip_zero_second": false,
+        "both": 27,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 52397,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 4200,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          21074393,
+          21275690
+        ],
+        "physical_ns": [
+          20373992,
+          20427693
+        ],
+        "lane_updates": 53028,
+        "entries": 53016,
+        "diagonal_only": 339275,
+        "second_only": 343451,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 296939,
+        "plus": 20,
+        "age": 126,
+        "skip_zero_second": false,
+        "both": 11,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 53016,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 4447,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          16303094,
+          18522001
+        ],
+        "physical_ns": [
+          15495593,
+          17440397
+        ],
+        "lane_updates": 54037,
+        "entries": 53823,
+        "diagonal_only": 339029,
+        "second_only": 343288,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 296723,
+        "plus": 20,
+        "age": 133,
+        "skip_zero_second": false,
+        "both": 174,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 53823,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 4694,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          23736004,
+          21470202
+        ],
+        "physical_ns": [
+          20411203,
+          20188403
+        ],
+        "lane_updates": 54889,
+        "entries": 54889,
+        "diagonal_only": 338805,
+        "second_only": 343455,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 296581,
+        "plus": 27,
+        "age": 140,
+        "skip_zero_second": false,
+        "both": 7,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 54889,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 4941,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          19406504,
+          18169501
+        ],
+        "physical_ns": [
+          19198403,
+          21092505
+        ],
+        "lane_updates": 56290,
+        "entries": 56290,
+        "diagonal_only": 338562,
+        "second_only": 343455,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 296347,
+        "plus": 27,
+        "age": 147,
+        "skip_zero_second": false,
+        "both": 7,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 56290,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 5188,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          19338478,
+          16984381
+        ],
+        "physical_ns": [
+          16967580,
+          16213383
+        ],
+        "lane_updates": 57812,
+        "entries": 57812,
+        "diagonal_only": 338332,
+        "second_only": 343455,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 296125,
+        "plus": 26,
+        "age": 154,
+        "skip_zero_second": false,
+        "both": 7,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 57812,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 5435,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          21389599,
+          22949700
+        ],
+        "physical_ns": [
+          21132200,
+          20687899
+        ],
+        "lane_updates": 58654,
+        "entries": 58654,
+        "diagonal_only": 338147,
+        "second_only": 343455,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 295958,
+        "plus": 22,
+        "age": 161,
+        "skip_zero_second": false,
+        "both": 7,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 58654,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 5682,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          21492100,
+          20368099
+        ],
+        "physical_ns": [
+          21257200,
+          19942500
+        ],
+        "lane_updates": 59667,
+        "entries": 59661,
+        "diagonal_only": 337971,
+        "second_only": 343455,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 295789,
+        "plus": 19,
+        "age": 168,
+        "skip_zero_second": false,
+        "both": 7,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 59661,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 5929,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          17909700,
+          18149500
+        ],
+        "physical_ns": [
+          16267700,
+          15320301
+        ],
+        "lane_updates": 60205,
+        "entries": 60199,
+        "diagonal_only": 337895,
+        "second_only": 343455,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 295618,
+        "plus": 15,
+        "age": 175,
+        "skip_zero_second": false,
+        "both": 7,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 60199,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 6176,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          16282300,
+          16702201
+        ],
+        "physical_ns": [
+          14626601,
+          15567400
+        ],
+        "lane_updates": 58742,
+        "entries": 58712,
+        "diagonal_only": 337992,
+        "second_only": 343446,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 295715,
+        "plus": 25,
+        "age": 182,
+        "skip_zero_second": false,
+        "both": 16,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 58712,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 6423,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          19818484,
+          19688786
+        ],
+        "physical_ns": [
+          18504387,
+          17037785
+        ],
+        "lane_updates": 73434,
+        "entries": 58857,
+        "diagonal_only": 338041,
+        "second_only": 333671,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 295800,
+        "plus": 16,
+        "age": 189,
+        "skip_zero_second": false,
+        "both": 9791,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 58857,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 6670,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          23337201,
+          23252800
+        ],
+        "physical_ns": [
+          21819000,
+          20737000
+        ],
+        "lane_updates": 58292,
+        "entries": 58286,
+        "diagonal_only": 338102,
+        "second_only": 343455,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 295834,
+        "plus": 25,
+        "age": 196,
+        "skip_zero_second": false,
+        "both": 7,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 58286,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 6917,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          18703801,
+          16702803
+        ],
+        "physical_ns": [
+          16399903,
+          16020200
+        ],
+        "lane_updates": 58128,
+        "entries": 58098,
+        "diagonal_only": 338124,
+        "second_only": 343429,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 295841,
+        "plus": 31,
+        "age": 203,
+        "skip_zero_second": false,
+        "both": 33,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 58098,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 7164,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          18821653,
+          17806755
+        ],
+        "physical_ns": [
+          18187954,
+          15967961
+        ],
+        "lane_updates": 58655,
+        "entries": 58643,
+        "diagonal_only": 338017,
+        "second_only": 343447,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 295621,
+        "plus": 34,
+        "age": 210,
+        "skip_zero_second": false,
+        "both": 15,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 58643,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 7411,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          23130799,
+          25365999
+        ],
+        "physical_ns": [
+          22768899,
+          24676399
+        ],
+        "lane_updates": 59189,
+        "entries": 59169,
+        "diagonal_only": 337770,
+        "second_only": 343439,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 295358,
+        "plus": 34,
+        "age": 217,
+        "skip_zero_second": false,
+        "both": 23,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 59169,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 7658,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          20924612,
+          19807413
+        ],
+        "physical_ns": [
+          18864412,
+          20092212
+        ],
+        "lane_updates": 59727,
+        "entries": 59699,
+        "diagonal_only": 337523,
+        "second_only": 343431,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 295096,
+        "plus": 34,
+        "age": 224,
+        "skip_zero_second": false,
+        "both": 31,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 59699,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 7905,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          17864712,
+          18067212
+        ],
+        "physical_ns": [
+          17245411,
+          16875610
+        ],
+        "lane_updates": 60233,
+        "entries": 60227,
+        "diagonal_only": 337276,
+        "second_only": 343453,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 294833,
+        "plus": 34,
+        "age": 231,
+        "skip_zero_second": false,
+        "both": 9,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 60227,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 8152,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          21505500,
+          22993400
+        ],
+        "physical_ns": [
+          20800499,
+          21654600
+        ],
+        "lane_updates": 60765,
+        "entries": 60753,
+        "diagonal_only": 337029,
+        "second_only": 343447,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 294570,
+        "plus": 34,
+        "age": 238,
+        "skip_zero_second": false,
+        "both": 15,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 60753,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 8399,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          15938798,
+          17537198
+        ],
+        "physical_ns": [
+          15390298,
+          16798198
+        ],
+        "lane_updates": 76078,
+        "entries": 76078,
+        "diagonal_only": 336783,
+        "second_only": 343457,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 279518,
+        "plus": 34,
+        "age": 5,
+        "skip_zero_second": false,
+        "both": 5,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 76078,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 8646,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          14637898,
+          18364698
+        ],
+        "physical_ns": [
+          15895499,
+          15087099
+        ],
+        "lane_updates": 76587,
+        "entries": 76575,
+        "diagonal_only": 336601,
+        "second_only": 343452,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 279333,
+        "plus": 36,
+        "age": 12,
+        "skip_zero_second": false,
+        "both": 10,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 76575,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 8893,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          17614805,
+          19189306
+        ],
+        "physical_ns": [
+          17028205,
+          17946906
+        ],
+        "lane_updates": 77056,
+        "entries": 77022,
+        "diagonal_only": 336388,
+        "second_only": 343425,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 279076,
+        "plus": 53,
+        "age": 19,
+        "skip_zero_second": false,
+        "both": 37,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 77022,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 9140,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          21614700,
+          21524500
+        ],
+        "physical_ns": [
+          20577999,
+          19804799
+        ],
+        "lane_updates": 77578,
+        "entries": 77546,
+        "diagonal_only": 336141,
+        "second_only": 343427,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 278814,
+        "plus": 53,
+        "age": 26,
+        "skip_zero_second": false,
+        "both": 35,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 77546,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 9387,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          15785099,
+          14582200
+        ],
+        "physical_ns": [
+          14544600,
+          13794600
+        ],
+        "lane_updates": 78078,
+        "entries": 78070,
+        "diagonal_only": 335894,
+        "second_only": 343451,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 278553,
+        "plus": 53,
+        "age": 33,
+        "skip_zero_second": false,
+        "both": 11,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 78070,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 9634,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          17270800,
+          18514399
+        ],
+        "physical_ns": [
+          17731699,
+          18294800
+        ],
+        "lane_updates": 78610,
+        "entries": 78590,
+        "diagonal_only": 335647,
+        "second_only": 343439,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 278293,
+        "plus": 53,
+        "age": 40,
+        "skip_zero_second": false,
+        "both": 23,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 78590,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 9881,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          19882012,
+          21542010
+        ],
+        "physical_ns": [
+          18608208,
+          21427113
+        ],
+        "lane_updates": 79136,
+        "entries": 79116,
+        "diagonal_only": 335400,
+        "second_only": 343439,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 278031,
+        "plus": 53,
+        "age": 47,
+        "skip_zero_second": false,
+        "both": 23,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 79116,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 10128,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          17847810,
+          18143808
+        ],
+        "physical_ns": [
+          16830807,
+          16626310
+        ],
+        "lane_updates": 79656,
+        "entries": 79632,
+        "diagonal_only": 335154,
+        "second_only": 343435,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 277614,
+        "plus": 134,
+        "age": 54,
+        "skip_zero_second": false,
+        "both": 27,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 79632,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 10375,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          15742599,
+          15596599
+        ],
+        "physical_ns": [
+          14768799,
+          14680499
+        ],
+        "lane_updates": 80192,
+        "entries": 80170,
+        "diagonal_only": 334907,
+        "second_only": 343437,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 277346,
+        "plus": 134,
+        "age": 61,
+        "skip_zero_second": false,
+        "both": 25,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 80170,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 10622,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          18333599,
+          19173099
+        ],
+        "physical_ns": [
+          17984499,
+          19403498
+        ],
+        "lane_updates": 80721,
+        "entries": 80703,
+        "diagonal_only": 334660,
+        "second_only": 343441,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 277081,
+        "plus": 134,
+        "age": 68,
+        "skip_zero_second": false,
+        "both": 21,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 80703,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 10869,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          21972600,
+          23370200
+        ],
+        "physical_ns": [
+          20704200,
+          21534500
+        ],
+        "lane_updates": 81236,
+        "entries": 81236,
+        "diagonal_only": 334413,
+        "second_only": 343457,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 276814,
+        "plus": 134,
+        "age": 75,
+        "skip_zero_second": false,
+        "both": 5,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 81236,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 11116,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          16335100,
+          15787100
+        ],
+        "physical_ns": [
+          15146200,
+          15447400
+        ],
+        "lane_updates": 81782,
+        "entries": 81772,
+        "diagonal_only": 334166,
+        "second_only": 343449,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 276548,
+        "plus": 134,
+        "age": 82,
+        "skip_zero_second": false,
+        "both": 13,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 81772,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 11363,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          19158300,
+          20127500
+        ],
+        "physical_ns": [
+          19273000,
+          19309000
+        ],
+        "lane_updates": 82310,
+        "entries": 82306,
+        "diagonal_only": 333919,
+        "second_only": 343455,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 276281,
+        "plus": 134,
+        "age": 89,
+        "skip_zero_second": false,
+        "both": 7,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 82306,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 11610,
+        "different_map": 0,
+        "skip_zero_first": true
+      },
+      {
+        "dimension": 343462,
+        "first_only": 0,
+        "reference_ns": [
+          21375700,
+          20272600
+        ],
+        "physical_ns": [
+          22008200,
+          21088000
+        ],
+        "lane_updates": 82864,
+        "entries": 82840,
+        "diagonal_only": 333672,
+        "second_only": 343435,
+        "columns": 343462,
+        "physical_allocated_bytes": 0,
+        "minus": 276014,
+        "plus": 134,
+        "age": 96,
+        "skip_zero_second": false,
+        "both": 27,
+        "repeats": 6,
+        "noncanonical": 0,
+        "structural": 82840,
+        "reference_allocated_bytes": 0,
+        "neither": 0,
+        "call": 11857,
+        "different_map": 0,
+        "skip_zero_first": true
+      }
+    ]
+  },
+  "report_sha256": "fb1ea7ae389643d2fc2d0dcf8169a458109fda0f5994cb099f1f05a5e3e41305",
+  "trace_sha256": "41e9ae5038b620bbe7d52be63ca26e7d2812751e60fbc7fb4dc474ff75cde9be",
+  "trace_records": 200
+}
