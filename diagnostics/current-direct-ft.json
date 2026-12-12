@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "status": "current_experimental_direct_ft_prototype",
-  "designated_utc": "2026-12-12T08:52:57.332098+00:00",
-  "authorization": "User requested integration of the measured flat singleton diagonal cache in paired upper substitution",
+  "designated_utc": "2026-12-12T19:23:40.336761+00:00",
+  "authorization": "User requested integration of the measured suffix refresh for the paired U diagonal cache",
   "paths_relative_to": "repository root",
-  "suite": "diagnostics/ft-paired-upper-singleton-cache-integrated",
+  "suite": "diagnostics/ft-paired-upper-singleton-suffix-integrated",
   "selected_variant": "candidate",
   "entrypoint": {
-    "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/reproduce/direct-worker.jl",
-    "sha256": "7b25fc7d554cf9b73b5c2e62c88ecfe8d2e4520fbfecb096f266409b011f3ea6"
+    "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/reproduce/direct-worker.jl",
+    "sha256": "aa94231dca8e8b9f0583210074c5fe017cf467ac739a5e49bf4bc9dab1b9e40c"
   },
   "working_project": "diagnostics/ft-ftran-history-integrated/snapshot",
   "source_manifests": {
     "sources.json": {
-      "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/sources.json",
-      "sha256": "750b339a52f9502c9e728ea96ca7fdefdce0868be80193313e1ff477e66ff3a4"
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/sources.json",
+      "sha256": "11023cdfc80cda67d44575c4a4a5aae7f00881c686508cb1f2e57d0d3de21a17"
     },
     "references.json": {
-      "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/references.json",
-      "sha256": "b4bb9fe48b80e8ef5094d0260a4c0eaadd8c51f9db16e19006c64fa8d328b591"
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/references.json",
+      "sha256": "77bcd8587fe7fcacf7defa0cedbf27e7a23b91346bfb397d21e61e2dabf92aa7"
     }
   },
   "candidate_definition": [
@@ -113,6 +113,14 @@
     {
       "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/reproduce/singleton-cache.jl",
       "sha256": "998f36bdba16d26f4bd7e0f5932a385099b6f0985890de0e3b460a3b4aa20ddf"
+    },
+    {
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/reproduce/suffix-cache.jl",
+      "sha256": "f9bef75cb9c90eb916440401103c6a322adb5d4a8cf94d859d880b312176743f"
+    },
+    {
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/reproduce/suffix-loader.jl",
+      "sha256": "4489d6708111eb925d8ba519904fa6580c1ea2021e77ef26fe9526e3bad2bb47"
     }
   ],
   "kernel_directory": "diagnostics/ft-ftran-history-integrated/kernel",
@@ -146,8 +154,8 @@
   },
   "reusable_audits": {
     "afiro": {
-      "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/results/afiro-240-audit.toml",
-      "sha256": "d9ed51771dd7b267a3704908d9d363ced8cbf810a15592a14e9d0d1ba26c3983",
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/afiro-240-audit.toml",
+      "sha256": "cccb1953a459edaa879f3d24f6b5f92954e15cee30129b7e503d475a1403e248",
       "status": "OPTIMAL",
       "input_sha256": "28c80012b6e7da7df5d2e1e7220ee26e4f684a34b6958f77b14f0277225d65fd",
       "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
@@ -226,13 +234,14 @@
       "paired_upper_single_diagonal_check": true,
       "paired_upper_singleton_cache": true,
       "paired_upper_singleton_cache_elements": 19,
+      "paired_upper_singleton_suffix": true,
       "start_receipt": {
-        "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/results/afiro-240-audit.started.json",
-        "sha256": "a91ea8da51b20a8fb37618549b34d92773d54482b4c4288a5bc9e8d563672403"
+        "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/afiro-240-audit.started.json",
+        "sha256": "40fa75367b1a53e89833c947218aa7693ba50217d0cea2ad8b974eba3ee11dbc"
       },
       "process_receipt": {
-        "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/results/afiro-240-audit.process.json",
-        "sha256": "1f84f38015c6d558fd7c69395095b63f81f9de68c22c92ba1b7422c09f13c669"
+        "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/afiro-240-audit.process.json",
+        "sha256": "c05d2240c082053abd7e04e787c6c3087cab81b2965186f412102ee8b84c65ba"
       },
       "recorded_variant": "candidate",
       "cpu": 4,
@@ -240,8 +249,8 @@
       "audited_paired_solves": 9
     },
     "sc50a": {
-      "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/results/sc50a-240-audit.toml",
-      "sha256": "5cdea6b69c2248f8c9e950d331165c9ec6d6dbc5889d364dd71ba1d395728a96",
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/sc50a-240-audit.toml",
+      "sha256": "be3f96d10b35110a0e69fbdc0aa0c073e89f8a900029d01dfba49750f47a8758",
       "status": "OPTIMAL",
       "input_sha256": "c4571004af37a0c7d49099f8fcc513885401784d32f712bf44e014e40348c521",
       "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
@@ -320,13 +329,14 @@
       "paired_upper_single_diagonal_check": true,
       "paired_upper_singleton_cache": true,
       "paired_upper_singleton_cache_elements": 43,
+      "paired_upper_singleton_suffix": true,
       "start_receipt": {
-        "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/results/sc50a-240-audit.started.json",
-        "sha256": "15970f66bae049f7581bba10f8953eb341dd0b912be258d2756043f4a924a762"
+        "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/sc50a-240-audit.started.json",
+        "sha256": "d1f0b9d41525c34f86d0f60b96919feec10a4bc0813c9a42a90098959a872fe6"
       },
       "process_receipt": {
-        "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/results/sc50a-240-audit.process.json",
-        "sha256": "86d81e6f36057f9654a5070fdb2af0c1194890f728c3092f9d10c284d8322468"
+        "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/sc50a-240-audit.process.json",
+        "sha256": "4a6ad4a195609d7561617f99033aa4f89b45f5da20cbdd6b0745206dbfbbd65c"
       },
       "recorded_variant": "candidate",
       "cpu": 4,
@@ -334,8 +344,8 @@
       "audited_paired_solves": 33
     },
     "runtime": {
-      "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/results/runtime-240-audit.toml",
-      "sha256": "a39f04eed87b8ac4f662e31c53629eb334310dfa89873461598a81ff378c3763",
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/runtime-240-audit.toml",
+      "sha256": "7082ed49fdb541c672ebf5c2bacedfe2d87d5b7ff9150bfcda7806c71bdeb66b",
       "status": "OPTIMAL",
       "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
       "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
@@ -414,13 +424,14 @@
       "paired_upper_single_diagonal_check": true,
       "paired_upper_singleton_cache": true,
       "paired_upper_singleton_cache_elements": 22351,
+      "paired_upper_singleton_suffix": true,
       "start_receipt": {
-        "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/results/runtime-240-audit.started.json",
-        "sha256": "18eed7db97675388e48637e75388a992301a00cd42bed8fbeedc7db82518e573"
+        "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/runtime-240-audit.started.json",
+        "sha256": "aea4d72af432a3cf07a68f9ac8818cdac29010070ac88ab096b6b4a4df5ff213"
       },
       "process_receipt": {
-        "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/results/runtime-240-audit.process.json",
-        "sha256": "30b89b7ad757d31d67810075246871cfa7e9e6f65462dcdb6134d492a3816b37"
+        "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/runtime-240-audit.process.json",
+        "sha256": "a13516b4f205544a589c723c4bcc4cb8d0f87bcf98f86a4a4614ca58d1a0e8b7"
       },
       "recorded_variant": "candidate",
       "cpu": 2,
@@ -430,24 +441,24 @@
   },
   "evidence": {
     "verification": {
-      "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/results/integration-verification.json",
-      "sha256": "088a1e73940f96e09e5499eaebcf4a70d5a5237ad9d0235ab3fc248160582ca9"
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/integration-verification.json",
+      "sha256": "2f4bff22f5f88dbefc73e883398f5b4f73afc2b6ac7ba7b9cd6ff6df614cdca2"
     },
     "medium_certificate": {
-      "path": "diagnostics/ft-paired-upper-singleton-cache-full/results/medium-cached-2.toml",
-      "sha256": "3e27271f48ceadacc79de895fe3b86e8eb59f6654492fa1dc3241f587f2055eb"
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-full/results/medium-suffix-2.toml",
+      "sha256": "17c2c2c89ae20aa7a54eabd38e1842160fe33365d0c3928c47d8d2f0dc07fe1c"
     },
     "medium_pivot_trace": {
-      "path": "diagnostics/ft-paired-upper-singleton-cache-full/results/medium-cached-2.toml.trajectory.tsv",
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-full/results/medium-suffix-2.toml.trajectory.tsv",
       "sha256": "41a878b7fbab571eabdc3d11877cead060a05104f52f22195d0e6b2d7bf05582"
     },
     "whole_solve_comparison": {
-      "path": "diagnostics/ft-paired-upper-singleton-cache-full/results/summary.json",
-      "sha256": "6f2956a00033921d67dda238ab5fbd52d72052899d4e6db76a2de1d225ad421b"
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-full/results/summary.json",
+      "sha256": "542c6c3abf1f49d637a5ca5fabe1095dc59f01f905fcf975103e949eecf5f774"
     },
     "medium_prefix": {
-      "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/results/medium-prefix.toml",
-      "sha256": "43d7c565593f197b699c263cb580f9c7684b19f0c1ddd26a7304c6640f870c3b",
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/medium-prefix.toml",
+      "sha256": "67c792f26dbd9b8889388ba93c1ae423acc729eb1b8efe11a7877af93e96c857",
       "status": "ITERATION_LIMIT",
       "input_sha256": "79c374a584b1463305cf4b0faee8920d0364df2dd5d0468a44ab58d9e9d49dc0",
       "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 2400, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
@@ -523,74 +534,86 @@
       "paired_upper_single_diagonal_check": true,
       "paired_upper_singleton_cache": true,
       "paired_upper_singleton_cache_elements": 343462,
+      "paired_upper_singleton_suffix": true,
+      "suffix_oracle_checks": 31,
       "start_receipt": {
-        "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/results/medium-prefix.started.json",
-        "sha256": "14db2003dfd11b1683a5c000ccd4b3f9ca79ea73ac259525fdb4608b03e1d762"
+        "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/medium-prefix.started.json",
+        "sha256": "ca200e2568c1ec3205864ef8587a9f637d1ce3e5d14170c1fd7268d8c0d9f34e"
       },
       "process_receipt": {
-        "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/results/medium-prefix.process.json",
-        "sha256": "73d0683f1b4ccdbc8976c0da17a50d8622db88dbb39d13e03cc8f379d861c677"
+        "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/medium-prefix.process.json",
+        "sha256": "797ef292e959646f7a3bdead0c9918e5537ea6aea99e29487103308fb9fd1e80"
       },
       "recorded_variant": "candidate",
       "cpu": 5,
       "trajectory": {
-        "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/results/medium-prefix.toml.trajectory.tsv",
+        "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/medium-prefix.toml.trajectory.tsv",
         "sha256": "ccbac4c1f70d1f51a575ca27cc08b2387ffb546849e0beb05349005b0167b4f8",
         "records": 40
       }
     },
     "matching_solve_transforms": {
-      "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/reproduce/compare-live.jl",
-      "sha256": "54e4e3b373b1518859cbc35fd1506dae8b6899b1bcd08240eb63df0fb5cb7ad5"
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/reproduce/compare-live.jl",
+      "sha256": "34190afbed1e3a59c2036a447e9ce2f6d3b0360fafee4285308a811bdcf9b3ed"
     },
     "interpretation": {
-      "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/README.md",
-      "sha256": "5465d7f44ec8827d2e17d27a3b60c15afea7c0158c4694538b1bdc0ea5eb9fc8"
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/README.md",
+      "sha256": "bfca1fcbd7063e88c1713a0f9a7645986fa34c96542f38d6b06707c430903c7c"
     },
     "designator": {
-      "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/designate.py",
-      "sha256": "7754181fb1f4052fe03947857d7bee43dbe71d0ea328c6dc6120678438b711d3"
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/designate.py",
+      "sha256": "bb71fbfbfefbcde58259cdb899dbd515611bd63291381e8f42c2e943d1b1bb39"
     }
   },
   "last_comparison": {
     "scope": "Two sequential reversed whole-solve medium FT/240 pairs",
     "whole_solve_timing_run": true,
     "evidence": {
-      "path": "diagnostics/ft-paired-upper-singleton-cache-full/results/summary.json",
-      "sha256": "6f2956a00033921d67dda238ab5fbd52d72052899d4e6db76a2de1d225ad421b"
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-full/results/summary.json",
+      "sha256": "542c6c3abf1f49d637a5ca5fabe1095dc59f01f905fcf975103e949eecf5f774"
     },
     "medium_pairs": [
       {
         "order": [
           "reference",
-          "cached"
+          "suffix"
         ],
-        "reference_seconds": 4234.74217213,
-        "candidate_seconds": 3955.389950744,
-        "reference_upper_seconds": 737.685726293,
-        "candidate_upper_seconds": 465.400043166,
-        "candidate_maintenance_seconds": 20.278081161
+        "reference_seconds": 4025.320244245,
+        "reference_upper_seconds": 472.317821156,
+        "reference_full_builds": 7381,
+        "reference_maintenance_seconds": 20.891871567,
+        "reference_rescanned_columns": 2535093022,
+        "candidate_seconds": 3946.99799695,
+        "candidate_upper_seconds": 473.263683497,
+        "candidate_full_builds": 801,
+        "candidate_maintenance_seconds": 2.683003422,
+        "candidate_rescanned_columns": 275337344
       },
       {
         "order": [
-          "cached",
+          "suffix",
           "reference"
         ],
-        "reference_seconds": 4304.07748894,
-        "candidate_seconds": 4031.00751045,
-        "reference_upper_seconds": 750.608321606,
-        "candidate_upper_seconds": 473.541962803,
-        "candidate_maintenance_seconds": 21.351072908
+        "reference_seconds": 3986.921225882,
+        "reference_upper_seconds": 468.201105721,
+        "reference_full_builds": 7392,
+        "reference_maintenance_seconds": 20.826435324,
+        "reference_rescanned_columns": 2538871104,
+        "candidate_seconds": 3950.554662941,
+        "candidate_upper_seconds": 470.948135847,
+        "candidate_full_builds": 794,
+        "candidate_maintenance_seconds": 2.751521892,
+        "candidate_rescanned_columns": 272933110
       }
     ]
   },
   "audit_reuse_policy": "Reuse the pinned candidate audits as reference after verifying source/artifact hashes, input and numerical/solver settings. Do not repeat unchanged reference audits by default. Run fresh timed reference/candidate processes in reversed pairs for new measurements.",
-  "scope": "Experimental Float64 direct FT with a reusable flat cache for certified singleton diagonals in paired upper substitution, the original fallback and FT/240 default.",
+  "scope": "Experimental Float64 direct FT with certified suffix refresh of the flat paired U diagonal cache, the original full rebuild and FT/240 default.",
   "production_integration": false,
-  "new_numerical_runs": 7,
+  "new_numerical_runs": 8,
   "previous_prototype": {
-    "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/previous-prototype.json",
-    "sha256": "7f5447213773fba96a45e54174cd93305939168fea4dc438ec710ab65b7714a2"
+    "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/previous-prototype.json",
+    "sha256": "d6d6bae0eda982b232c05bcf9f6efb826d609cc7649130731aba8973e27d0729"
   },
   "previous_whole_solve_comparison": {
     "scope": "fused FT BTRAN capture and history permutation",
@@ -618,8 +641,8 @@
   },
   "runtime_interval_audits": {
     "640": {
-      "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/results/runtime-640-audit.toml",
-      "sha256": "af011da0ea5ee0532ac25b2e0ca59e6916b3bd083b0db569d8fd55eba34daa2a",
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/runtime-640-audit.toml",
+      "sha256": "e4b44adb096a71263017a72c324ac0294e8d317349dcf259f5a3decc502df3ea",
       "status": "OPTIMAL",
       "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
       "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 640, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
@@ -698,13 +721,14 @@
       "paired_upper_single_diagonal_check": true,
       "paired_upper_singleton_cache": true,
       "paired_upper_singleton_cache_elements": 22351,
+      "paired_upper_singleton_suffix": true,
       "start_receipt": {
-        "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/results/runtime-640-audit.started.json",
-        "sha256": "b141e2ee66cbc62d08a97d0382478541c4324736bf638e6d48eca1a32f9845b4"
+        "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/runtime-640-audit.started.json",
+        "sha256": "9b1b6b14e458cf50d37b6e21d10f8939782b9d3e31d85bde42969beb08cdebf9"
       },
       "process_receipt": {
-        "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/results/runtime-640-audit.process.json",
-        "sha256": "bfb624c6e8702fdb30b6de1356056ecdb100974a4b66baac9c5e54fee1554275"
+        "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/runtime-640-audit.process.json",
+        "sha256": "d150a1ab7e3dc1b940fc274ecf8b18c24ccf986ff2bdd6cf2cea4299ff7c6bda"
       },
       "recorded_variant": "candidate",
       "cpu": 3,
@@ -716,38 +740,40 @@
     "scope": "Two sequential reversed whole-solve medium FT/240 pairs",
     "whole_solve_timing_run": true,
     "evidence": {
-      "path": "diagnostics/ft-paired-upper-diagonal-full/results/summary.json",
-      "sha256": "3285f81c7941fec94c32ce28b81b97bca58459484aac7f382fcbc15ccbd23a86"
+      "path": "diagnostics/ft-paired-upper-singleton-cache-full/results/summary.json",
+      "sha256": "6f2956a00033921d67dda238ab5fbd52d72052899d4e6db76a2de1d225ad421b"
     },
     "medium_pairs": [
       {
         "order": [
           "reference",
-          "physical"
+          "cached"
         ],
-        "reference_seconds": 4315.048050187,
-        "candidate_seconds": 4335.106611632,
-        "reference_upper_seconds": 783.341543714,
-        "candidate_upper_seconds": 779.929838481
+        "reference_seconds": 4234.74217213,
+        "candidate_seconds": 3955.389950744,
+        "reference_upper_seconds": 737.685726293,
+        "candidate_upper_seconds": 465.400043166,
+        "candidate_maintenance_seconds": 20.278081161
       },
       {
         "order": [
-          "physical",
+          "cached",
           "reference"
         ],
-        "reference_seconds": 4356.395781047,
-        "candidate_seconds": 4291.439134256,
-        "reference_upper_seconds": 789.766635684,
-        "candidate_upper_seconds": 734.745148893
+        "reference_seconds": 4304.07748894,
+        "candidate_seconds": 4031.00751045,
+        "reference_upper_seconds": 750.608321606,
+        "candidate_upper_seconds": 473.541962803,
+        "candidate_maintenance_seconds": 21.351072908
       }
     ]
   },
   "monitor_entrypoint": {
-    "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/reproduce/ft-monitor-worker.jl",
-    "sha256": "ef869bb58c4f4e221dc863f112042ce2db86a77ab6e8633a4058d8c7e1caa0fa"
+    "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/reproduce/ft-monitor-worker.jl",
+    "sha256": "e2b41e307b3d45f532151f5151700cc6c6525dfe0f4d5ecef13ebb61594c138d"
   },
   "medium_entrypoint": {
-    "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/reproduce/medium-worker.jl",
-    "sha256": "2395952421c2e7485a4e934f780882b4843c4e7961f6deb6b727ea48fa7c4ecc"
+    "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/reproduce/medium-worker.jl",
+    "sha256": "db34a3f683ed23b0b966f27aad04747d4952c669522613335080668d6f287b3b"
   }
 }
