@@ -1,0 +1,779 @@
+{
+  "schema_version": 1,
+  "status": "current_experimental_direct_ft_prototype",
+  "designated_utc": "2026-12-12T19:23:40.336761+00:00",
+  "authorization": "User requested integration of the measured suffix refresh for the paired U diagonal cache",
+  "paths_relative_to": "repository root",
+  "suite": "diagnostics/ft-paired-upper-singleton-suffix-integrated",
+  "selected_variant": "candidate",
+  "entrypoint": {
+    "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/reproduce/direct-worker.jl",
+    "sha256": "aa94231dca8e8b9f0583210074c5fe017cf467ac739a5e49bf4bc9dab1b9e40c"
+  },
+  "working_project": "diagnostics/ft-ftran-history-integrated/snapshot",
+  "source_manifests": {
+    "sources.json": {
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/sources.json",
+      "sha256": "11023cdfc80cda67d44575c4a4a5aae7f00881c686508cb1f2e57d0d3de21a17"
+    },
+    "references.json": {
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/references.json",
+      "sha256": "77bcd8587fe7fcacf7defa0cedbf27e7a23b91346bfb397d21e61e2dabf92aa7"
+    }
+  },
+  "candidate_definition": [
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/adaptive.jl",
+      "sha256": "746a249072ff0d17cc516523cf9e26f27a019933d107e36baf03014436f2b515"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/stages.jl",
+      "sha256": "114012b124bd0696ef39b77a082d495378ec04c10c468335271ed3e6067d31ad"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/select-proof.jl",
+      "sha256": "3b9d0b296dd2e085bbf3e7a7f2ef42f99b3a6470f0009b0a39a4a0c29ec290a3"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/route.jl",
+      "sha256": "da79445ea141de7cd71f2d444b6a7519249126b60169468dfa3f2ecae2d0af57"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/paired.jl",
+      "sha256": "93edda995703afdd57a297d90013a252c165b38a858418acb3cd3fb1bed55589"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/install-layout.jl",
+      "sha256": "d35a8b5a676a1ddf110a994d72d34ed72c1a77d97f586201402d1a4df886f32f"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/kernel/pair.jl",
+      "sha256": "bac9eb3716a3c5648ca87b36b93549cd271b349782c406966455b441f40a205a"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/capture-permutation.jl",
+      "sha256": "97e2520675ce31fd3dd86eb39c6268d2f42c24e60623663419743cdad1ac488c"
+    },
+    {
+      "path": "diagnostics/ft-ftran-history-integrated/reproduce/grouped-history.jl",
+      "sha256": "b0ad44afc7ae5d5c8051474b9fcd7f8b6503f3f87b4e217566a6c8031e994606"
+    },
+    {
+      "path": "diagnostics/ft-spike-retention-integrated/reproduce/spike-retention.jl",
+      "sha256": "e4c78d6860b962c740964634b66ae32d5c4b3e2e1098dbe6a264eedb54bf06d6"
+    },
+    {
+      "path": "diagnostics/ft-sparse-elimination-integrated/reproduce/sparse-elimination.jl",
+      "sha256": "af5324ac5a4d12aa83b95ee5f66267933ec306b68a6c295cc7584efcf7bc415b"
+    },
+    {
+      "path": "diagnostics/ft-upper-diagonal-integrated/reproduce/upper-diagonal.jl",
+      "sha256": "539012bfca7218b35b9015d42ef62a48aab9df41c552206d0c07f01ba0632fd2"
+    },
+    {
+      "path": "diagnostics/ft-upper-gaps-integrated/reproduce/upper-gaps.jl",
+      "sha256": "60dda81dd2556896befdf472524f077245d6ccb51b77154c773f8b31d0ff995d"
+    },
+    {
+      "path": "diagnostics/ft-upper-signs-full/reproduce/cache.jl",
+      "sha256": "9d5ce6364811829c09553c307f041c71ada180e7168a4d49f6193a6a742f5e46"
+    },
+    {
+      "path": "diagnostics/ft-upper-signs-search/signs.jl",
+      "sha256": "79d807791d15cf9707a77db9b279ab2542010936944e0921d35ec597d2063745"
+    },
+    {
+      "path": "diagnostics/ft-upper-support-integrated/reproduce/support-refresh.jl",
+      "sha256": "53996eeeb7a77e1b1da28e96b2f4dd304c52ac48e3d2f150c1a3685ac1019708"
+    },
+    {
+      "path": "diagnostics/ft-upper-lazy-zeros-integrated/reproduce/lazy-zeros.jl",
+      "sha256": "1aed1d2d60b109398461ec1488bb73c458b7ae828bbf607897b94a6c1653e8ea"
+    },
+    {
+      "path": "diagnostics/ft-upper-fresh-refresh-integrated/reproduce/fresh-refresh.jl",
+      "sha256": "7715da7e7e6df360125a5ab67928e1cb795f82f812cf4712a9ced642fb818f1e"
+    },
+    {
+      "path": "diagnostics/ft-upper-refresh-buffer-integrated/reproduce/upper-buffer.jl",
+      "sha256": "5a393dc4b90ac2701628a7ff250d43e6bcfd5ffdf5b6935a8e32005b9a52b345"
+    },
+    {
+      "path": "diagnostics/ft-paired-upper-diagonal-integrated/reproduce/kernel.jl",
+      "sha256": "60d6ed6bd736350a20c0f97099dfc5d3ea1f944e5f798bddf626bdaeb5f4a0a0"
+    },
+    {
+      "path": "diagnostics/ft-paired-upper-diagonal-integrated/reproduce/paired-upper-diagonal.jl",
+      "sha256": "81f2914e2daa111e67df47b53a4f7284a1cff830bbd9806639fc4b4dce32224a"
+    },
+    {
+      "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/reproduce/cache.jl",
+      "sha256": "b6f2ac695cb0dd88e84491fb86b85dcbe18db30bf989cb90c748db09a746024b"
+    },
+    {
+      "path": "diagnostics/ft-paired-upper-singleton-cache-integrated/reproduce/singleton-cache.jl",
+      "sha256": "998f36bdba16d26f4bd7e0f5932a385099b6f0985890de0e3b460a3b4aa20ddf"
+    },
+    {
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/reproduce/suffix-cache.jl",
+      "sha256": "f9bef75cb9c90eb916440401103c6a322adb5d4a8cf94d859d880b312176743f"
+    },
+    {
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/reproduce/suffix-loader.jl",
+      "sha256": "4489d6708111eb925d8ba519904fa6580c1ea2021e77ef26fe9526e3bad2bb47"
+    }
+  ],
+  "kernel_directory": "diagnostics/ft-ftran-history-integrated/kernel",
+  "plain_environment": {
+    "JULIA_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "FT_ROW_CANDIDATE": "1",
+    "FT_ROW_ALLOC": "1",
+    "FT_ORDER_UNBOX": "1",
+    "FT_ROW_ORACLE": "0",
+    "FT_AUDIT_WORK": "0",
+    "FT_PAIR": "1",
+    "FT_PAIR_AUDIT": "0",
+    "FT_PAIR_CAPTURE": "0",
+    "FT_LIGHT": "1",
+    "FT_PAIR_SEQUENTIAL": "0",
+    "FT_SPIKE": "1",
+    "FT_SPIKE_AUDIT": "0",
+    "FT_FUSED_BUILD": "1",
+    "FT_BTRAN_EXACT": "1",
+    "FT_BTRAN_SLIM": "1",
+    "FT_BTRAN_ROW_CERT": "0",
+    "OMP_NUM_THREADS": "1",
+    "FT_SUPPORT_WORK": "0",
+    "FT_ADAPT": "1",
+    "FT_L_PROOF_VERSION": "arrays",
+    "FT_ADAPT_AUDIT": "0",
+    "FT_ADAPT_WORK": "0",
+    "FT_PAIR_LAYOUT": "interleaved",
+    "FT_REFACTOR_INTERVAL": "240"
+  },
+  "reusable_audits": {
+    "afiro": {
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/afiro-240-audit.toml",
+      "sha256": "cccb1953a459edaa879f3d24f6b5f92954e15cee30129b7e503d475a1403e248",
+      "status": "OPTIMAL",
+      "input_sha256": "28c80012b6e7da7df5d2e1e7220ee26e4f684a34b6958f77b14f0277225d65fd",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 9,
+      "refactorizations": 1,
+      "objective_bits": "c07d0c0cdf864a4e",
+      "primal_sha256": "cab3021a905f7ffb3431f684e4d2839f403e0bc85595f89706a2c2640e11c82a",
+      "factory_counts": [
+        2,
+        1,
+        0
+      ],
+      "original_certificate_last": true,
+      "original_primal_feasible": true,
+      "diagonal_signs": {
+        "rebuilds": 0,
+        "reused_buffers": 0,
+        "invalidations": 0,
+        "dirty_refreshes": 0,
+        "uses": 0,
+        "checked_diagonals": 0,
+        "audited": true
+      },
+      "support_refresh": {
+        "native_commits": 0,
+        "suffix_columns": 0,
+        "enabled": true,
+        "exact_commits": 0,
+        "rejected": 0,
+        "checks": 0,
+        "audited": true,
+        "calls": 0,
+        "audits": 0
+      },
+      "lazy_zeros_live": {
+        "reached": 0,
+        "installed": true,
+        "counted": true,
+        "calls": 0
+      },
+      "fresh_upper": {
+        "redo": 0,
+        "enabled": true,
+        "uses": 0,
+        "counted": true,
+        "builds": 0,
+        "audits": 0
+      },
+      "upper_refresh_buffer": {
+        "adoptions": 1,
+        "counted": true,
+        "bulk_refreshes": 0
+      },
+      "paired_upper_single_diagonal_check": true,
+      "paired_upper_singleton_cache": true,
+      "paired_upper_singleton_cache_elements": 19,
+      "paired_upper_singleton_suffix": true,
+      "start_receipt": {
+        "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/afiro-240-audit.started.json",
+        "sha256": "40fa75367b1a53e89833c947218aa7693ba50217d0cea2ad8b974eba3ee11dbc"
+      },
+      "process_receipt": {
+        "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/afiro-240-audit.process.json",
+        "sha256": "c05d2240c082053abd7e04e787c6c3087cab81b2965186f412102ee8b84c65ba"
+      },
+      "recorded_variant": "candidate",
+      "cpu": 4,
+      "exact_unit_btran_checks": 9,
+      "audited_paired_solves": 9
+    },
+    "sc50a": {
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/sc50a-240-audit.toml",
+      "sha256": "be3f96d10b35110a0e69fbdc0aa0c073e89f8a900029d01dfba49750f47a8758",
+      "status": "OPTIMAL",
+      "input_sha256": "c4571004af37a0c7d49099f8fcc513885401784d32f712bf44e014e40348c521",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 33,
+      "refactorizations": 1,
+      "objective_bits": "c05024ce1001cdb7",
+      "primal_sha256": "91d5ead10c54b7b3b93e80e4161bfe262beacc799ac41fbc2e5bcfbb529118e4",
+      "factory_counts": [
+        2,
+        1,
+        0
+      ],
+      "original_certificate_last": true,
+      "original_primal_feasible": true,
+      "diagonal_signs": {
+        "rebuilds": 0,
+        "reused_buffers": 0,
+        "invalidations": 0,
+        "dirty_refreshes": 0,
+        "uses": 0,
+        "checked_diagonals": 0,
+        "audited": true
+      },
+      "support_refresh": {
+        "native_commits": 0,
+        "suffix_columns": 0,
+        "enabled": true,
+        "exact_commits": 0,
+        "rejected": 0,
+        "checks": 0,
+        "audited": true,
+        "calls": 0,
+        "audits": 0
+      },
+      "lazy_zeros_live": {
+        "reached": 0,
+        "installed": true,
+        "counted": true,
+        "calls": 0
+      },
+      "fresh_upper": {
+        "redo": 0,
+        "enabled": true,
+        "uses": 0,
+        "counted": true,
+        "builds": 0,
+        "audits": 0
+      },
+      "upper_refresh_buffer": {
+        "adoptions": 1,
+        "counted": true,
+        "bulk_refreshes": 0
+      },
+      "paired_upper_single_diagonal_check": true,
+      "paired_upper_singleton_cache": true,
+      "paired_upper_singleton_cache_elements": 43,
+      "paired_upper_singleton_suffix": true,
+      "start_receipt": {
+        "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/sc50a-240-audit.started.json",
+        "sha256": "d1f0b9d41525c34f86d0f60b96919feec10a4bc0813c9a42a90098959a872fe6"
+      },
+      "process_receipt": {
+        "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/sc50a-240-audit.process.json",
+        "sha256": "4a6ad4a195609d7561617f99033aa4f89b45f5da20cbdd6b0745206dbfbbd65c"
+      },
+      "recorded_variant": "candidate",
+      "cpu": 4,
+      "exact_unit_btran_checks": 33,
+      "audited_paired_solves": 33
+    },
+    "runtime": {
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/runtime-240-audit.toml",
+      "sha256": "7082ed49fdb541c672ebf5c2bacedfe2d87d5b7ff9150bfcda7806c71bdeb66b",
+      "status": "OPTIMAL",
+      "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 30440,
+      "refactorizations": 131,
+      "objective_bits": "4188858cde18ca35",
+      "primal_sha256": "0608b84a893d952f01c4dfa537a3f5573e80de78240cf6350e942a7cede52513",
+      "factory_counts": [
+        2,
+        131,
+        0
+      ],
+      "original_certificate_last": true,
+      "original_primal_feasible": true,
+      "diagonal_signs": {
+        "rebuilds": 70,
+        "reused_buffers": 68,
+        "invalidations": 126,
+        "dirty_refreshes": 29988,
+        "uses": 19615,
+        "checked_diagonals": 5494984,
+        "audited": true
+      },
+      "support_refresh": {
+        "native_commits": 319,
+        "suffix_columns": 6356375,
+        "enabled": true,
+        "exact_commits": 231,
+        "rejected": 1,
+        "checks": 3543,
+        "audited": true,
+        "calls": 475,
+        "audits": 475
+      },
+      "lazy_zeros_live": {
+        "reached": 210338,
+        "installed": true,
+        "counted": true,
+        "calls": 19615
+      },
+      "fresh_upper": {
+        "redo": 0,
+        "enabled": true,
+        "uses": 58,
+        "counted": true,
+        "builds": 126,
+        "audits": 126
+      },
+      "upper_refresh_buffer": {
+        "adoptions": 3,
+        "counted": true,
+        "bulk_refreshes": 2
+      },
+      "paired_upper_single_diagonal_check": true,
+      "paired_upper_singleton_cache": true,
+      "paired_upper_singleton_cache_elements": 22351,
+      "paired_upper_singleton_suffix": true,
+      "start_receipt": {
+        "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/runtime-240-audit.started.json",
+        "sha256": "aea4d72af432a3cf07a68f9ac8818cdac29010070ac88ab096b6b4a4df5ff213"
+      },
+      "process_receipt": {
+        "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/runtime-240-audit.process.json",
+        "sha256": "a13516b4f205544a589c723c4bcc4cb8d0f87bcf98f86a4a4614ca58d1a0e8b7"
+      },
+      "recorded_variant": "candidate",
+      "cpu": 2,
+      "exact_unit_btran_checks": 30404,
+      "audited_paired_solves": 17216
+    }
+  },
+  "evidence": {
+    "verification": {
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/integration-verification.json",
+      "sha256": "2f4bff22f5f88dbefc73e883398f5b4f73afc2b6ac7ba7b9cd6ff6df614cdca2"
+    },
+    "medium_certificate": {
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-full/results/medium-suffix-2.toml",
+      "sha256": "17c2c2c89ae20aa7a54eabd38e1842160fe33365d0c3928c47d8d2f0dc07fe1c"
+    },
+    "medium_pivot_trace": {
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-full/results/medium-suffix-2.toml.trajectory.tsv",
+      "sha256": "41a878b7fbab571eabdc3d11877cead060a05104f52f22195d0e6b2d7bf05582"
+    },
+    "whole_solve_comparison": {
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-full/results/summary.json",
+      "sha256": "542c6c3abf1f49d637a5ca5fabe1095dc59f01f905fcf975103e949eecf5f774"
+    },
+    "medium_prefix": {
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/medium-prefix.toml",
+      "sha256": "67c792f26dbd9b8889388ba93c1ae423acc729eb1b8efe11a7877af93e96c857",
+      "status": "ITERATION_LIMIT",
+      "input_sha256": "79c374a584b1463305cf4b0faee8920d0364df2dd5d0468a44ab58d9e9d49dc0",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 2400, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "2400",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 2400,
+      "refactorizations": 10,
+      "factory_counts": [
+        1,
+        10,
+        0
+      ],
+      "original_certificate_last": false,
+      "diagonal_signs": {
+        "rebuilds": 0,
+        "reused_buffers": 0,
+        "invalidations": 0,
+        "dirty_refreshes": 0,
+        "uses": 0,
+        "checked_diagonals": 0,
+        "audited": false
+      },
+      "support_refresh": {
+        "native_commits": 0,
+        "suffix_columns": 0,
+        "enabled": true,
+        "exact_commits": 0,
+        "rejected": 0,
+        "checks": 0,
+        "audited": false,
+        "calls": 0,
+        "audits": 0
+      },
+      "lazy_zeros_live": {
+        "reached": 0,
+        "installed": true,
+        "counted": false,
+        "calls": 0
+      },
+      "fresh_upper": {
+        "redo": 0,
+        "enabled": true,
+        "uses": 0,
+        "counted": false,
+        "builds": 0,
+        "audits": 0
+      },
+      "upper_refresh_buffer": {
+        "adoptions": 10,
+        "counted": true,
+        "bulk_refreshes": 10
+      },
+      "paired_upper_single_diagonal_check": true,
+      "paired_upper_singleton_cache": true,
+      "paired_upper_singleton_cache_elements": 343462,
+      "paired_upper_singleton_suffix": true,
+      "suffix_oracle_checks": 31,
+      "start_receipt": {
+        "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/medium-prefix.started.json",
+        "sha256": "ca200e2568c1ec3205864ef8587a9f637d1ce3e5d14170c1fd7268d8c0d9f34e"
+      },
+      "process_receipt": {
+        "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/medium-prefix.process.json",
+        "sha256": "797ef292e959646f7a3bdead0c9918e5537ea6aea99e29487103308fb9fd1e80"
+      },
+      "recorded_variant": "candidate",
+      "cpu": 5,
+      "trajectory": {
+        "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/medium-prefix.toml.trajectory.tsv",
+        "sha256": "ccbac4c1f70d1f51a575ca27cc08b2387ffb546849e0beb05349005b0167b4f8",
+        "records": 40
+      }
+    },
+    "matching_solve_transforms": {
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/reproduce/compare-live.jl",
+      "sha256": "34190afbed1e3a59c2036a447e9ce2f6d3b0360fafee4285308a811bdcf9b3ed"
+    },
+    "interpretation": {
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/README.md",
+      "sha256": "bfca1fcbd7063e88c1713a0f9a7645986fa34c96542f38d6b06707c430903c7c"
+    },
+    "designator": {
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/designate.py",
+      "sha256": "bb71fbfbfefbcde58259cdb899dbd515611bd63291381e8f42c2e943d1b1bb39"
+    }
+  },
+  "last_comparison": {
+    "scope": "Two sequential reversed whole-solve medium FT/240 pairs",
+    "whole_solve_timing_run": true,
+    "evidence": {
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-full/results/summary.json",
+      "sha256": "542c6c3abf1f49d637a5ca5fabe1095dc59f01f905fcf975103e949eecf5f774"
+    },
+    "medium_pairs": [
+      {
+        "order": [
+          "reference",
+          "suffix"
+        ],
+        "reference_seconds": 4025.320244245,
+        "reference_upper_seconds": 472.317821156,
+        "reference_full_builds": 7381,
+        "reference_maintenance_seconds": 20.891871567,
+        "reference_rescanned_columns": 2535093022,
+        "candidate_seconds": 3946.99799695,
+        "candidate_upper_seconds": 473.263683497,
+        "candidate_full_builds": 801,
+        "candidate_maintenance_seconds": 2.683003422,
+        "candidate_rescanned_columns": 275337344
+      },
+      {
+        "order": [
+          "suffix",
+          "reference"
+        ],
+        "reference_seconds": 3986.921225882,
+        "reference_upper_seconds": 468.201105721,
+        "reference_full_builds": 7392,
+        "reference_maintenance_seconds": 20.826435324,
+        "reference_rescanned_columns": 2538871104,
+        "candidate_seconds": 3950.554662941,
+        "candidate_upper_seconds": 470.948135847,
+        "candidate_full_builds": 794,
+        "candidate_maintenance_seconds": 2.751521892,
+        "candidate_rescanned_columns": 272933110
+      }
+    ]
+  },
+  "audit_reuse_policy": "Reuse the pinned candidate audits as reference after verifying source/artifact hashes, input and numerical/solver settings. Do not repeat unchanged reference audits by default. Run fresh timed reference/candidate processes in reversed pairs for new measurements.",
+  "scope": "Experimental Float64 direct FT with certified suffix refresh of the flat paired U diagonal cache, the original full rebuild and FT/240 default.",
+  "production_integration": false,
+  "new_numerical_runs": 8,
+  "previous_prototype": {
+    "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/previous-prototype.json",
+    "sha256": "d6d6bae0eda982b232c05bcf9f6efb826d609cc7649130731aba8973e27d0729"
+  },
+  "previous_whole_solve_comparison": {
+    "scope": "fused FT BTRAN capture and history permutation",
+    "instrumented_btran_percent": [
+      -5.463248894549766,
+      -4.911803251158997
+    ],
+    "whole_solve_timing_run": true,
+    "plain_integrated_pairs": [
+      {
+        "pair": 1,
+        "order": "R-C",
+        "reference_seconds": 98.297376033,
+        "candidate_seconds": 99.803931298,
+        "change_percent": 1.5326505404317237
+      },
+      {
+        "pair": 2,
+        "order": "C-R",
+        "reference_seconds": 96.32273328,
+        "candidate_seconds": 97.418479311,
+        "change_percent": 1.1375778008861026
+      }
+    ]
+  },
+  "runtime_interval_audits": {
+    "640": {
+      "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/runtime-640-audit.toml",
+      "sha256": "e4b44adb096a71263017a72c324ac0294e8d317349dcf259f5a3decc502df3ea",
+      "status": "OPTIMAL",
+      "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 640, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "640"
+      },
+      "iterations": 31945,
+      "refactorizations": 53,
+      "objective_bits": "4188858cde18ca38",
+      "primal_sha256": "6ed9d94bd0f1f9e173b70976134449117597bb81f0a7d099dfa34f8f95154c2e",
+      "factory_counts": [
+        2,
+        53,
+        0
+      ],
+      "original_certificate_last": true,
+      "original_primal_feasible": true,
+      "diagonal_signs": {
+        "rebuilds": 32,
+        "reused_buffers": 30,
+        "invalidations": 50,
+        "dirty_refreshes": 31733,
+        "uses": 20320,
+        "checked_diagonals": 3952765,
+        "audited": true
+      },
+      "support_refresh": {
+        "native_commits": 8,
+        "suffix_columns": 1386104,
+        "enabled": true,
+        "exact_commits": 79,
+        "rejected": 2,
+        "checks": 234,
+        "audited": true,
+        "calls": 84,
+        "audits": 84
+      },
+      "lazy_zeros_live": {
+        "reached": 232812,
+        "installed": true,
+        "counted": true,
+        "calls": 20320
+      },
+      "fresh_upper": {
+        "redo": 0,
+        "enabled": true,
+        "uses": 20,
+        "counted": true,
+        "builds": 50,
+        "audits": 50
+      },
+      "upper_refresh_buffer": {
+        "adoptions": 1,
+        "counted": true,
+        "bulk_refreshes": 0
+      },
+      "paired_upper_single_diagonal_check": true,
+      "paired_upper_singleton_cache": true,
+      "paired_upper_singleton_cache_elements": 22351,
+      "paired_upper_singleton_suffix": true,
+      "start_receipt": {
+        "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/runtime-640-audit.started.json",
+        "sha256": "9b1b6b14e458cf50d37b6e21d10f8939782b9d3e31d85bde42969beb08cdebf9"
+      },
+      "process_receipt": {
+        "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/results/runtime-640-audit.process.json",
+        "sha256": "d150a1ab7e3dc1b940fc274ecf8b18c24ccf986ff2bdd6cf2cea4299ff7c6bda"
+      },
+      "recorded_variant": "candidate",
+      "cpu": 3,
+      "exact_unit_btran_checks": 31909,
+      "audited_paired_solves": 16450
+    }
+  },
+  "previous_comparison": {
+    "scope": "Two sequential reversed whole-solve medium FT/240 pairs",
+    "whole_solve_timing_run": true,
+    "evidence": {
+      "path": "diagnostics/ft-paired-upper-singleton-cache-full/results/summary.json",
+      "sha256": "6f2956a00033921d67dda238ab5fbd52d72052899d4e6db76a2de1d225ad421b"
+    },
+    "medium_pairs": [
+      {
+        "order": [
+          "reference",
+          "cached"
+        ],
+        "reference_seconds": 4234.74217213,
+        "candidate_seconds": 3955.389950744,
+        "reference_upper_seconds": 737.685726293,
+        "candidate_upper_seconds": 465.400043166,
+        "candidate_maintenance_seconds": 20.278081161
+      },
+      {
+        "order": [
+          "cached",
+          "reference"
+        ],
+        "reference_seconds": 4304.07748894,
+        "candidate_seconds": 4031.00751045,
+        "reference_upper_seconds": 750.608321606,
+        "candidate_upper_seconds": 473.541962803,
+        "candidate_maintenance_seconds": 21.351072908
+      }
+    ]
+  },
+  "monitor_entrypoint": {
+    "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/reproduce/ft-monitor-worker.jl",
+    "sha256": "e2b41e307b3d45f532151f5151700cc6c6525dfe0f4d5ecef13ebb61594c138d"
+  },
+  "medium_entrypoint": {
+    "path": "diagnostics/ft-paired-upper-singleton-suffix-integrated/reproduce/medium-worker.jl",
+    "sha256": "db34a3f683ed23b0b966f27aad04747d4952c669522613335080668d6f287b3b"
+  }
+}

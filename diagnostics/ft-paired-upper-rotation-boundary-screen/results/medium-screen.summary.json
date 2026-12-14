@@ -1,0 +1,77 @@
+{
+  "arm": "screen",
+  "iterations": 12000,
+  "refactorizations": 50,
+  "records": 200,
+  "fixtures": 48,
+  "wall_solve_seconds": 196.047196749,
+  "report_sha256": "f1d20480b2744792afa41d2245664670f298fd129cf78bc334c3744020be4e42",
+  "trace_sha256": "41e9ae5038b620bbe7d52be63ca26e7d2812751e60fbc7fb4dc474ff75cde9be",
+  "pairs": {
+    "fused": [
+      {
+        "order": [
+          "reference",
+          "fused"
+        ],
+        "reference_ms": 0.9768047108843537,
+        "candidate_ms": 0.919428193877551,
+        "delta_pct": -5.873898474021145,
+        "median_delta_pct": -9.466714387974228,
+        "faster_states": 31
+      },
+      {
+        "order": [
+          "fused",
+          "reference"
+        ],
+        "reference_ms": 0.9831441598639455,
+        "candidate_ms": 0.9127098163265307,
+        "delta_pct": -7.164192843007089,
+        "median_delta_pct": -12.579655818708469,
+        "faster_states": 30
+      }
+    ],
+    "rebuild": [
+      {
+        "order": [
+          "reference",
+          "rebuild"
+        ],
+        "reference_ms": 2.58272118877551,
+        "candidate_ms": 2.558588051020408,
+        "delta_pct": -0.9344073940301567,
+        "median_delta_pct": -0.5468848817029803,
+        "faster_states": 26
+      },
+      {
+        "order": [
+          "rebuild",
+          "reference"
+        ],
+        "reference_ms": 2.6232752653061224,
+        "candidate_ms": 2.5199951785714285,
+        "delta_pct": -3.9370663117445193,
+        "median_delta_pct": 0.15447567831825548,
+        "faster_states": 24
+      }
+    ]
+  },
+  "samples": 49,
+  "calls": 12000,
+  "cache_hits": 12000,
+  "columns": 4121544000,
+  "prefix_columns": 2725548464,
+  "conservative_columns": 661378948,
+  "full_rebuilds": 62,
+  "support_refreshes": 11886,
+  "suffix_refreshes": 53,
+  "suffix_columns": 8183,
+  "growth_checks": 329396,
+  "rotation_updates": 9544,
+  "swap_limited_updates": 2395,
+  "sample_prefix": 11260053,
+  "sample_exact": 16589798,
+  "sample_conservative": 2593661,
+  "sample_zero_pairs": 11200144
+}

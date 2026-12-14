@@ -1,0 +1,1822 @@
+basis_update = "forrest_tomlin"
+repeat = 1
+arm = "prototype"
+light_handoff = true
+julia_threads = 1
+implementation = "adaptive-FTRAN-on-latest-directFT"
+original_certificate_true_calls = 0
+paired_upper_singleton_cache = true
+original_certificate_last = false
+numerical_options = "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 12000, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)"
+blas_threads = 1
+mode = "plain"
+allocated_bytes = 28337722232
+factory_counts = [1, 50, 0]
+production_edits = false
+iterations = 12000
+paired_upper_single_diagonal_check = true
+paired_upper_singleton_cache_elements = 343462
+blas = "LBTConfig([ILP64] libopenblas64_.so)"
+oracle_active = false
+btran_overlay_loaded = true
+warmup_seconds = 26.700702323
+lower_proof_version = "arrays"
+actual_factor_type = "Main.ChainFT.Factor{Float64, JSimplex.TrialLowerBackend}"
+paired_upper_singleton_suffix = true
+problem = "medium"
+gc_seconds = 10.065008155
+recompile_seconds = 0.0
+backend_fallbacks = 0
+kernel_lineage = "kernel"
+order_unboxed = true
+btran_alarm_refactorizations = []
+input_sha256 = "79c374a584b1463305cf4b0faee8920d0364df2dd5d0468a44ab58d9e9d49dc0"
+allocations = 234059984
+refactorizations = 50
+mode_failures = 0
+seconds = 196.047196749
+compile_seconds = 0.013914188
+peak_rss_bytes = 0xcdd97000
+original_certificate_calls = 0
+architecture = "aarch64"
+variant = "candidate"
+prototype_sources_loaded = true
+julia = "1.13.0"
+cache_exact_build = true
+timed_audit = false
+status = "ITERATION_LIMIT"
+spike_retention = true
+message = "iteration limit reached"
+slim_overlay_loaded = true
+
+[fill_feasibility_trace]
+records = 200
+path = "/home/jspitz/.codex/worktrees/direct-ft-prototype/JSimplex.jl/diagnostics/ft-paired-upper-rotation-boundary-screen/results/medium-screen.toml.trajectory.tsv"
+stride = 64
+sample_seconds = 0.531592255
+
+[fresh_upper]
+redo = 0
+enabled = true
+uses = 0
+counted = false
+builds = 0
+audits = 0
+
+[paired_upper_boundary]
+fixtures = 48
+suffix_columns = 8183
+support_refreshes = 11886
+calls = 12000
+full_rebuilds = 62
+rotation_updates = 9544
+repeats = 6
+prefix_columns = 2725548464
+suffix_refreshes = 53
+swap_limited_updates = 2395
+growth_checks = 329396
+columns = 4121544000
+conservative_columns = 661378948
+cache_hits = 12000
+
+    [[paired_upper_boundary.samples]]
+    prefix = 343462
+    exact_prefix = 343462
+    zero_pairs = 317184
+    call = 1
+    age = 0
+    cut = 343462
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [29522074, 28338976]
+        ref_ns = [29178575, 27920376]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [4134697, 4169597]
+        ref_ns = [5038294, 4949095]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 69999
+    exact_prefix = 343217
+    zero_pairs = 69802
+    call = 248
+    age = 7
+    cut = 43905
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [10172400, 10291099]
+        ref_ns = [10141998, 10652598]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [5871199, 5827299]
+        ref_ns = [6049399, 5382200]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 70457
+    exact_prefix = 342970
+    zero_pairs = 69541
+    call = 495
+    age = 14
+    cut = 44022
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [11321498, 10394200]
+        ref_ns = [11969199, 10487298]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [5467500, 5733699]
+        ref_ns = [5076499, 5139599]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 69784
+    exact_prefix = 342775
+    zero_pairs = 69355
+    call = 742
+    age = 21
+    cut = 69720
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [7157603, 7649604]
+        ref_ns = [7629700, 7162600]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [5883701, 5822501]
+        ref_ns = [5700902, 5477001]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 70387
+    exact_prefix = 342732
+    zero_pairs = 70384
+    call = 989
+    age = 28
+    cut = 44095
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [10852503, 10262302]
+        ref_ns = [10166903, 10848803]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [5800001, 6014802]
+        ref_ns = [5513702, 5526301]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 342486
+    exact_prefix = 342486
+    zero_pairs = 342470
+    call = 1236
+    age = 35
+    cut = 44218
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [11060703, 11720302]
+        ref_ns = [12065603, 11146900]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [4571900, 4651103]
+        ref_ns = [5746803, 5435600]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 342239
+    exact_prefix = 342239
+    zero_pairs = 342223
+    call = 1483
+    age = 42
+    cut = 44355
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [11150698, 10767899]
+        ref_ns = [10574199, 10289798]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [4646399, 4404499]
+        ref_ns = [5312500, 5581099]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 341992
+    exact_prefix = 341992
+    zero_pairs = 341984
+    call = 1730
+    age = 49
+    cut = 44500
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [8062099, 7171998]
+        ref_ns = [8836199, 7467200]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [5150199, 4541400]
+        ref_ns = [5360699, 5264599]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 341745
+    exact_prefix = 341745
+    zero_pairs = 341731
+    call = 1977
+    age = 56
+    cut = 44650
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [8736298, 8941300]
+        ref_ns = [8209198, 8068697]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [4491699, 4727999]
+        ref_ns = [5403499, 5305899]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 341498
+    exact_prefix = 341498
+    zero_pairs = 333857
+    call = 2224
+    age = 63
+    cut = 44825
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [12225297, 10983098]
+        ref_ns = [11995898, 10366898]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [4635099, 5054900]
+        ref_ns = [5492199, 5641798]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 341251
+    exact_prefix = 341251
+    zero_pairs = 341244
+    call = 2471
+    age = 70
+    cut = 45011
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [9891797, 10052996]
+        ref_ns = [9908100, 10951500]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [4890500, 4681498]
+        ref_ns = [5464698, 5702700]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 341004
+    exact_prefix = 341004
+    zero_pairs = 340998
+    call = 2718
+    age = 77
+    cut = 45184
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [8294699, 9341198]
+        ref_ns = [9120798, 8539399]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [4715300, 4495200]
+        ref_ns = [5417898, 5643500]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 340757
+    exact_prefix = 340757
+    zero_pairs = 340744
+    call = 2965
+    age = 84
+    cut = 45350
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [9058098, 8189899]
+        ref_ns = [8365599, 8976698]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [4603199, 4531100]
+        ref_ns = [5411200, 5409498]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 340510
+    exact_prefix = 340510
+    zero_pairs = 340498
+    call = 3212
+    age = 91
+    cut = 45530
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [11163199, 11911800]
+        ref_ns = [10892897, 10611696]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [4600300, 4787698]
+        ref_ns = [5675198, 5450600]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 340263
+    exact_prefix = 340263
+    zero_pairs = 332430
+    call = 3459
+    age = 98
+    cut = 45704
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [10209499, 10605796]
+        ref_ns = [11080299, 10606800]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [5130099, 4312099]
+        ref_ns = [5332699, 5743599]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 340016
+    exact_prefix = 340016
+    zero_pairs = 340006
+    call = 3706
+    age = 105
+    cut = 45890
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [8186198, 8145299]
+        ref_ns = [7666299, 7956998]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [4897900, 4728098]
+        ref_ns = [6120899, 6059699]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 339769
+    exact_prefix = 339769
+    zero_pairs = 339753
+    call = 3953
+    age = 112
+    cut = 46055
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [10579300, 10097098]
+        ref_ns = [10060796, 9765898]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [4909798, 4579899]
+        ref_ns = [5533600, 5594500]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 74545
+    exact_prefix = 339522
+    zero_pairs = 74542
+    call = 4200
+    age = 119
+    cut = 46232
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [10670599, 11449896]
+        ref_ns = [10319197, 10074600]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [6689398, 6228099]
+        ref_ns = [6119999, 6324299]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 339275
+    exact_prefix = 339275
+    zero_pairs = 339267
+    call = 4447
+    age = 126
+    cut = 46375
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [7984698, 8159598]
+        ref_ns = [8494999, 28831996]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [4821699, 4822700]
+        ref_ns = [5761399, 5922799]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 72040
+    exact_prefix = 339029
+    zero_pairs = 67940
+    call = 4694
+    age = 133
+    cut = 46517
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [10101897, 9780897]
+        ref_ns = [9703599, 10362100]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [6129399, 6262799]
+        ref_ns = [5874899, 5802299]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 69621
+    exact_prefix = 338805
+    zero_pairs = 65313
+    call = 4941
+    age = 140
+    cut = 66549
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [11419500, 10902400]
+        ref_ns = [11509500, 11895900]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [6340400, 5957300]
+        ref_ns = [6145200, 5440300]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 51891
+    exact_prefix = 338562
+    zero_pairs = 50582
+    call = 5188
+    age = 147
+    cut = 43881
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [7075300, 7105700]
+        ref_ns = [7139700, 7599800]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [6366400, 6131800]
+        ref_ns = [5742799, 5776900]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 52723
+    exact_prefix = 338331
+    zero_pairs = 51218
+    call = 5435
+    age = 154
+    cut = 43891
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [10300099, 10043300]
+        ref_ns = [10049399, 9979398]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [6634600, 6285700]
+        ref_ns = [6000599, 6134899]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 50276
+    exact_prefix = 338147
+    zero_pairs = 48595
+    call = 5682
+    age = 161
+    cut = 43812
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [10649000, 10993598]
+        ref_ns = [10202198, 10206500]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [6206799, 6127699]
+        ref_ns = [5541600, 5994900]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 44171
+    exact_prefix = 337971
+    zero_pairs = 43822
+    call = 5929
+    age = 168
+    cut = 43961
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [8193599, 8466399]
+        ref_ns = [8444000, 8446000]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [6450700, 6329599]
+        ref_ns = [5861800, 5470900]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 44168
+    exact_prefix = 337889
+    zero_pairs = 43833
+    call = 6176
+    age = 175
+    cut = 43883
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [7555600, 8174899]
+        ref_ns = [7448599, 8083100]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [6542500, 6719399]
+        ref_ns = [5991600, 6035900]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 46146
+    exact_prefix = 337985
+    zero_pairs = 44711
+    call = 6423
+    age = 182
+    cut = 43842
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [10488899, 10479899]
+        ref_ns = [10657500, 10120300]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [6401499, 6609400]
+        ref_ns = [5898800, 6021800]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 44453
+    exact_prefix = 338026
+    zero_pairs = 43947
+    call = 6670
+    age = 189
+    cut = 43805
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [12534200, 11768999]
+        ref_ns = [13026698, 11495199]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [6775700, 6800299]
+        ref_ns = [6061799, 6209300]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 44934
+    exact_prefix = 338090
+    zero_pairs = 44227
+    call = 6917
+    age = 196
+    cut = 43803
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [8084100, 8629999]
+        ref_ns = [8827899, 9567199]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [6576799, 6613000]
+        ref_ns = [5940000, 6022299]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 48556
+    exact_prefix = 338121
+    zero_pairs = 48554
+    call = 7164
+    age = 203
+    cut = 44109
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [10980300, 11604899]
+        ref_ns = [11835000, 11963000]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [6594800, 6770000]
+        ref_ns = [6081600, 6341400]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 338017
+    exact_prefix = 338017
+    zero_pairs = 338007
+    call = 7411
+    age = 210
+    cut = 46607
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [11220200, 12076000]
+        ref_ns = [11281899, 11875699]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [4780300, 4873800]
+        ref_ns = [5675300, 5927900]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 337770
+    exact_prefix = 337770
+    zero_pairs = 337756
+    call = 7658
+    age = 217
+    cut = 46748
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [9206799, 8547600]
+        ref_ns = [8941000, 8384400]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [4909800, 4895200]
+        ref_ns = [6273500, 6138199]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 70649
+    exact_prefix = 337523
+    zero_pairs = 70646
+    call = 7905
+    age = 224
+    cut = 46889
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [7914900, 7387199]
+        ref_ns = [7994100, 7472600]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [6362699, 7002300]
+        ref_ns = [6147700, 6046300]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 337276
+    exact_prefix = 337276
+    zero_pairs = 337269
+    call = 8152
+    age = 231
+    cut = 47023
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [9657903, 9712904]
+        ref_ns = [9743500, 10094600]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [4876302, 5188701]
+        ref_ns = [6301301, 6338701]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 337029
+    exact_prefix = 337029
+    zero_pairs = 337019
+    call = 8399
+    age = 238
+    cut = 47164
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [11472102, 11499703]
+        ref_ns = [10812502, 10337301]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [5011302, 5087301]
+        ref_ns = [6044901, 6169500]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 336783
+    exact_prefix = 336783
+    zero_pairs = 336778
+    call = 8646
+    age = 5
+    cut = 47390
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [10322008, 8940705]
+        ref_ns = [9372506, 9457707]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [4882204, 4991603]
+        ref_ns = [5810804, 6308104]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 47935
+    exact_prefix = 336600
+    zero_pairs = 47885
+    call = 8893
+    age = 12
+    cut = 47372
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [10240400, 10243299]
+        ref_ns = [9651200, 10227500]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [6560000, 6531800]
+        ref_ns = [6220600, 6003599]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 336388
+    exact_prefix = 336388
+    zero_pairs = 336367
+    call = 9140
+    age = 19
+    cut = 47494
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [10396499, 10242600]
+        ref_ns = [10906300, 11636200]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [5486300, 5130700]
+        ref_ns = [5653199, 5869000]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 336141
+    exact_prefix = 336141
+    zero_pairs = 336121
+    call = 9387
+    age = 26
+    cut = 47581
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [10226699, 9647600]
+        ref_ns = [11708400, 8675500]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [5474100, 6113799]
+        ref_ns = [5915000, 5957200]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 335894
+    exact_prefix = 335894
+    zero_pairs = 335886
+    call = 9634
+    age = 33
+    cut = 47675
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [8135099, 7230700]
+        ref_ns = [8815700, 7530900]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [5398600, 5207500]
+        ref_ns = [6223400, 6343000]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 335647
+    exact_prefix = 335647
+    zero_pairs = 335633
+    call = 9881
+    age = 40
+    cut = 47750
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [9686300, 9816699]
+        ref_ns = [10713400, 10177300]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [5364100, 5026700]
+        ref_ns = [5850900, 6113299]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 335400
+    exact_prefix = 335400
+    zero_pairs = 335386
+    call = 10128
+    age = 47
+    cut = 47873
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [12590798, 10838100]
+        ref_ns = [12249200, 10849399]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [5002099, 5041199]
+        ref_ns = [5770600, 6016300]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 335154
+    exact_prefix = 335154
+    zero_pairs = 335138
+    call = 10375
+    age = 54
+    cut = 47948
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [9462699, 8858100]
+        ref_ns = [9067000, 9889399]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [5525400, 5232100]
+        ref_ns = [6246600, 6411200]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 334907
+    exact_prefix = 334907
+    zero_pairs = 334892
+    call = 10622
+    age = 61
+    cut = 48070
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [8247499, 8471100]
+        ref_ns = [8602200, 8732500]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [5270900, 5498200]
+        ref_ns = [6342100, 6004400]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 68475
+    exact_prefix = 334660
+    zero_pairs = 68472
+    call = 10869
+    age = 68
+    cut = 48211
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [10252200, 9847600]
+        ref_ns = [9839399, 10540300]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [6916100, 7021799]
+        ref_ns = [6775100, 6918600]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 334413
+    exact_prefix = 334413
+    zero_pairs = 334408
+    call = 11116
+    age = 75
+    cut = 48398
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [7692700, 7437500]
+        ref_ns = [8479399, 8093199]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [5366500, 5061900]
+        ref_ns = [6371199, 6117600]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 334166
+    exact_prefix = 334166
+    zero_pairs = 334157
+    call = 11363
+    age = 82
+    cut = 48551
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [10385900, 10719300]
+        ref_ns = [11440600, 10305599]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [5216200, 5236700]
+        ref_ns = [6654499, 6598900]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 333919
+    exact_prefix = 333919
+    zero_pairs = 333913
+    call = 11610
+    age = 89
+    cut = 48783
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [9400700, 9913199]
+        ref_ns = [9292100, 9733800]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [5413900, 5229499]
+        ref_ns = [6084300, 6342200]
+        allocation_bytes = 0
+    [[paired_upper_boundary.samples]]
+    prefix = 333672
+    exact_prefix = 333672
+    zero_pairs = 333656
+    call = 11857
+    age = 96
+    cut = 48998
+    columns = 343462
+    reference_allocation_bytes = 0
+
+        [paired_upper_boundary.samples.rebuild]
+        candidate_ns = [11290099, 10063800]
+        ref_ns = [11782400, 9702800]
+
+        [paired_upper_boundary.samples.fused]
+        candidate_ns = [5564900, 5244700]
+        ref_ns = [6146800, 6615099]
+        allocation_bytes = 0
+
+[joint_work]
+
+[support_refresh]
+native_commits = 0
+suffix_columns = 0
+enabled = true
+exact_commits = 0
+rejected = 0
+checks = 0
+audited = false
+calls = 0
+audits = 0
+
+[upper_refresh_buffer]
+adoptions = 0
+counted = false
+bulk_refreshes = 0
+
+[paired_rhs_layout]
+audit_calls = 0
+audit_fallbacks = 0
+simd = false
+interleaved = true
+observed_payload_max_bytes = 0
+live_payload_bytes = 10990784
+
+[paired_ftran]
+samples = []
+plain_numeric_scratch_bytes = 5495392
+enabled = true
+live_states = 1
+oracle = false
+
+    [paired_ftran.counts]
+
+[ast_body_checks]
+original_certificate_body = true
+prototype_pinned_unchanged = true
+
+[lazy_zeros_live]
+reached = 0
+installed = true
+counted = false
+calls = 0
+
+[btran]
+enabled = true
+audit_oracle_factors = 0
+audit = false
+
+    [btran.source_checks]
+    native_commit_prefix_tail_inverse = true
+    original_capture_body = true
+    root_original_native_fallback_inverse = true
+    original_admission_inverse = true
+
+    [btran.counts]
+
+[spike_source_checks]
+rotation_inverse = true
+lookup_and_reconstruction_original = true
+saved_root_body = true
+all_original_guard_prefix = true
+root_inverse = true
+native_inverse = true
+
+[lower_proof_source_checks]
+original_L_validation_loop_byteexact = true
+
+[adaptive_ftran]
+enabled = true
+plain_numeric_scratch_bytes = 0
+density_threshold = "1/5 performance only"
+proofs_hold_only_weak_lower = true
+audit = false
+work_instrumented = false
+audit_scratch_bytes = 0
+proof_contexts_alive = 1
+
+    [adaptive_ftran.stage_counts]
+
+    [adaptive_ftran.counts]
+
+    [adaptive_ftran.source_checks]
+    pair_lower_stage_only = true
+    pair_seed_init = true
+    pair_seed_existing_scaling = true
+    pair_upper_stage_only = true
+    finish_dispatch = true
+    pair_dispatch = true
+    single_upper_stage_only = true
+    single_lower_call_only = true
+    finish_seed_during_existing_copy = true
+    pair_upper_seed_existing_copy = true
+    single_history_grouped = true
+
+[pair_source_checks]
+dse_inverse = true
+iteration_inverse = true
+weights_inverse = true
+
+[diagonal_signs]
+rebuilds = 0
+reused_buffers = 0
+invalidations = 0
+dirty_refreshes = 0
+uses = 0
+checked_diagonals = 0
+audited = false
+
+[sparse_elimination]
+support_entries = 0
+empty_rows = 0
+support_calls = 0
+prefix_rows = 0
+audited = false
+
+[sparse_route]
+version = "candidate"
+enabled = true
+work_instrumented = false
+
+    [sparse_route.source_checks]
+    prepared_lower_copy_inverse = true
+
+    [sparse_route.counts]
+
+[grouped_history]
+index_terms_scanned = 0
+peak_group_capacity_bytes = 0
+fallbacks = 0
+enabled = true
+owner_switches = 0
+calls = 0
+original_reads = 0
+group_reads = 0
+
+[reuse_slim]
+samples = []
+enabled = true
+row_certificate = false
+audit = false
+
+    [reuse_slim.source_checks]
+    explicit_owned_scratch_input = true
+    original_quality_row_body_saved = true
+    chain_and_fused_builder_inverse = true
+    reference_atomic_refactor_body_saved = true
+    original_admission_and_quality_enclosure_unchanged = true
+    original_certificate_body_saved = true
+
+    [reuse_slim.counts]
+
+[row_source_inverses]
+sized-defer = true
+setter-row = true
+setter-delete = true
+build-stage = true
+build-publish = true
+native-context = true
+setter-insert = true
+root-exception-commit = true
+native-remove = true
+complete-eliminate-inverse = true
+complete-setter-inverse = true
+native-owned-rotation = true
+root-kernel = true
+complete-chain-inverse = true
+setter-overwrite = true
+native-eliminate = true
+owned-construction = true
+complete-root-inverse = true
+root-joint = true
+chain-load = true
+root-context = true
+native-insert = true
+eliminate-setters = true
+owned-field = true
+sized-no-growth = true
+root-result = true
+sized-fill = true
+complete-native-inverse = true
+eliminate-context = true
+main-row-getter = true
+setter-avoid-duplicate-maps = true
+setter-context = true
+native-setter = true
+build-existing-pass = true
+
+[capture_permutation]
+enabled = true
+calls = 0
+entries = 0
+
+[btran_monitor]
+threshold = 50
+window = 100
+sample_every = 16
+ring_bytes = 100
+
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 1
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 2
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 3
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 4
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 5
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 6
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 7
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 8
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 9
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 10
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 11
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 12
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 13
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 14
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 15
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 16
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 17
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 18
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 19
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 20
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 21
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 22
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 23
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 24
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 25
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 26
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 27
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 28
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 29
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 30
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 31
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 32
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 33
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 34
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 35
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 36
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 37
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 38
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 39
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 40
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 41
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 42
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 43
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 44
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 45
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 46
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 47
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 48
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 49
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 50
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 240
+    corrected_pivots = 0
+
+[core_options]
+presolve_column_dominance = "false"
+native_pivot_policy = ":default"
+simplex_strategy = ":legacy"
+basis_refactorization = ":native"
+time_limit = "Inf"
+partial_pricing = "false"
+scaling = ":auto"
+presolve_row_sparsification = "false"
+dual_row_adapter = "false"
+zero_tolerance = "1.0e-12"
+primal_tolerance = "1.0e-7"
+iteration_limit = "12000"
+pricing = ":steepest_edge"
+log_level = "Debug"
+verbose = "false"
+algorithm = ":dual"
+presolve = "true"
+presolve_column_merging = "false"
+dual_tolerance = "1.0e-7"
+refactorization_interval = "240"
+
+[spike]
+new_retained_numeric_plain_bytes = 0
+enabled = true
+audit = false
+audit_scratch_bytes = 0
+
+    [spike.counts]
+
+[fused_source_checks]
+original_canonical_finite_diagonal_predicates = true
+existing_backend_constructor_inverse = true
+original_scaling_helper_and_unit_lower_predicate = true
+cold_factory_and_atomic_refactor_only = true
+
+[order_source_checks]
+complete-eliminate-inverse-order-consumer = true
+transpose-original-branches-preserved = true
+complete-setter-inverse-order-consumer = true
+affected-union-original-inverse = true
+complete-native-inverse-order-consumer = true
+
+[fused_build]
+samples = []
+enabled = true
+audit = false
+new_retained_numeric_bytes = 0
+
+    [fused_build.counts]
+
+[upper_diagonal_shortcut]
+checked_diagonals = 0
+negative_stores_kept = 0
+positive_stores_omitted = 0
+audited = false
+sparse_calls = 0

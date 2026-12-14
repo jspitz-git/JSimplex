@@ -1,0 +1,946 @@
+basis_update = "forrest_tomlin"
+repeat = 1
+arm = "prototype"
+light_handoff = true
+julia_threads = 1
+implementation = "adaptive-FTRAN-on-latest-directFT"
+original_primal_feasible = true
+original_certificate_true_calls = 1
+paired_upper_singleton_cache = true
+original_certificate_last = true
+numerical_options = "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 640, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)"
+blas_threads = 1
+mode = "plain"
+allocated_bytes = 11924680720
+factory_counts = [2, 53, 0]
+paired_upper_output_fusion = true
+production_edits = false
+iterations = 31565
+paired_upper_single_diagonal_check = true
+paired_upper_singleton_cache_elements = 22351
+blas = "LBTConfig([ILP64] libopenblas64_.so)"
+oracle_active = false
+btran_overlay_loaded = true
+warmup_seconds = 41.708272748
+objective_bits = "4188858cde18ca4c"
+actual_factor_type = "Main.ChainFT.Factor{Float64, JSimplex.TrialLowerBackend}"
+lower_proof_version = "arrays"
+paired_upper_singleton_suffix = true
+problem = "medium"
+gc_seconds = 3.883735741
+recompile_seconds = 0.0
+backend_fallbacks = 0
+kernel_lineage = "kernel"
+order_unboxed = true
+primal_sha256 = "0c696b11eca104d709c865ed477acd481448072f1af89dd87eb29d918268cbad"
+objective = 5.14256917621046e7
+input_sha256 = "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68"
+allocations = 192710471
+refactorizations = 53
+mode_failures = 0
+seconds = 176.447563836
+compile_seconds = 0.014299299
+peak_rss_bytes = 0xb1ccf000
+original_certificate_calls = 1
+architecture = "aarch64"
+variant = "candidate"
+prototype_sources_loaded = true
+julia = "1.13.0"
+cache_exact_build = true
+timed_audit = false
+status = "OPTIMAL"
+spike_retention = true
+message = "optimal solution found"
+slim_overlay_loaded = true
+
+[fill_feasibility_trace]
+records = 543
+path = "/home/jspitz/.codex/worktrees/direct-ft-prototype/JSimplex.jl/diagnostics/ft-paired-upper-rotation-boundary-integrated/results/medium-loader-640-refactor.toml.trajectory.tsv"
+stride = 64
+sample_seconds = 0.198420396
+
+[fresh_upper]
+redo = 0
+enabled = true
+uses = 19
+counted = true
+builds = 50
+audits = 0
+
+[joint_work]
+
+[support_refresh]
+native_commits = 0
+suffix_columns = 1386104
+enabled = true
+exact_commits = 0
+rejected = 2
+checks = 234
+audited = false
+calls = 84
+audits = 0
+
+[upper_refresh_buffer]
+adoptions = 1
+counted = true
+bulk_refreshes = 0
+
+[paired_rhs_layout]
+audit_calls = 0
+audit_fallbacks = 0
+simd = false
+interleaved = true
+observed_payload_max_bytes = 0
+live_payload_bytes = 715232
+
+[ast_body_checks]
+original_certificate_body = true
+prototype_pinned_unchanged = true
+
+[paired_ftran]
+samples = []
+plain_numeric_scratch_bytes = 357616
+enabled = true
+live_states = 1
+oracle = false
+
+    [paired_ftran.counts]
+
+[lazy_zeros_live]
+reached = 224599
+installed = true
+counted = true
+calls = 19946
+
+[btran]
+enabled = true
+audit_oracle_factors = 0
+audit = false
+
+    [btran.source_checks]
+    native_commit_prefix_tail_inverse = true
+    original_capture_body = true
+    root_original_native_fallback_inverse = true
+    original_admission_inverse = true
+
+    [btran.counts]
+
+[spike_source_checks]
+rotation_inverse = true
+lookup_and_reconstruction_original = true
+saved_root_body = true
+all_original_guard_prefix = true
+root_inverse = true
+native_inverse = true
+
+[lower_proof_source_checks]
+original_L_validation_loop_byteexact = true
+
+[adaptive_ftran]
+enabled = true
+plain_numeric_scratch_bytes = 0
+density_threshold = "1/5 performance only"
+proofs_hold_only_weak_lower = true
+audit = false
+work_instrumented = false
+audit_scratch_bytes = 0
+proof_contexts_alive = 2
+
+    [adaptive_ftran.stage_counts]
+
+    [adaptive_ftran.counts]
+
+    [adaptive_ftran.source_checks]
+    pair_lower_stage_only = true
+    pair_seed_init = true
+    pair_seed_existing_scaling = true
+    pair_upper_stage_only = true
+    finish_dispatch = true
+    pair_dispatch = true
+    single_upper_stage_only = true
+    single_lower_call_only = true
+    finish_seed_during_existing_copy = true
+    pair_upper_seed_existing_copy = true
+    single_history_grouped = true
+
+[pair_source_checks]
+dse_inverse = true
+iteration_inverse = true
+weights_inverse = true
+
+[diagonal_signs]
+rebuilds = 0
+reused_buffers = 0
+invalidations = 0
+dirty_refreshes = 0
+uses = 0
+checked_diagonals = 0
+audited = false
+
+[sparse_elimination]
+support_entries = 0
+empty_rows = 0
+support_calls = 0
+prefix_rows = 0
+audited = false
+
+[sparse_route]
+version = "candidate"
+enabled = true
+work_instrumented = false
+
+    [sparse_route.source_checks]
+    prepared_lower_copy_inverse = true
+
+    [sparse_route.counts]
+
+[grouped_history]
+index_terms_scanned = 0
+peak_group_capacity_bytes = 0
+fallbacks = 0
+enabled = true
+owner_switches = 0
+calls = 0
+original_reads = 0
+group_reads = 0
+
+[reuse_slim]
+samples = []
+enabled = true
+row_certificate = false
+audit = false
+
+    [reuse_slim.source_checks]
+    explicit_owned_scratch_input = true
+    original_quality_row_body_saved = true
+    chain_and_fused_builder_inverse = true
+    reference_atomic_refactor_body_saved = true
+    original_admission_and_quality_enclosure_unchanged = true
+    original_certificate_body_saved = true
+
+    [reuse_slim.counts]
+
+[[btran_alarm_refactorizations]]
+pivot = 23307
+cycle = 37
+alarm_age = 266
+completed_updates = 267
+total_refactorizations = 37
+
+[row_source_inverses]
+sized-defer = true
+setter-row = true
+setter-delete = true
+build-stage = true
+build-publish = true
+native-context = true
+setter-insert = true
+root-exception-commit = true
+native-remove = true
+complete-eliminate-inverse = true
+complete-setter-inverse = true
+native-owned-rotation = true
+root-kernel = true
+complete-chain-inverse = true
+setter-overwrite = true
+native-eliminate = true
+owned-construction = true
+complete-root-inverse = true
+root-joint = true
+chain-load = true
+root-context = true
+native-insert = true
+eliminate-setters = true
+owned-field = true
+sized-no-growth = true
+root-result = true
+sized-fill = true
+complete-native-inverse = true
+eliminate-context = true
+main-row-getter = true
+setter-avoid-duplicate-maps = true
+setter-context = true
+native-setter = true
+build-existing-pass = true
+
+[capture_permutation]
+enabled = true
+calls = 0
+entries = 0
+
+[btran_monitor]
+threshold = 50
+window = 100
+sample_every = 16
+ring_bytes = 100
+
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 1
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 640
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 2
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 640
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 3
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 640
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 4
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 640
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 5
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 640
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 6
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 640
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 7
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 640
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 8
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 640
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 9
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 640
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 10
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 640
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 11
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 640
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 12
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 2
+    peak_in_last_100 = 2
+    pivots = 640
+    corrected_pivots = 2
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 13
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 640
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 14
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 640
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 15
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 1
+    peak_in_last_100 = 1
+    pivots = 640
+    corrected_pivots = 1
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 16
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 1
+    peak_in_last_100 = 1
+    pivots = 640
+    corrected_pivots = 1
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 17
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 640
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 18
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 2
+    peak_in_last_100 = 2
+    pivots = 640
+    corrected_pivots = 2
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x13077c
+    sample_ns_before_alarm = 0x00
+    cycle = 19
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 1
+    correction_solves = 18
+    peak_in_last_100 = 12
+    pivots = 640
+    corrected_pivots = 18
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 20
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 640
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 21
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 9
+    peak_in_last_100 = 4
+    pivots = 640
+    corrected_pivots = 9
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 22
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 4
+    peak_in_last_100 = 2
+    pivots = 640
+    corrected_pivots = 4
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 23
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 3
+    peak_in_last_100 = 2
+    pivots = 640
+    corrected_pivots = 3
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 24
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 640
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x2a4db0
+    sample_ns_before_alarm = 0x00
+    cycle = 25
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 1
+    correction_solves = 18
+    peak_in_last_100 = 18
+    pivots = 640
+    corrected_pivots = 18
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x14bdc4
+    sample_ns_before_alarm = 0x00
+    cycle = 26
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 1
+    correction_solves = 21
+    peak_in_last_100 = 9
+    pivots = 640
+    corrected_pivots = 21
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x1384e0
+    sample_ns_before_alarm = 0x00
+    cycle = 27
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 1
+    correction_solves = 16
+    peak_in_last_100 = 8
+    pivots = 640
+    corrected_pivots = 16
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x1ae1a4
+    sample_ns_before_alarm = 0x00
+    cycle = 28
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 1
+    correction_solves = 22
+    peak_in_last_100 = 17
+    pivots = 640
+    corrected_pivots = 22
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 29
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 8
+    peak_in_last_100 = 6
+    pivots = 640
+    corrected_pivots = 8
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 30
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 13
+    peak_in_last_100 = 8
+    pivots = 640
+    corrected_pivots = 13
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 31
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 9
+    peak_in_last_100 = 4
+    pivots = 640
+    corrected_pivots = 9
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x6c6e33
+    sample_ns_before_alarm = 0x00
+    cycle = 32
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 5
+    correction_solves = 90
+    peak_in_last_100 = 39
+    pivots = 640
+    corrected_pivots = 90
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x1c9c9c
+    sample_ns_before_alarm = 0x00
+    cycle = 33
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 1
+    correction_solves = 31
+    peak_in_last_100 = 21
+    pivots = 640
+    corrected_pivots = 31
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 34
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 9
+    peak_in_last_100 = 3
+    pivots = 640
+    corrected_pivots = 9
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0xd5a368
+    sample_ns_before_alarm = 0x00
+    cycle = 35
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 7
+    correction_solves = 118
+    peak_in_last_100 = 48
+    pivots = 640
+    corrected_pivots = 118
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 36
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 2
+    peak_in_last_100 = 2
+    pivots = 640
+    corrected_pivots = 2
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 3
+    sample_ns = 0x5a7f30
+    sample_ns_before_alarm = 0x5a7f30
+    cycle = 37
+    first_alarm_pivot = 23307
+    first_alarm_age = 266
+    samples = 3
+    correction_solves = 57
+    peak_in_last_100 = 50
+    pivots = 267
+    corrected_pivots = 57
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x5a92b8
+    sample_ns_before_alarm = 0x00
+    cycle = 38
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 3
+    correction_solves = 54
+    peak_in_last_100 = 26
+    pivots = 640
+    corrected_pivots = 54
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x230b18
+    sample_ns_before_alarm = 0x00
+    cycle = 39
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 1
+    correction_solves = 20
+    peak_in_last_100 = 9
+    pivots = 640
+    corrected_pivots = 20
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x5e3e2c
+    sample_ns_before_alarm = 0x00
+    cycle = 40
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 3
+    correction_solves = 51
+    peak_in_last_100 = 20
+    pivots = 640
+    corrected_pivots = 51
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 41
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 7
+    peak_in_last_100 = 3
+    pivots = 640
+    corrected_pivots = 7
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x16d4ec
+    sample_ns_before_alarm = 0x00
+    cycle = 42
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 1
+    correction_solves = 22
+    peak_in_last_100 = 11
+    pivots = 640
+    corrected_pivots = 22
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x1b1598
+    sample_ns_before_alarm = 0x00
+    cycle = 43
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 1
+    correction_solves = 20
+    peak_in_last_100 = 5
+    pivots = 640
+    corrected_pivots = 20
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 44
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 13
+    peak_in_last_100 = 5
+    pivots = 640
+    corrected_pivots = 13
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x171498
+    sample_ns_before_alarm = 0x00
+    cycle = 45
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 1
+    correction_solves = 23
+    peak_in_last_100 = 8
+    pivots = 640
+    corrected_pivots = 23
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 46
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 12
+    peak_in_last_100 = 4
+    pivots = 640
+    corrected_pivots = 12
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x55661c
+    sample_ns_before_alarm = 0x00
+    cycle = 47
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 3
+    correction_solves = 61
+    peak_in_last_100 = 20
+    pivots = 640
+    corrected_pivots = 61
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x0116e094
+    sample_ns_before_alarm = 0x00
+    cycle = 48
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 9
+    correction_solves = 155
+    peak_in_last_100 = 34
+    pivots = 640
+    corrected_pivots = 155
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x40ad08
+    sample_ns_before_alarm = 0x00
+    cycle = 49
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 2
+    correction_solves = 33
+    peak_in_last_100 = 13
+    pivots = 640
+    corrected_pivots = 33
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 50
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 303
+    corrected_pivots = 0
+    [[btran_monitor.cycles]]
+    samples_before_alarm = 0
+    sample_ns = 0x00
+    sample_ns_before_alarm = 0x00
+    cycle = 54
+    first_alarm_pivot = 0
+    first_alarm_age = -1
+    samples = 0
+    correction_solves = 0
+    peak_in_last_100 = 0
+    pivots = 1
+    corrected_pivots = 0
+
+[core_options]
+presolve_column_dominance = "false"
+native_pivot_policy = ":default"
+simplex_strategy = ":legacy"
+basis_refactorization = ":native"
+time_limit = "Inf"
+partial_pricing = "false"
+scaling = ":auto"
+presolve_row_sparsification = "false"
+dual_row_adapter = "false"
+zero_tolerance = "1.0e-12"
+primal_tolerance = "1.0e-7"
+iteration_limit = "9223372036854775807"
+pricing = ":steepest_edge"
+log_level = "Debug"
+verbose = "false"
+algorithm = ":dual"
+presolve = "true"
+presolve_column_merging = "false"
+dual_tolerance = "1.0e-7"
+refactorization_interval = "640"
+
+[spike]
+new_retained_numeric_plain_bytes = 0
+enabled = true
+audit = false
+audit_scratch_bytes = 0
+
+    [spike.counts]
+
+[fused_source_checks]
+original_canonical_finite_diagonal_predicates = true
+existing_backend_constructor_inverse = true
+original_scaling_helper_and_unit_lower_predicate = true
+cold_factory_and_atomic_refactor_only = true
+
+[order_source_checks]
+complete-eliminate-inverse-order-consumer = true
+transpose-original-branches-preserved = true
+complete-setter-inverse-order-consumer = true
+affected-union-original-inverse = true
+complete-native-inverse-order-consumer = true
+
+[fused_build]
+samples = []
+enabled = true
+audit = false
+new_retained_numeric_bytes = 0
+
+    [fused_build.counts]
+
+[upper_diagonal_shortcut]
+checked_diagonals = 0
+negative_stores_kept = 0
+positive_stores_omitted = 0
+audited = false
+sparse_calls = 0

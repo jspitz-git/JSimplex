@@ -1,0 +1,195 @@
+{
+  "complete": true,
+  "cpu": 2,
+  "head": "35f1e0c52635ec09d6837a0f1c97d575d162af4a",
+  "pairs": [
+    {
+      "order": [
+        "reference",
+        "fused"
+      ],
+      "runs": {
+        "reference": {
+          "seconds": 3984.503265611,
+          "gc_seconds": 149.180092938,
+          "allocations": 2201033255,
+          "allocated_bytes": 342644470736,
+          "peak_rss_bytes": 4175306752,
+          "warmup_seconds": 25.878150266,
+          "compile_seconds": 0.013542501,
+          "iterations": 172925,
+          "refactorizations": 744,
+          "timing": {
+            "arm": "reference",
+            "calls": 172891,
+            "fused_calls": 0,
+            "suffix_ns": 13191700,
+            "rotation_updates": 0,
+            "swap_limited_updates": 0,
+            "growth_checks": 0,
+            "columns": 59381488012,
+            "cache_hits": 172517,
+            "prepare_ns": 2300168714,
+            "fixtures": 48,
+            "support_ns": 359913400,
+            "upper_ns": 584421515205,
+            "full_rebuilds": 0,
+            "boundary_ns": 0,
+            "fused_columns": 0
+          },
+          "report_sha256": "320ebf364a1606207b993835abd117ea9978e113660284e6efe99cfd02c3aa4f",
+          "trace_sha256": "41a878b7fbab571eabdc3d11877cead060a05104f52f22195d0e6b2d7bf05582",
+          "upper_seconds": 584.421515205,
+          "maintenance_seconds": 2.673273814,
+          "boundary_seconds": 0.0,
+          "fused_column_share": 0.0,
+          "trace_records": 2883
+        },
+        "fused": {
+          "seconds": 3902.262623117,
+          "gc_seconds": 148.623847812,
+          "allocations": 2201033235,
+          "allocated_bytes": 342645406208,
+          "peak_rss_bytes": 4137615360,
+          "warmup_seconds": 26.237113695,
+          "compile_seconds": 0.012793801,
+          "iterations": 172925,
+          "refactorizations": 744,
+          "timing": {
+            "arm": "fused",
+            "calls": 172891,
+            "fused_calls": 172517,
+            "suffix_ns": 19582100,
+            "rotation_updates": 99694,
+            "swap_limited_updates": 72025,
+            "growth_checks": 8214299,
+            "columns": 59381488012,
+            "cache_hits": 172517,
+            "prepare_ns": 2285307990,
+            "fixtures": 48,
+            "support_ns": 504836198,
+            "upper_ns": 572045151698,
+            "full_rebuilds": 801,
+            "boundary_ns": 186460498,
+            "fused_columns": 16769640094
+          },
+          "report_sha256": "881730b37c2c2629bf5ef6198e02e3ec0c427278903863f962f4c78b265ca423",
+          "trace_sha256": "41a878b7fbab571eabdc3d11877cead060a05104f52f22195d0e6b2d7bf05582",
+          "upper_seconds": 572.045151698,
+          "maintenance_seconds": 2.809726288,
+          "boundary_seconds": 0.186460498,
+          "fused_column_share": 0.28240518477090265,
+          "trace_records": 2883
+        }
+      },
+      "changes": {
+        "maintenance_seconds": {
+          "delta": 0.13645247399999993,
+          "pct": 5.1043208999166145
+        },
+        "upper_seconds": {
+          "delta": -12.376363506999951,
+          "pct": -2.1177118201506695
+        },
+        "seconds": {
+          "delta": -82.24064249399999,
+          "pct": -2.064012425433137
+        }
+      }
+    },
+    {
+      "order": [
+        "fused",
+        "reference"
+      ],
+      "runs": {
+        "fused": {
+          "seconds": 3897.671259417,
+          "gc_seconds": 148.833785928,
+          "allocations": 2201033251,
+          "allocated_bytes": 342645654368,
+          "peak_rss_bytes": 4184567808,
+          "warmup_seconds": 25.971869604,
+          "compile_seconds": 0.0112431,
+          "iterations": 172925,
+          "refactorizations": 744,
+          "timing": {
+            "arm": "fused",
+            "calls": 172891,
+            "fused_calls": 172517,
+            "suffix_ns": 17791899,
+            "rotation_updates": 99694,
+            "swap_limited_updates": 72021,
+            "growth_checks": 8213665,
+            "columns": 59381488012,
+            "cache_hits": 172517,
+            "prepare_ns": 2361275018,
+            "fixtures": 48,
+            "support_ns": 466025197,
+            "upper_ns": 577284992491,
+            "full_rebuilds": 806,
+            "boundary_ns": 180553500,
+            "fused_columns": 16785816412
+          },
+          "report_sha256": "39145ac410bcb41549148dc60624adcf59d0e1f379d4db4e33c6da4ca0511bd9",
+          "trace_sha256": "41a878b7fbab571eabdc3d11877cead060a05104f52f22195d0e6b2d7bf05582",
+          "upper_seconds": 577.284992491,
+          "maintenance_seconds": 2.845092114,
+          "boundary_seconds": 0.1805535,
+          "fused_column_share": 0.2826775982543224,
+          "trace_records": 2883
+        },
+        "reference": {
+          "seconds": 3901.646374173,
+          "gc_seconds": 150.073649856,
+          "allocations": 2201033213,
+          "allocated_bytes": 342644892896,
+          "peak_rss_bytes": 4210982912,
+          "warmup_seconds": 25.542544626,
+          "compile_seconds": 0.012997897,
+          "iterations": 172925,
+          "refactorizations": 744,
+          "timing": {
+            "arm": "reference",
+            "calls": 172891,
+            "fused_calls": 0,
+            "suffix_ns": 13586701,
+            "rotation_updates": 0,
+            "swap_limited_updates": 0,
+            "growth_checks": 0,
+            "columns": 59381488012,
+            "cache_hits": 172517,
+            "prepare_ns": 2309434870,
+            "fixtures": 48,
+            "support_ns": 384326906,
+            "upper_ns": 589676287004,
+            "full_rebuilds": 0,
+            "boundary_ns": 0,
+            "fused_columns": 0
+          },
+          "report_sha256": "f213672ef71c985d7f67cf9676aa58eec97e70db97e3c0840903a1ac6cecebbe",
+          "trace_sha256": "41a878b7fbab571eabdc3d11877cead060a05104f52f22195d0e6b2d7bf05582",
+          "upper_seconds": 589.676287004,
+          "maintenance_seconds": 2.707348477,
+          "boundary_seconds": 0.0,
+          "fused_column_share": 0.0,
+          "trace_records": 2883
+        }
+      },
+      "changes": {
+        "maintenance_seconds": {
+          "delta": 0.1377436369999998,
+          "pct": 5.087769017183663
+        },
+        "upper_seconds": {
+          "delta": -12.391294512999934,
+          "pct": -2.1013723607501755
+        },
+        "seconds": {
+          "delta": -3.975114756000039,
+          "pct": -0.1018830097548884
+        }
+      }
+    }
+  ]
+}

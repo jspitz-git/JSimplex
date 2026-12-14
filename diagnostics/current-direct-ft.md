@@ -1,7 +1,14 @@
 # Aktuální prototyp přímého FT
 
 Aktuální experimentální verze je v
-[ft-paired-upper-singleton-suffix-integrated](ft-paired-upper-singleton-suffix-integrated/README.md).
+[ft-paired-upper-rotation-boundary-integrated](ft-paired-upper-rotation-boundary-integrated/README.md).
+
+Párový FTRAN může odložit dělení v ověřeném počátečním úseku
+jednopoložkových sloupců U až k výstupní permutaci. V sestupné
+substituci nejdřív proběhnou všechny ostatní sloupce. Hranice
+se posouvá podle ověřené rotace FT a zpřesňuje při existující
+obnově pole diagonál. Ztráta ověření, prázdný úsek a průběžný
+audit používají původní substituci a výstup.
 
 Párová substituce U používá ploché pole konečných nenulových
 diagonál jednopoložkových sloupců podle stabilního fyzického řádku.
@@ -80,9 +87,9 @@ přesné využití a řídkou větev BTRANu a adaptivní FTRAN. Proloženou cest
 volí `FT_PAIR_LAYOUT=interleaved`.
 
 Běžný vstup je
-[reproduce/direct-worker.jl](ft-paired-upper-singleton-suffix-integrated/reproduce/direct-worker.jl).
+[reproduce/direct-worker.jl](ft-paired-upper-rotation-boundary-integrated/reproduce/direct-worker.jl).
 Vstup pro ověření `medium.mps` je
-[reproduce/medium-worker.jl](ft-paired-upper-singleton-suffix-integrated/reproduce/medium-worker.jl).
+[reproduce/medium-worker.jl](ft-paired-upper-rotation-boundary-integrated/reproduce/medium-worker.jl).
 Přesné zdroje, konfigurace, audity a hashe jsou v
 [current-direct-ft.json](current-direct-ft.json).
 
@@ -105,23 +112,23 @@ zopakovalo v měřených párech 172 925 iterací, 744 refaktorizací,
 bitově shodný cíl, otisk primárního řešení a shodu všech 2 883
 kontrolních bodů. Ověření přebírá certifikaci této měřené větve
 po porovnání výpočetních definic a ověření vstupního programu.
-Koncová obnova snížila počet plných sestavení o 89 % a údržbu
-pole zkrátila o 18,21 s a 18,07 s. Časy celého řešení klesly o
-1,95 % a 0,91 % v obou obrácených párech.
-[Ověření vstupů a certifikace](ft-paired-upper-singleton-suffix-integrated/results/integration-verification.json)
-· [Měřené páry na medium.mps](ft-paired-upper-singleton-suffix-full/results/summary.json)
+Sloučení ušetřilo 12,24 s a 12,25 s v substituci U, výstupu a
+údržbě pole s hranicí dohromady. Celé časy se ve dvou obrácených
+párech zkrátily o 82,24 s a 3,98 s.
+[Ověření vstupů a certifikace](ft-paired-upper-rotation-boundary-integrated/results/integration-verification.json)
+· [Měřené páry na medium.mps](ft-paired-upper-rotation-boundary-full/README.md)
 
 ## Navazující měření
 
 Při shodných zdrojích, vstupu a nastavení lze převzít audit s hashem
 v aktuálním manifestu. Výkonnostní srovnání použije čerstvá měření v obrácených
 párech. Předchozí manifest je v
-[archivované referenci](ft-paired-upper-singleton-suffix-integrated/previous-prototype.json).
+[archivované referenci](ft-paired-upper-rotation-boundary-integrated/previous-prototype.json).
 
 ## Monitor korekcí BTRANu
 
 Diagnostiku zapnete použitím
-[`reproduce/ft-monitor-worker.jl`](ft-paired-upper-singleton-suffix-integrated/reproduce/ft-monitor-worker.jl)
+[`reproduce/ft-monitor-worker.jl`](ft-paired-upper-rotation-boundary-integrated/reproduce/ft-monitor-worker.jl)
 se stejnými argumenty a nastavením jako pro běžný vstup. Výchozí režim
 `passive` pouze pozoruje. Volba `FT_BTRAN_MONITOR_MODE=refactor`
 refaktorizuje při první výstraze v každém cyklu. Výsledný TOML obsahuje
@@ -137,7 +144,7 @@ a uložené běhy aktuálního i předchozího prototypu. Ověří také podklad
 obou párů na `medium.mps`.
 
 ```sh
-python3 -B diagnostics/ft-paired-upper-singleton-suffix-integrated/reproduce/audit.py
+python3 -B diagnostics/ft-paired-upper-rotation-boundary-integrated/reproduce/audit.py
 ```
 
 Kopii repozitáře můžete umístit na libovolnou cestu. Ověřovací skript
