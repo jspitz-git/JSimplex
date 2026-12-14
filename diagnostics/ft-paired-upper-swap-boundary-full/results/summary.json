@@ -1,0 +1,195 @@
+{
+  "complete": true,
+  "cpu": 2,
+  "head": "ff8e3958338d06b4ab68705bb4a88729458077b9",
+  "pairs": [
+    {
+      "order": [
+        "reference",
+        "candidate"
+      ],
+      "runs": {
+        "reference": {
+          "seconds": 3961.290157534,
+          "gc_seconds": 158.202592645,
+          "allocations": 2201033884,
+          "allocated_bytes": 342645094864,
+          "peak_rss_bytes": 4121878528,
+          "warmup_seconds": 26.615074336,
+          "compile_seconds": 0.014689891,
+          "iterations": 172925,
+          "refactorizations": 744,
+          "timing": {
+            "arm": "reference",
+            "calls": 172891,
+            "fused_calls": 172517,
+            "suffix_ns": 19835200,
+            "growth_checks": 8215310,
+            "columns": 59381488012,
+            "swap_updates": 72028,
+            "cache_hits": 172517,
+            "prepare_ns": 2363427504,
+            "support_ns": 489579598,
+            "upper_ns": 583960065439,
+            "boundary_updates": 171722,
+            "boundary_ns": 147952801,
+            "fused_columns": 16773969162
+          },
+          "report_sha256": "f3784d4fdb12b95f8762039533a7bac5f5fc1e680c3eb1d13231c78b32853ac4",
+          "trace_sha256": "41a878b7fbab571eabdc3d11877cead060a05104f52f22195d0e6b2d7bf05582",
+          "upper_seconds": 583.960065439,
+          "maintenance_seconds": 2.872842302,
+          "boundary_seconds": 0.147952801,
+          "fused_column_share": 0.2824780874236473,
+          "trace_records": 2883
+        },
+        "candidate": {
+          "seconds": 3885.709760673,
+          "gc_seconds": 148.656751432,
+          "allocations": 2201033228,
+          "allocated_bytes": 342645878304,
+          "peak_rss_bytes": 4249239552,
+          "warmup_seconds": 25.761395885,
+          "compile_seconds": 0.0129346,
+          "iterations": 172925,
+          "refactorizations": 744,
+          "timing": {
+            "arm": "candidate",
+            "calls": 172891,
+            "fused_calls": 172517,
+            "suffix_ns": 18972300,
+            "growth_checks": 171718,
+            "columns": 59381488012,
+            "swap_updates": 72024,
+            "cache_hits": 172517,
+            "prepare_ns": 2353052899,
+            "support_ns": 488453701,
+            "upper_ns": 545143123411,
+            "boundary_updates": 171718,
+            "boundary_ns": 115787398,
+            "fused_columns": 49729986856
+          },
+          "report_sha256": "54765b5e9ff8f26c16b181ba0eff61520f4674e8d1be64be32bb25144f79a360",
+          "trace_sha256": "41a878b7fbab571eabdc3d11877cead060a05104f52f22195d0e6b2d7bf05582",
+          "upper_seconds": 545.143123411,
+          "maintenance_seconds": 2.8604789,
+          "boundary_seconds": 0.115787398,
+          "fused_column_share": 0.8374661619451235,
+          "trace_records": 2883
+        }
+      },
+      "changes": {
+        "maintenance_seconds": {
+          "delta": -0.012363402000000079,
+          "pct": -0.43035435642927444
+        },
+        "boundary_seconds": {
+          "delta": -0.032165402999999995,
+          "pct": -21.740313655839472
+        },
+        "upper_seconds": {
+          "delta": -38.81694202799997,
+          "pct": -6.647191190859736
+        },
+        "seconds": {
+          "delta": -75.58039686100028,
+          "pct": -1.9079742673546285
+        }
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "reference"
+      ],
+      "runs": {
+        "candidate": {
+          "seconds": 3938.617573534,
+          "gc_seconds": 158.068116403,
+          "allocations": 2201033213,
+          "allocated_bytes": 342645191168,
+          "peak_rss_bytes": 3976609792,
+          "warmup_seconds": 25.767274952,
+          "compile_seconds": 0.0133182,
+          "iterations": 172925,
+          "refactorizations": 744,
+          "timing": {
+            "arm": "candidate",
+            "calls": 172891,
+            "fused_calls": 172517,
+            "suffix_ns": 20067640,
+            "growth_checks": 171725,
+            "columns": 59381488012,
+            "swap_updates": 72031,
+            "cache_hits": 172517,
+            "prepare_ns": 2420270102,
+            "support_ns": 490761728,
+            "upper_ns": 559003814731,
+            "boundary_updates": 171725,
+            "boundary_ns": 111813335,
+            "fused_columns": 49729986856
+          },
+          "report_sha256": "f858d892ddda4c807e38f9eca4d681c96f8e2d4f73f2f9f1b0616fc7257c70ac",
+          "trace_sha256": "41a878b7fbab571eabdc3d11877cead060a05104f52f22195d0e6b2d7bf05582",
+          "upper_seconds": 559.003814731,
+          "maintenance_seconds": 2.93109947,
+          "boundary_seconds": 0.111813335,
+          "fused_column_share": 0.8374661619451235,
+          "trace_records": 2883
+        },
+        "reference": {
+          "seconds": 3974.850711323,
+          "gc_seconds": 156.952876031,
+          "allocations": 2201033240,
+          "allocated_bytes": 342645409072,
+          "peak_rss_bytes": 3787026432,
+          "warmup_seconds": 26.254421837,
+          "compile_seconds": 0.0139346,
+          "iterations": 172925,
+          "refactorizations": 744,
+          "timing": {
+            "arm": "reference",
+            "calls": 172891,
+            "fused_calls": 172517,
+            "suffix_ns": 18364799,
+            "growth_checks": 8212158,
+            "columns": 59381488012,
+            "swap_updates": 72026,
+            "cache_hits": 172517,
+            "prepare_ns": 2412823334,
+            "support_ns": 492084299,
+            "upper_ns": 590511832481,
+            "boundary_updates": 171720,
+            "boundary_ns": 164392997,
+            "fused_columns": 16788669384
+          },
+          "report_sha256": "b65c643bae346b52fa1c267dc27675a6776a6b127ef84cd411727d9b73824122",
+          "trace_sha256": "41a878b7fbab571eabdc3d11877cead060a05104f52f22195d0e6b2d7bf05582",
+          "upper_seconds": 590.511832481,
+          "maintenance_seconds": 2.923272432,
+          "boundary_seconds": 0.164392997,
+          "fused_column_share": 0.2827256430591179,
+          "trace_records": 2883
+        }
+      },
+      "changes": {
+        "maintenance_seconds": {
+          "delta": 0.007827037999999842,
+          "pct": 0.2677491811683419
+        },
+        "boundary_seconds": {
+          "delta": -0.05257966200000001,
+          "pct": -31.984125211854376
+        },
+        "upper_seconds": {
+          "delta": -31.508017750000022,
+          "pct": -5.335713192675751
+        },
+        "seconds": {
+          "delta": -36.23313778900001,
+          "pct": -0.9115597143254717
+        }
+      }
+    }
+  ]
+}

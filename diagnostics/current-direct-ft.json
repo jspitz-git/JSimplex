@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "status": "current_experimental_direct_ft_prototype",
-  "designated_utc": "2026-12-14T08:03:40.525709+00:00",
-  "authorization": "User requested integration of the measured division and output fusion with maintained boundary",
+  "designated_utc": "2026-12-14T15:54:16.374062+00:00",
+  "authorization": "User requested integration of the measured boundary retention after certified FT row swaps",
   "paths_relative_to": "repository root",
-  "suite": "diagnostics/ft-paired-upper-rotation-boundary-integrated",
+  "suite": "diagnostics/ft-paired-upper-swap-boundary-integrated",
   "selected_variant": "candidate",
   "entrypoint": {
-    "path": "diagnostics/ft-paired-upper-rotation-boundary-integrated/reproduce/direct-worker.jl",
-    "sha256": "69cdf41a6640752b6eccb68d4e72a836f436539dd6a88285c20cd901b6e270c3"
+    "path": "diagnostics/ft-paired-upper-swap-boundary-integrated/reproduce/direct-worker.jl",
+    "sha256": "15422104907c2b2b581061d1e20cae882e87a381d1dc259cbeec1b4c3bf94b62"
   },
   "working_project": "diagnostics/ft-ftran-history-integrated/snapshot",
   "source_manifests": {
     "sources.json": {
-      "path": "diagnostics/ft-paired-upper-rotation-boundary-integrated/sources.json",
-      "sha256": "e787801931e2acc63cc8f6e628e30768d420324d5b3f3c1730bed3aba9f500aa"
+      "path": "diagnostics/ft-paired-upper-swap-boundary-integrated/sources.json",
+      "sha256": "aefb7e8daaec99948abe1ee053dfe3e8172db5947e4ef9e12f8432b47b9a4417"
     },
     "references.json": {
-      "path": "diagnostics/ft-paired-upper-rotation-boundary-integrated/references.json",
-      "sha256": "dd23d86b8fc023996c30d68daf1fcbcc9872943465ba0bfdac706094df51d650"
+      "path": "diagnostics/ft-paired-upper-swap-boundary-integrated/references.json",
+      "sha256": "6962cf69f8130cfb1053f7e5bd4f2bded44447c497e38bbde3e321be0b1e74a4"
     }
   },
   "candidate_definition": [
@@ -129,6 +129,10 @@
     {
       "path": "diagnostics/ft-paired-upper-rotation-boundary-integrated/reproduce/fusion-loader.jl",
       "sha256": "deac260346a07c656c80d8a2590ddc16b22b854558707ca6eb748137e4880ff1"
+    },
+    {
+      "path": "diagnostics/ft-paired-upper-swap-boundary-integrated/reproduce/swap-boundary-loader.jl",
+      "sha256": "92859fc1d9406ad51414171a1f5d50dae4df396bbdb4ab6e300ea3f6a6a4db30"
     }
   ],
   "kernel_directory": "diagnostics/ft-ftran-history-integrated/kernel",
@@ -162,8 +166,8 @@
   },
   "reusable_audits": {
     "afiro": {
-      "path": "diagnostics/ft-paired-upper-rotation-boundary-integrated/results/afiro-240-audit.toml",
-      "sha256": "fa04956ab4e11fe19e5c6111a3a762fdfed8a7e7068acd4ef6b027119baf017c",
+      "path": "diagnostics/ft-paired-upper-swap-boundary-integrated/results/afiro-240-audit.toml",
+      "sha256": "6a7b2aeeb574b20959fa604ede59636d3dffec61d8383dbbc204faf0c2bdcbed",
       "status": "OPTIMAL",
       "input_sha256": "28c80012b6e7da7df5d2e1e7220ee26e4f684a34b6958f77b14f0277225d65fd",
       "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
@@ -244,13 +248,14 @@
       "paired_upper_singleton_cache_elements": 19,
       "paired_upper_singleton_suffix": true,
       "paired_upper_output_fusion": true,
+      "paired_upper_swap_boundary": true,
       "start_receipt": {
-        "path": "diagnostics/ft-paired-upper-rotation-boundary-integrated/results/afiro-240-audit.started.json",
-        "sha256": "3348dd0c1e9f454274a93f9d67ae902b391059c3d1c7280c85127632528f2658"
+        "path": "diagnostics/ft-paired-upper-swap-boundary-integrated/results/afiro-240-audit.started.json",
+        "sha256": "5e9a8426f6219e8af800454e25e4e410a019b91c2920b07d534f7c3e0d751397"
       },
       "process_receipt": {
-        "path": "diagnostics/ft-paired-upper-rotation-boundary-integrated/results/afiro-240-audit.process.json",
-        "sha256": "24067a3ba02ec4d3422461ce96f0d795a769820f53126bbfde51414bf3f87910"
+        "path": "diagnostics/ft-paired-upper-swap-boundary-integrated/results/afiro-240-audit.process.json",
+        "sha256": "0a96d10568b6ec8bd7c8f3749bb368a31783348d0de1f8c297198b794a60a9be"
       },
       "recorded_variant": "candidate",
       "cpu": 4,
@@ -258,8 +263,8 @@
       "audited_paired_solves": 9
     },
     "sc50a": {
-      "path": "diagnostics/ft-paired-upper-rotation-boundary-integrated/results/sc50a-240-audit.toml",
-      "sha256": "9e347bd1faa21c5dfe28905e0073178e3a95b5421c5c2ac9afdf00ba56f35add",
+      "path": "diagnostics/ft-paired-upper-swap-boundary-integrated/results/sc50a-240-audit.toml",
+      "sha256": "6d977858dce3702154a4bcfbc8bad6ae7dd70ae3d1aa121d1a36c5cf68dcebcf",
       "status": "OPTIMAL",
       "input_sha256": "c4571004af37a0c7d49099f8fcc513885401784d32f712bf44e014e40348c521",
       "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
@@ -340,13 +345,14 @@
       "paired_upper_singleton_cache_elements": 43,
       "paired_upper_singleton_suffix": true,
       "paired_upper_output_fusion": true,
+      "paired_upper_swap_boundary": true,
       "start_receipt": {
-        "path": "diagnostics/ft-paired-upper-rotation-boundary-integrated/results/sc50a-240-audit.started.json",
-        "sha256": "1c9c0e580f21aad7c9245e60c6f1e0e5de8999f3542eb0ec139b358d0b1b50be"
+        "path": "diagnostics/ft-paired-upper-swap-boundary-integrated/results/sc50a-240-audit.started.json",
+        "sha256": "4dac9ef632cd800084235056bed8d4bf93483e7d0fc0ca243f4b5f2a3f184661"
       },
       "process_receipt": {
-        "path": "diagnostics/ft-paired-upper-rotation-boundary-integrated/results/sc50a-240-audit.process.json",
-        "sha256": "79e111ea9a975f228795a03ce83c5718a9461199fdfa9384861b878f1eace303"
+        "path": "diagnostics/ft-paired-upper-swap-boundary-integrated/results/sc50a-240-audit.process.json",
+        "sha256": "9ad8e760a5a98ed65f12d72243df79defacc0ec549ddda93095d51ded9aeb2d5"
       },
       "recorded_variant": "candidate",
       "cpu": 4,
@@ -354,8 +360,8 @@
       "audited_paired_solves": 33
     },
     "runtime": {
-      "path": "diagnostics/ft-paired-upper-rotation-boundary-integrated/results/runtime-240-audit.toml",
-      "sha256": "4cd6d921a8a42763ad7d69b5ae396caf9a3faf7a9ea85e12a24a9f11976133a9",
+      "path": "diagnostics/ft-paired-upper-swap-boundary-integrated/results/runtime-240-audit.toml",
+      "sha256": "b3ce12ecf8188c62f8aadcb6a061f217aed09ff6bb6898e3f491dc493af838bc",
       "status": "OPTIMAL",
       "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
       "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
@@ -436,13 +442,14 @@
       "paired_upper_singleton_cache_elements": 22351,
       "paired_upper_singleton_suffix": true,
       "paired_upper_output_fusion": true,
+      "paired_upper_swap_boundary": true,
       "start_receipt": {
-        "path": "diagnostics/ft-paired-upper-rotation-boundary-integrated/results/runtime-240-audit.started.json",
-        "sha256": "13e8aa815b070bceab26cb7c301d71d53794a6bf0f81426477ee2d90e2683ffc"
+        "path": "diagnostics/ft-paired-upper-swap-boundary-integrated/results/runtime-240-audit.started.json",
+        "sha256": "a2bee708d88662d28ba8a78aed049c5d728d3c49ee5f62a12e28b9290618da4a"
       },
       "process_receipt": {
-        "path": "diagnostics/ft-paired-upper-rotation-boundary-integrated/results/runtime-240-audit.process.json",
-        "sha256": "3ca1d5ae3508f91029c66dbfd29d42bd6d3468ec58e38683b2d74fc79959ea1d"
+        "path": "diagnostics/ft-paired-upper-swap-boundary-integrated/results/runtime-240-audit.process.json",
+        "sha256": "8794db3fe3749b59458d4f96391e97bdff88e45e8b32560a01d3dccf736a68ae"
       },
       "recorded_variant": "candidate",
       "cpu": 2,
@@ -452,24 +459,24 @@
   },
   "evidence": {
     "verification": {
-      "path": "diagnostics/ft-paired-upper-rotation-boundary-integrated/results/integration-verification.json",
-      "sha256": "3e5986426aee522d27c81187f24f2e2d354b851c7ffefec244010ee6317b716b"
+      "path": "diagnostics/ft-paired-upper-swap-boundary-integrated/results/integration-verification.json",
+      "sha256": "4ce2bf3a34fa77015dc4b6945ab3a1282b6f1789e812bc7b3b02c0fc1aefffea"
     },
     "medium_certificate": {
-      "path": "diagnostics/ft-paired-upper-rotation-boundary-full/results/medium-fused-2.toml",
-      "sha256": "39145ac410bcb41549148dc60624adcf59d0e1f379d4db4e33c6da4ca0511bd9"
+      "path": "diagnostics/ft-paired-upper-swap-boundary-full/results/medium-candidate-2.toml",
+      "sha256": "f858d892ddda4c807e38f9eca4d681c96f8e2d4f73f2f9f1b0616fc7257c70ac"
     },
     "medium_pivot_trace": {
-      "path": "diagnostics/ft-paired-upper-rotation-boundary-full/results/medium-fused-2.toml.trajectory.tsv",
+      "path": "diagnostics/ft-paired-upper-swap-boundary-full/results/medium-candidate-2.toml.trajectory.tsv",
       "sha256": "41a878b7fbab571eabdc3d11877cead060a05104f52f22195d0e6b2d7bf05582"
     },
     "whole_solve_comparison": {
-      "path": "diagnostics/ft-paired-upper-rotation-boundary-full/results/summary.json",
-      "sha256": "f128a0e37128f0903293f812cc2892f0e8fb01274a9ae39e2ba8ff404c663519"
+      "path": "diagnostics/ft-paired-upper-swap-boundary-full/results/summary.json",
+      "sha256": "101c1cff628ae605ee470b1fac585829cbc671ba1b56483b73014c4b709af20f"
     },
     "medium_prefix": {
-      "path": "diagnostics/ft-paired-upper-rotation-boundary-integrated/results/medium-prefix.toml",
-      "sha256": "2bb110c17c6eff169b19b389529b01944e2771796908230a6a307ae2b3c0104d",
+      "path": "diagnostics/ft-paired-upper-swap-boundary-integrated/results/medium-prefix.toml",
+      "sha256": "ac445c30fe29bdfab2a8b311abfe96d92e16e24f98b965798c6cf543a3472a17",
       "status": "ITERATION_LIMIT",
       "input_sha256": "79c374a584b1463305cf4b0faee8920d0364df2dd5d0468a44ab58d9e9d49dc0",
       "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 2400, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
@@ -547,86 +554,87 @@
       "paired_upper_singleton_cache_elements": 343462,
       "paired_upper_singleton_suffix": true,
       "paired_upper_output_fusion": true,
+      "paired_upper_swap_boundary": true,
       "fusion_calls": 2400,
       "fusion_oracle_checks": 25,
       "start_receipt": {
-        "path": "diagnostics/ft-paired-upper-rotation-boundary-integrated/results/medium-prefix.started.json",
-        "sha256": "23b634d133a71f2bbd965faf49eea01c89d55fb12d9caac42ff71374176a6b6b"
+        "path": "diagnostics/ft-paired-upper-swap-boundary-integrated/results/medium-prefix.started.json",
+        "sha256": "d814d3f494a4f5a1ff4f40321fa6d0c80884ee136a37153205616b4e9eca8fbc"
       },
       "process_receipt": {
-        "path": "diagnostics/ft-paired-upper-rotation-boundary-integrated/results/medium-prefix.process.json",
-        "sha256": "440b1b556d38655cb8df1a8f1de7a017b06723d35d7f5f3af9f09ac8f459d6bd"
+        "path": "diagnostics/ft-paired-upper-swap-boundary-integrated/results/medium-prefix.process.json",
+        "sha256": "6fbd16a8fdf0768b03361f9ce165cdd6cc2b2352a45363f3732002c08df08209"
       },
       "recorded_variant": "candidate",
       "cpu": 5,
       "trajectory": {
-        "path": "diagnostics/ft-paired-upper-rotation-boundary-integrated/results/medium-prefix.toml.trajectory.tsv",
+        "path": "diagnostics/ft-paired-upper-swap-boundary-integrated/results/medium-prefix.toml.trajectory.tsv",
         "sha256": "ccbac4c1f70d1f51a575ca27cc08b2387ffb546849e0beb05349005b0167b4f8",
         "records": 40
       }
     },
     "matching_solve_transforms": {
-      "path": "diagnostics/ft-paired-upper-rotation-boundary-integrated/reproduce/compare-live.jl",
-      "sha256": "6e5fcc88ba163c2521e5228d891e1ad1b0d31a45b71ddd61d2c992d01dc7c5fa"
+      "path": "diagnostics/ft-paired-upper-swap-boundary-integrated/reproduce/compare-live.jl",
+      "sha256": "6b62503a095c2a529ff89b30678cd9a4c7a40f3d8b0dbee88cea6d47d6cc0a7d"
     },
     "interpretation": {
-      "path": "diagnostics/ft-paired-upper-rotation-boundary-integrated/README.md",
-      "sha256": "6aef34e223fd884dbceba7334467241383c52d681d71ee2b311914bc719adea9"
+      "path": "diagnostics/ft-paired-upper-swap-boundary-integrated/README.md",
+      "sha256": "0d49a46f09ac215198835b958a2345ad871d7ab48d2bd8b6cfb46d1c8692c13f"
     },
     "designator": {
-      "path": "diagnostics/ft-paired-upper-rotation-boundary-integrated/designate.py",
-      "sha256": "476dc999ba50a15618cdc272fbecacd81e98e53f2c4a584e8fee717e40c6a63b"
+      "path": "diagnostics/ft-paired-upper-swap-boundary-integrated/designate.py",
+      "sha256": "5cfa9da90e3b0e313c2c0ec454b9de881ecdbb7c9a6e927872bf0db2afac793c"
     }
   },
   "last_comparison": {
     "scope": "Two sequential reversed whole-solve medium FT/240 pairs",
     "whole_solve_timing_run": true,
     "evidence": {
-      "path": "diagnostics/ft-paired-upper-rotation-boundary-full/results/summary.json",
-      "sha256": "f128a0e37128f0903293f812cc2892f0e8fb01274a9ae39e2ba8ff404c663519"
+      "path": "diagnostics/ft-paired-upper-swap-boundary-full/results/summary.json",
+      "sha256": "101c1cff628ae605ee470b1fac585829cbc671ba1b56483b73014c4b709af20f"
     },
     "medium_pairs": [
       {
         "order": [
           "reference",
-          "fused"
+          "candidate"
         ],
-        "reference_seconds": 3984.503265611,
-        "reference_upper_seconds": 584.421515205,
-        "reference_maintenance_seconds": 2.673273814,
-        "reference_boundary_seconds": 0.0,
-        "reference_fused_column_share": 0.0,
-        "candidate_seconds": 3902.262623117,
-        "candidate_upper_seconds": 572.045151698,
-        "candidate_maintenance_seconds": 2.809726288,
-        "candidate_boundary_seconds": 0.186460498,
-        "candidate_fused_column_share": 0.28240518477090265
+        "reference_seconds": 3961.290157534,
+        "reference_upper_seconds": 583.960065439,
+        "reference_maintenance_seconds": 2.872842302,
+        "reference_boundary_seconds": 0.147952801,
+        "reference_fused_column_share": 0.2824780874236473,
+        "candidate_seconds": 3885.709760673,
+        "candidate_upper_seconds": 545.143123411,
+        "candidate_maintenance_seconds": 2.8604789,
+        "candidate_boundary_seconds": 0.115787398,
+        "candidate_fused_column_share": 0.8374661619451235
       },
       {
         "order": [
-          "fused",
+          "candidate",
           "reference"
         ],
-        "reference_seconds": 3901.646374173,
-        "reference_upper_seconds": 589.676287004,
-        "reference_maintenance_seconds": 2.707348477,
-        "reference_boundary_seconds": 0.0,
-        "reference_fused_column_share": 0.0,
-        "candidate_seconds": 3897.671259417,
-        "candidate_upper_seconds": 577.284992491,
-        "candidate_maintenance_seconds": 2.845092114,
-        "candidate_boundary_seconds": 0.1805535,
-        "candidate_fused_column_share": 0.2826775982543224
+        "reference_seconds": 3974.850711323,
+        "reference_upper_seconds": 590.511832481,
+        "reference_maintenance_seconds": 2.923272432,
+        "reference_boundary_seconds": 0.164392997,
+        "reference_fused_column_share": 0.2827256430591179,
+        "candidate_seconds": 3938.617573534,
+        "candidate_upper_seconds": 559.003814731,
+        "candidate_maintenance_seconds": 2.93109947,
+        "candidate_boundary_seconds": 0.111813335,
+        "candidate_fused_column_share": 0.8374661619451235
       }
     ]
   },
   "audit_reuse_policy": "Reuse the pinned candidate audits as reference after verifying source/artifact hashes, input and numerical/solver settings. Do not repeat unchanged reference audits by default. Run fresh timed reference/candidate processes in reversed pairs for new measurements.",
-  "scope": "Experimental Float64 direct FT with fused paired U division and output permutation, a certified maintained singleton boundary, the original fallback and FT/240 default.",
+  "scope": "Experimental Float64 direct FT with fused paired U division and output permutation, a certified singleton boundary retained across certified rotations with working-row swaps, the original fallback and FT/240 default.",
   "production_integration": false,
   "new_numerical_runs": 8,
   "previous_prototype": {
-    "path": "diagnostics/ft-paired-upper-rotation-boundary-integrated/previous-prototype.json",
-    "sha256": "d6c547c64b66d490858bec943181b046193710ee6294a435f2cfc49c131769a7"
+    "path": "diagnostics/ft-paired-upper-swap-boundary-integrated/previous-prototype.json",
+    "sha256": "cc625fc2c4ea6cacde7a7c3c6d5a39a85e00b295eb5cdb145682b5d73e25d606"
   },
   "previous_whole_solve_comparison": {
     "scope": "fused FT BTRAN capture and history permutation",
@@ -654,8 +662,8 @@
   },
   "runtime_interval_audits": {
     "640": {
-      "path": "diagnostics/ft-paired-upper-rotation-boundary-integrated/results/runtime-640-audit.toml",
-      "sha256": "83161575f824f1bd78fbd4afd5ac79b246c9d4bccf296083240bfaec6c28b6dc",
+      "path": "diagnostics/ft-paired-upper-swap-boundary-integrated/results/runtime-640-audit.toml",
+      "sha256": "22df096ff2d98e9937695ea93c4166359f59a6c522afe38402e7795b881bd300",
       "status": "OPTIMAL",
       "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
       "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 640, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
@@ -736,13 +744,14 @@
       "paired_upper_singleton_cache_elements": 22351,
       "paired_upper_singleton_suffix": true,
       "paired_upper_output_fusion": true,
+      "paired_upper_swap_boundary": true,
       "start_receipt": {
-        "path": "diagnostics/ft-paired-upper-rotation-boundary-integrated/results/runtime-640-audit.started.json",
-        "sha256": "5ada0d61814ef62b2455967ed02b3a03422d75c85ed789f6704bce59322106b2"
+        "path": "diagnostics/ft-paired-upper-swap-boundary-integrated/results/runtime-640-audit.started.json",
+        "sha256": "b20c6ef95643c777310aeefd0a55f41109e1cbb40581c2635b4de4d5a5b13463"
       },
       "process_receipt": {
-        "path": "diagnostics/ft-paired-upper-rotation-boundary-integrated/results/runtime-640-audit.process.json",
-        "sha256": "8dc892fec2d3de33a3745e306289614e99a45863839c8da3fe9ed7912b5d6480"
+        "path": "diagnostics/ft-paired-upper-swap-boundary-integrated/results/runtime-640-audit.process.json",
+        "sha256": "03b5e59c4155066d881fa241ecfe3912b05c1aab1adf18b44cb733868f1f8d21"
       },
       "recorded_variant": "candidate",
       "cpu": 3,
@@ -754,50 +763,50 @@
     "scope": "Two sequential reversed whole-solve medium FT/240 pairs",
     "whole_solve_timing_run": true,
     "evidence": {
-      "path": "diagnostics/ft-paired-upper-singleton-suffix-full/results/summary.json",
-      "sha256": "542c6c3abf1f49d637a5ca5fabe1095dc59f01f905fcf975103e949eecf5f774"
+      "path": "diagnostics/ft-paired-upper-rotation-boundary-full/results/summary.json",
+      "sha256": "f128a0e37128f0903293f812cc2892f0e8fb01274a9ae39e2ba8ff404c663519"
     },
     "medium_pairs": [
       {
         "order": [
           "reference",
-          "suffix"
+          "fused"
         ],
-        "reference_seconds": 4025.320244245,
-        "reference_upper_seconds": 472.317821156,
-        "reference_full_builds": 7381,
-        "reference_maintenance_seconds": 20.891871567,
-        "reference_rescanned_columns": 2535093022,
-        "candidate_seconds": 3946.99799695,
-        "candidate_upper_seconds": 473.263683497,
-        "candidate_full_builds": 801,
-        "candidate_maintenance_seconds": 2.683003422,
-        "candidate_rescanned_columns": 275337344
+        "reference_seconds": 3984.503265611,
+        "reference_upper_seconds": 584.421515205,
+        "reference_maintenance_seconds": 2.673273814,
+        "reference_boundary_seconds": 0.0,
+        "reference_fused_column_share": 0.0,
+        "candidate_seconds": 3902.262623117,
+        "candidate_upper_seconds": 572.045151698,
+        "candidate_maintenance_seconds": 2.809726288,
+        "candidate_boundary_seconds": 0.186460498,
+        "candidate_fused_column_share": 0.28240518477090265
       },
       {
         "order": [
-          "suffix",
+          "fused",
           "reference"
         ],
-        "reference_seconds": 3986.921225882,
-        "reference_upper_seconds": 468.201105721,
-        "reference_full_builds": 7392,
-        "reference_maintenance_seconds": 20.826435324,
-        "reference_rescanned_columns": 2538871104,
-        "candidate_seconds": 3950.554662941,
-        "candidate_upper_seconds": 470.948135847,
-        "candidate_full_builds": 794,
-        "candidate_maintenance_seconds": 2.751521892,
-        "candidate_rescanned_columns": 272933110
+        "reference_seconds": 3901.646374173,
+        "reference_upper_seconds": 589.676287004,
+        "reference_maintenance_seconds": 2.707348477,
+        "reference_boundary_seconds": 0.0,
+        "reference_fused_column_share": 0.0,
+        "candidate_seconds": 3897.671259417,
+        "candidate_upper_seconds": 577.284992491,
+        "candidate_maintenance_seconds": 2.845092114,
+        "candidate_boundary_seconds": 0.1805535,
+        "candidate_fused_column_share": 0.2826775982543224
       }
     ]
   },
   "monitor_entrypoint": {
-    "path": "diagnostics/ft-paired-upper-rotation-boundary-integrated/reproduce/ft-monitor-worker.jl",
-    "sha256": "4205f576c4420f6311dd2f56e8000f3760cbdb7555c7ccb3503b11c78bbdf664"
+    "path": "diagnostics/ft-paired-upper-swap-boundary-integrated/reproduce/ft-monitor-worker.jl",
+    "sha256": "7f8aa5dc9a5acad1b25be8988572ea49c2f1ba8ce808ff58e3c7236336187103"
   },
   "medium_entrypoint": {
-    "path": "diagnostics/ft-paired-upper-rotation-boundary-integrated/reproduce/medium-worker.jl",
-    "sha256": "8c125e7db2ff9f30bd17ec2232d7da38e69ffe59d4f343011a1920b15932c4c2"
+    "path": "diagnostics/ft-paired-upper-swap-boundary-integrated/reproduce/medium-worker.jl",
+    "sha256": "a6452e2cedd60f0694785e983697b8bf1c6178b199fed70d4327b038cd278f52"
   }
 }
