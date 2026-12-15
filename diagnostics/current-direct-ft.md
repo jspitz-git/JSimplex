@@ -1,7 +1,16 @@
 # Aktuální prototyp přímého FT
 
 Aktuální experimentální verze je v
-[ft-paired-upper-swap-boundary-integrated](ft-paired-upper-swap-boundary-integrated/README.md).
+[ft-paired-upper-adaptive-spans-integrated](ft-paired-upper-adaptive-spans-integrated/README.md).
+
+Při dělení s výstupem se v párové substituci U automaticky zapíná
+přímé indexování souvislých úseků nejméně osmi sloupců. Přepínač
+sleduje posledních 16 párových volání včetně nulových délek.
+Při průměru alespoň 4 096 odložených dělení se zapne, pod 2 048 se
+vypne. Při vypnutí se evidence přestane udržovat a při opětovném
+použití se obnoví z obou permutací. Krátké úseky, prvních 15 volání
+a vypnutý režim používají původní smyčku. Počty přechodů jsou
+v sekci `adaptive_spans` uloženého výsledku.
 
 Párový FTRAN může odložit dělení v ověřeném počátečním úseku
 jednopoložkových sloupců U až k výstupní permutaci. V sestupné
@@ -89,9 +98,9 @@ přesné využití a řídkou větev BTRANu a adaptivní FTRAN. Proloženou cest
 volí `FT_PAIR_LAYOUT=interleaved`.
 
 Běžný vstup je
-[reproduce/direct-worker.jl](ft-paired-upper-swap-boundary-integrated/reproduce/direct-worker.jl).
+[reproduce/direct-worker.jl](ft-paired-upper-adaptive-spans-integrated/reproduce/direct-worker.jl).
 Vstup pro ověření `medium.mps` je
-[reproduce/medium-worker.jl](ft-paired-upper-swap-boundary-integrated/reproduce/medium-worker.jl).
+[reproduce/medium-worker.jl](ft-paired-upper-adaptive-spans-integrated/reproduce/medium-worker.jl).
 Přesné zdroje, konfigurace, audity a hashe jsou v
 [current-direct-ft.json](current-direct-ft.json).
 
@@ -114,24 +123,24 @@ zopakovalo v měřených párech 172 925 iterací, 744 refaktorizací,
 bitově shodný cíl, otisk primárního řešení a shodu všech 2 883
 kontrolních bodů. Ověření přebírá certifikaci této měřené větve
 po porovnání výpočetních definic a ověření vstupního programu.
-Zachování hranice po výměně rozšířilo odložené dělení z přibližně
-28,3 % na 83,7 % návštěv sloupců. Substituce U s výstupem ušetřila
-38,82 s a 31,51 s. Celé řešení se ve dvou obrácených párech
-zkrátilo o 75,58 s a 36,23 s.
-[Ověření vstupů a certifikace](ft-paired-upper-swap-boundary-integrated/results/integration-verification.json)
-· [Měřené páry na medium.mps](ft-paired-upper-swap-boundary-full/README.md)
+V obou párech se úseky šestkrát zapnuly a pětkrát vypnuly.
+Dělení s výstupem po odečtení údržby ušetřilo 15,98 a 15,13 s.
+Celé řešení se zkrátilo o 1,95 a 45,49 s. Rozptyl omezuje přesnost
+odhadu celkového přínosu.
+[Ověření vstupů a certifikace](ft-paired-upper-adaptive-spans-integrated/results/integration-verification.json)
+· [Měřené páry na pěti úlohách](ft-paired-upper-adaptive-spans/README.md)
 
 ## Navazující měření
 
 Při shodných zdrojích, vstupu a nastavení lze převzít audit s hashem
 v aktuálním manifestu. Výkonnostní srovnání použije čerstvá měření v obrácených
 párech. Předchozí manifest je v
-[archivované referenci](ft-paired-upper-swap-boundary-integrated/previous-prototype.json).
+[archivované referenci](ft-paired-upper-adaptive-spans-integrated/previous-prototype.json).
 
 ## Monitor korekcí BTRANu
 
 Diagnostiku zapnete použitím
-[`reproduce/ft-monitor-worker.jl`](ft-paired-upper-swap-boundary-integrated/reproduce/ft-monitor-worker.jl)
+[`reproduce/ft-monitor-worker.jl`](ft-paired-upper-adaptive-spans-integrated/reproduce/ft-monitor-worker.jl)
 se stejnými argumenty a nastavením jako pro běžný vstup. Výchozí režim
 `passive` pouze pozoruje. Volba `FT_BTRAN_MONITOR_MODE=refactor`
 refaktorizuje při první výstraze v každém cyklu. Výsledný TOML obsahuje
@@ -144,10 +153,10 @@ Aktuální manifest uvádí cestu v položce `monitor_entrypoint.path`.
 
 Příkaz z kořene repozitáře ověří výchozí commit, chráněné zdroje
 a uložené běhy aktuálního i předchozího prototypu. Ověří také podklady
-obou párů na `medium.mps`.
+dvou obrácených párů na každé z pěti úloh při FT/240.
 
 ```sh
-python3 -B diagnostics/ft-paired-upper-swap-boundary-integrated/reproduce/audit.py
+python3 -B diagnostics/ft-paired-upper-adaptive-spans-integrated/reproduce/audit.py
 ```
 
 Kopii repozitáře můžete umístit na libovolnou cestu. Ověřovací skript
