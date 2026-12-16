@@ -1,0 +1,987 @@
+{
+  "passed": true,
+  "reports": {
+    "runtime-240-audit": {
+      "path": "diagnostics/ft-paired-upper-tail-integrated/results/runtime-240-audit.toml",
+      "sha256": "15fc6d67c64a614d9093cab28fc019de6d9783ad4414eb4b582c960e23ce29af",
+      "status": "OPTIMAL",
+      "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 30440,
+      "refactorizations": 131,
+      "objective_bits": "4188858cde18ca35",
+      "primal_sha256": "0608b84a893d952f01c4dfa537a3f5573e80de78240cf6350e942a7cede52513",
+      "factory_counts": [
+        2,
+        131,
+        0
+      ],
+      "original_certificate_last": true,
+      "original_primal_feasible": true,
+      "diagonal_signs": {
+        "rebuilds": 70,
+        "reused_buffers": 68,
+        "invalidations": 126,
+        "dirty_refreshes": 29988,
+        "uses": 19615,
+        "checked_diagonals": 5494984,
+        "audited": true
+      },
+      "support_refresh": {
+        "native_commits": 319,
+        "suffix_columns": 6356375,
+        "enabled": true,
+        "exact_commits": 231,
+        "rejected": 1,
+        "checks": 3543,
+        "audited": true,
+        "calls": 475,
+        "audits": 475
+      },
+      "lazy_zeros_live": {
+        "reached": 210338,
+        "installed": true,
+        "counted": true,
+        "calls": 19615
+      },
+      "fresh_upper": {
+        "redo": 0,
+        "enabled": true,
+        "uses": 58,
+        "counted": true,
+        "builds": 126,
+        "audits": 126
+      },
+      "upper_refresh_buffer": {
+        "adoptions": 3,
+        "counted": true,
+        "bulk_refreshes": 2
+      },
+      "paired_upper_single_diagonal_check": true,
+      "paired_upper_singleton_cache": true,
+      "paired_upper_singleton_cache_elements": 22351,
+      "paired_upper_singleton_suffix": true,
+      "paired_upper_output_fusion": true,
+      "paired_upper_swap_boundary": true,
+      "adaptive_spans": {
+        "enabled": false,
+        "off_mean": 2048,
+        "window": 16,
+        "off": 0,
+        "on": 0,
+        "window_bytes": 128,
+        "on_mean": 4096
+      },
+      "paired_upper_direct_tail": true,
+      "start_receipt": {
+        "path": "diagnostics/ft-paired-upper-tail-integrated/results/runtime-240-audit.started.json",
+        "sha256": "01c1ea77482a33c70afeb4f3415ee8e1cb215bf1e74d0c56686b383757231110"
+      },
+      "process_receipt": {
+        "path": "diagnostics/ft-paired-upper-tail-integrated/results/runtime-240-audit.process.json",
+        "sha256": "5b455a5845ced42170271626db9449264ac8303a72ba4780c10a9f8b2ee97df2"
+      },
+      "recorded_variant": "candidate",
+      "cpu": 2,
+      "exact_unit_btran_checks": 30404,
+      "audited_paired_solves": 17216
+    },
+    "runtime-640-audit": {
+      "path": "diagnostics/ft-paired-upper-tail-integrated/results/runtime-640-audit.toml",
+      "sha256": "c71b743c5fd446a402399446fbe698f79e180133884ab1f9a5dd409bf1318041",
+      "status": "OPTIMAL",
+      "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 640, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "640"
+      },
+      "iterations": 31945,
+      "refactorizations": 53,
+      "objective_bits": "4188858cde18ca38",
+      "primal_sha256": "6ed9d94bd0f1f9e173b70976134449117597bb81f0a7d099dfa34f8f95154c2e",
+      "factory_counts": [
+        2,
+        53,
+        0
+      ],
+      "original_certificate_last": true,
+      "original_primal_feasible": true,
+      "diagonal_signs": {
+        "rebuilds": 32,
+        "reused_buffers": 30,
+        "invalidations": 50,
+        "dirty_refreshes": 31733,
+        "uses": 20320,
+        "checked_diagonals": 3952765,
+        "audited": true
+      },
+      "support_refresh": {
+        "native_commits": 8,
+        "suffix_columns": 1386104,
+        "enabled": true,
+        "exact_commits": 79,
+        "rejected": 2,
+        "checks": 234,
+        "audited": true,
+        "calls": 84,
+        "audits": 84
+      },
+      "lazy_zeros_live": {
+        "reached": 232812,
+        "installed": true,
+        "counted": true,
+        "calls": 20320
+      },
+      "fresh_upper": {
+        "redo": 0,
+        "enabled": true,
+        "uses": 20,
+        "counted": true,
+        "builds": 50,
+        "audits": 50
+      },
+      "upper_refresh_buffer": {
+        "adoptions": 1,
+        "counted": true,
+        "bulk_refreshes": 0
+      },
+      "paired_upper_single_diagonal_check": true,
+      "paired_upper_singleton_cache": true,
+      "paired_upper_singleton_cache_elements": 22351,
+      "paired_upper_singleton_suffix": true,
+      "paired_upper_output_fusion": true,
+      "paired_upper_swap_boundary": true,
+      "adaptive_spans": {
+        "enabled": false,
+        "off_mean": 2048,
+        "window": 16,
+        "off": 0,
+        "on": 0,
+        "window_bytes": 128,
+        "on_mean": 4096
+      },
+      "paired_upper_direct_tail": true,
+      "start_receipt": {
+        "path": "diagnostics/ft-paired-upper-tail-integrated/results/runtime-640-audit.started.json",
+        "sha256": "b3dc4ad785611e4c4280841e8cfebbde1d5a38483d272c1cf212a9ff8d7f9dd8"
+      },
+      "process_receipt": {
+        "path": "diagnostics/ft-paired-upper-tail-integrated/results/runtime-640-audit.process.json",
+        "sha256": "caf84a90ca9e015d3893a06917918aafd5b5f772e03983b21a3f50e680e3079a"
+      },
+      "recorded_variant": "candidate",
+      "cpu": 3,
+      "exact_unit_btran_checks": 31909,
+      "audited_paired_solves": 16450
+    },
+    "afiro-240-audit": {
+      "path": "diagnostics/ft-paired-upper-tail-integrated/results/afiro-240-audit.toml",
+      "sha256": "f27bd3e7fe5604058dec7e5222689378e6ffda4164dbb02f89cadf90eb08468d",
+      "status": "OPTIMAL",
+      "input_sha256": "28c80012b6e7da7df5d2e1e7220ee26e4f684a34b6958f77b14f0277225d65fd",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 9,
+      "refactorizations": 1,
+      "objective_bits": "c07d0c0cdf864a4e",
+      "primal_sha256": "cab3021a905f7ffb3431f684e4d2839f403e0bc85595f89706a2c2640e11c82a",
+      "factory_counts": [
+        2,
+        1,
+        0
+      ],
+      "original_certificate_last": true,
+      "original_primal_feasible": true,
+      "diagonal_signs": {
+        "rebuilds": 0,
+        "reused_buffers": 0,
+        "invalidations": 0,
+        "dirty_refreshes": 0,
+        "uses": 0,
+        "checked_diagonals": 0,
+        "audited": true
+      },
+      "support_refresh": {
+        "native_commits": 0,
+        "suffix_columns": 0,
+        "enabled": true,
+        "exact_commits": 0,
+        "rejected": 0,
+        "checks": 0,
+        "audited": true,
+        "calls": 0,
+        "audits": 0
+      },
+      "lazy_zeros_live": {
+        "reached": 0,
+        "installed": true,
+        "counted": true,
+        "calls": 0
+      },
+      "fresh_upper": {
+        "redo": 0,
+        "enabled": true,
+        "uses": 0,
+        "counted": true,
+        "builds": 0,
+        "audits": 0
+      },
+      "upper_refresh_buffer": {
+        "adoptions": 1,
+        "counted": true,
+        "bulk_refreshes": 0
+      },
+      "paired_upper_single_diagonal_check": true,
+      "paired_upper_singleton_cache": true,
+      "paired_upper_singleton_cache_elements": 19,
+      "paired_upper_singleton_suffix": true,
+      "paired_upper_output_fusion": true,
+      "paired_upper_swap_boundary": true,
+      "adaptive_spans": {
+        "enabled": false,
+        "off_mean": 2048,
+        "window": 16,
+        "off": 0,
+        "on": 0,
+        "window_bytes": 128,
+        "on_mean": 4096
+      },
+      "paired_upper_direct_tail": true,
+      "start_receipt": {
+        "path": "diagnostics/ft-paired-upper-tail-integrated/results/afiro-240-audit.started.json",
+        "sha256": "e717ffd9d1907aa1e3899b4ac86a6dc32d49437a1044f5f195fb99e0fd36ceb2"
+      },
+      "process_receipt": {
+        "path": "diagnostics/ft-paired-upper-tail-integrated/results/afiro-240-audit.process.json",
+        "sha256": "1905810ce8b8a2f3d71a1fbead27a50ef19460b59420aced92f6dcfbc59e4c28"
+      },
+      "recorded_variant": "candidate",
+      "cpu": 4,
+      "exact_unit_btran_checks": 9,
+      "audited_paired_solves": 9
+    },
+    "sc50a-240-audit": {
+      "path": "diagnostics/ft-paired-upper-tail-integrated/results/sc50a-240-audit.toml",
+      "sha256": "78b79398fbd4de26d7be9a7ea7dc4c0067dc1bed105e5b56248fec23a59408ef",
+      "status": "OPTIMAL",
+      "input_sha256": "c4571004af37a0c7d49099f8fcc513885401784d32f712bf44e014e40348c521",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 33,
+      "refactorizations": 1,
+      "objective_bits": "c05024ce1001cdb7",
+      "primal_sha256": "91d5ead10c54b7b3b93e80e4161bfe262beacc799ac41fbc2e5bcfbb529118e4",
+      "factory_counts": [
+        2,
+        1,
+        0
+      ],
+      "original_certificate_last": true,
+      "original_primal_feasible": true,
+      "diagonal_signs": {
+        "rebuilds": 0,
+        "reused_buffers": 0,
+        "invalidations": 0,
+        "dirty_refreshes": 0,
+        "uses": 0,
+        "checked_diagonals": 0,
+        "audited": true
+      },
+      "support_refresh": {
+        "native_commits": 0,
+        "suffix_columns": 0,
+        "enabled": true,
+        "exact_commits": 0,
+        "rejected": 0,
+        "checks": 0,
+        "audited": true,
+        "calls": 0,
+        "audits": 0
+      },
+      "lazy_zeros_live": {
+        "reached": 0,
+        "installed": true,
+        "counted": true,
+        "calls": 0
+      },
+      "fresh_upper": {
+        "redo": 0,
+        "enabled": true,
+        "uses": 0,
+        "counted": true,
+        "builds": 0,
+        "audits": 0
+      },
+      "upper_refresh_buffer": {
+        "adoptions": 1,
+        "counted": true,
+        "bulk_refreshes": 0
+      },
+      "paired_upper_single_diagonal_check": true,
+      "paired_upper_singleton_cache": true,
+      "paired_upper_singleton_cache_elements": 43,
+      "paired_upper_singleton_suffix": true,
+      "paired_upper_output_fusion": true,
+      "paired_upper_swap_boundary": true,
+      "adaptive_spans": {
+        "enabled": false,
+        "off_mean": 2048,
+        "window": 16,
+        "off": 0,
+        "on": 0,
+        "window_bytes": 128,
+        "on_mean": 4096
+      },
+      "paired_upper_direct_tail": true,
+      "start_receipt": {
+        "path": "diagnostics/ft-paired-upper-tail-integrated/results/sc50a-240-audit.started.json",
+        "sha256": "cac4eebf01116c94558ded99183e8453f40e0db724223714a652780a66cb712a"
+      },
+      "process_receipt": {
+        "path": "diagnostics/ft-paired-upper-tail-integrated/results/sc50a-240-audit.process.json",
+        "sha256": "cb3777fce076a4bb27afe9709f39a0f84cca769ef4ba0d2f732df247868c44be"
+      },
+      "recorded_variant": "candidate",
+      "cpu": 4,
+      "exact_unit_btran_checks": 33,
+      "audited_paired_solves": 33
+    },
+    "runtime-640-passive": {
+      "path": "diagnostics/ft-paired-upper-tail-integrated/results/runtime-640-passive.toml",
+      "sha256": "5caca6e9cc54ac12cfcfb35610a07801839a4191a0422305b1b26b680fba8d86",
+      "status": "OPTIMAL",
+      "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 640, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "640"
+      },
+      "iterations": 31945,
+      "refactorizations": 53,
+      "objective_bits": "4188858cde18ca38",
+      "primal_sha256": "6ed9d94bd0f1f9e173b70976134449117597bb81f0a7d099dfa34f8f95154c2e",
+      "factory_counts": [
+        2,
+        53,
+        0
+      ],
+      "original_certificate_last": true,
+      "original_primal_feasible": true,
+      "diagonal_signs": {
+        "rebuilds": 0,
+        "reused_buffers": 0,
+        "invalidations": 0,
+        "dirty_refreshes": 0,
+        "uses": 0,
+        "checked_diagonals": 0,
+        "audited": false
+      },
+      "support_refresh": {
+        "native_commits": 0,
+        "suffix_columns": 1386104,
+        "enabled": true,
+        "exact_commits": 0,
+        "rejected": 2,
+        "checks": 234,
+        "audited": false,
+        "calls": 84,
+        "audits": 0
+      },
+      "lazy_zeros_live": {
+        "reached": 232812,
+        "installed": true,
+        "counted": true,
+        "calls": 20320
+      },
+      "fresh_upper": {
+        "redo": 0,
+        "enabled": true,
+        "uses": 20,
+        "counted": true,
+        "builds": 50,
+        "audits": 0
+      },
+      "upper_refresh_buffer": {
+        "adoptions": 1,
+        "counted": true,
+        "bulk_refreshes": 0
+      },
+      "paired_upper_single_diagonal_check": true,
+      "paired_upper_singleton_cache": true,
+      "paired_upper_singleton_cache_elements": 22351,
+      "paired_upper_singleton_suffix": true,
+      "paired_upper_output_fusion": true,
+      "paired_upper_swap_boundary": true,
+      "adaptive_spans": {
+        "enabled": false,
+        "off_mean": 2048,
+        "window": 16,
+        "off": 2,
+        "on": 2,
+        "window_bytes": 128,
+        "on_mean": 4096
+      },
+      "paired_upper_direct_tail": true,
+      "start_receipt": {
+        "path": "diagnostics/ft-paired-upper-tail-integrated/results/runtime-640-passive.started.json",
+        "sha256": "163075e7c200fb8087280eca24756251d8e328ebc903d61f5c864d11b9156bcf"
+      },
+      "process_receipt": {
+        "path": "diagnostics/ft-paired-upper-tail-integrated/results/runtime-640-passive.process.json",
+        "sha256": "bf94c4c7a1141d69ce33c2ad5584d455bf7ed845a99e40550d52ef2eee20a093"
+      },
+      "recorded_variant": "candidate",
+      "cpu": 4
+    },
+    "runtime-640-refactor": {
+      "path": "diagnostics/ft-paired-upper-tail-integrated/results/runtime-640-refactor.toml",
+      "sha256": "e0059702637ee55bf21f0d8f42d0263c2a8029ce1693f1f0a9e87f4a36575537",
+      "status": "OPTIMAL",
+      "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 640, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "640"
+      },
+      "iterations": 31565,
+      "refactorizations": 53,
+      "objective_bits": "4188858cde18ca4c",
+      "primal_sha256": "0c696b11eca104d709c865ed477acd481448072f1af89dd87eb29d918268cbad",
+      "factory_counts": [
+        2,
+        53,
+        0
+      ],
+      "original_certificate_last": true,
+      "original_primal_feasible": true,
+      "diagonal_signs": {
+        "rebuilds": 0,
+        "reused_buffers": 0,
+        "invalidations": 0,
+        "dirty_refreshes": 0,
+        "uses": 0,
+        "checked_diagonals": 0,
+        "audited": false
+      },
+      "support_refresh": {
+        "native_commits": 0,
+        "suffix_columns": 1386104,
+        "enabled": true,
+        "exact_commits": 0,
+        "rejected": 2,
+        "checks": 234,
+        "audited": false,
+        "calls": 84,
+        "audits": 0
+      },
+      "lazy_zeros_live": {
+        "reached": 224599,
+        "installed": true,
+        "counted": true,
+        "calls": 19946
+      },
+      "fresh_upper": {
+        "redo": 0,
+        "enabled": true,
+        "uses": 19,
+        "counted": true,
+        "builds": 50,
+        "audits": 0
+      },
+      "upper_refresh_buffer": {
+        "adoptions": 1,
+        "counted": true,
+        "bulk_refreshes": 0
+      },
+      "paired_upper_single_diagonal_check": true,
+      "paired_upper_singleton_cache": true,
+      "paired_upper_singleton_cache_elements": 22351,
+      "paired_upper_singleton_suffix": true,
+      "paired_upper_output_fusion": true,
+      "paired_upper_swap_boundary": true,
+      "adaptive_spans": {
+        "enabled": false,
+        "off_mean": 2048,
+        "window": 16,
+        "off": 2,
+        "on": 2,
+        "window_bytes": 128,
+        "on_mean": 4096
+      },
+      "paired_upper_direct_tail": true,
+      "start_receipt": {
+        "path": "diagnostics/ft-paired-upper-tail-integrated/results/runtime-640-refactor.started.json",
+        "sha256": "ff13c3357e18348702915ea59eb99a12fdf52a7710b60c0a6dc0c9091fa45493"
+      },
+      "process_receipt": {
+        "path": "diagnostics/ft-paired-upper-tail-integrated/results/runtime-640-refactor.process.json",
+        "sha256": "37ad69bc54d1ca460cc70edcc7b0c38a68cd2d72e043f1fad9ca97f148f5ff41"
+      },
+      "recorded_variant": "candidate",
+      "cpu": 4
+    },
+    "medium-loader-640-refactor": {
+      "path": "diagnostics/ft-paired-upper-tail-integrated/results/medium-loader-640-refactor.toml",
+      "sha256": "5f2694077d9f06ad1562cbfec746b5d6bbd7f56c535d00b9e263287c578d5fff",
+      "status": "OPTIMAL",
+      "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 640, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "640"
+      },
+      "iterations": 31565,
+      "refactorizations": 53,
+      "objective_bits": "4188858cde18ca4c",
+      "primal_sha256": "0c696b11eca104d709c865ed477acd481448072f1af89dd87eb29d918268cbad",
+      "factory_counts": [
+        2,
+        53,
+        0
+      ],
+      "original_certificate_last": true,
+      "original_primal_feasible": true,
+      "diagonal_signs": {
+        "rebuilds": 0,
+        "reused_buffers": 0,
+        "invalidations": 0,
+        "dirty_refreshes": 0,
+        "uses": 0,
+        "checked_diagonals": 0,
+        "audited": false
+      },
+      "support_refresh": {
+        "native_commits": 0,
+        "suffix_columns": 1386104,
+        "enabled": true,
+        "exact_commits": 0,
+        "rejected": 2,
+        "checks": 234,
+        "audited": false,
+        "calls": 84,
+        "audits": 0
+      },
+      "lazy_zeros_live": {
+        "reached": 224599,
+        "installed": true,
+        "counted": true,
+        "calls": 19946
+      },
+      "fresh_upper": {
+        "redo": 0,
+        "enabled": true,
+        "uses": 19,
+        "counted": true,
+        "builds": 50,
+        "audits": 0
+      },
+      "upper_refresh_buffer": {
+        "adoptions": 1,
+        "counted": true,
+        "bulk_refreshes": 0
+      },
+      "paired_upper_single_diagonal_check": true,
+      "paired_upper_singleton_cache": true,
+      "paired_upper_singleton_cache_elements": 22351,
+      "paired_upper_singleton_suffix": true,
+      "paired_upper_output_fusion": true,
+      "paired_upper_swap_boundary": true,
+      "adaptive_spans": {
+        "enabled": false,
+        "off_mean": 2048,
+        "window": 16,
+        "off": 2,
+        "on": 2,
+        "window_bytes": 128,
+        "on_mean": 4096
+      },
+      "paired_upper_direct_tail": true,
+      "start_receipt": {
+        "path": "diagnostics/ft-paired-upper-tail-integrated/results/medium-loader-640-refactor.started.json",
+        "sha256": "f226b0fc0fe2e0fee7e35cfc432a8353538e0d2034e056d5220121d6549ebd96"
+      },
+      "process_receipt": {
+        "path": "diagnostics/ft-paired-upper-tail-integrated/results/medium-loader-640-refactor.process.json",
+        "sha256": "7d872d5f36b1f60726a4b05aec576bb6390799ec3889b64b2851f94b92eb39a3"
+      },
+      "recorded_variant": "candidate",
+      "cpu": 5,
+      "trajectory": {
+        "path": "diagnostics/ft-paired-upper-tail-integrated/results/medium-loader-640-refactor.toml.trajectory.tsv",
+        "sha256": "7ccc3ba79578b6bda1da9bdc84b5c3391e273e6d51254924f9e052da94de95e3",
+        "records": 543
+      }
+    },
+    "medium-prefix": {
+      "path": "diagnostics/ft-paired-upper-tail-integrated/results/medium-prefix.toml",
+      "sha256": "c1c0342bead57860644c3db4415c910224735abb2f019580ae36c6ea547dd9b1",
+      "status": "ITERATION_LIMIT",
+      "input_sha256": "79c374a584b1463305cf4b0faee8920d0364df2dd5d0468a44ab58d9e9d49dc0",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 2400, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "2400",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 2400,
+      "refactorizations": 10,
+      "factory_counts": [
+        1,
+        10,
+        0
+      ],
+      "original_certificate_last": false,
+      "diagonal_signs": {
+        "rebuilds": 0,
+        "reused_buffers": 0,
+        "invalidations": 0,
+        "dirty_refreshes": 0,
+        "uses": 0,
+        "checked_diagonals": 0,
+        "audited": false
+      },
+      "support_refresh": {
+        "native_commits": 0,
+        "suffix_columns": 0,
+        "enabled": true,
+        "exact_commits": 0,
+        "rejected": 0,
+        "checks": 0,
+        "audited": false,
+        "calls": 0,
+        "audits": 0
+      },
+      "lazy_zeros_live": {
+        "reached": 0,
+        "installed": true,
+        "counted": false,
+        "calls": 0
+      },
+      "fresh_upper": {
+        "redo": 0,
+        "enabled": true,
+        "uses": 0,
+        "counted": false,
+        "builds": 0,
+        "audits": 0
+      },
+      "upper_refresh_buffer": {
+        "adoptions": 10,
+        "counted": true,
+        "bulk_refreshes": 10
+      },
+      "paired_upper_single_diagonal_check": true,
+      "paired_upper_singleton_cache": true,
+      "paired_upper_singleton_cache_elements": 343462,
+      "paired_upper_singleton_suffix": true,
+      "paired_upper_output_fusion": true,
+      "paired_upper_swap_boundary": true,
+      "fusion_calls": 2400,
+      "fusion_oracle_checks": 25,
+      "adaptive_spans": {
+        "enabled": true,
+        "off_mean": 2048,
+        "window": 16,
+        "off": 0,
+        "on": 1,
+        "window_bytes": 128,
+        "on_mean": 4096
+      },
+      "paired_upper_direct_tail": true,
+      "start_receipt": {
+        "path": "diagnostics/ft-paired-upper-tail-integrated/results/medium-prefix.started.json",
+        "sha256": "1d0e166f28443cee58bf4aa3c99d3ee66a0697eddcf34a25a31b464d8ee04a47"
+      },
+      "process_receipt": {
+        "path": "diagnostics/ft-paired-upper-tail-integrated/results/medium-prefix.process.json",
+        "sha256": "a878e062cbfaa751cf2febf069037ad2c4aff65296933064278a5c865ee3093a"
+      },
+      "recorded_variant": "candidate",
+      "cpu": 5,
+      "trajectory": {
+        "path": "diagnostics/ft-paired-upper-tail-integrated/results/medium-prefix.toml.trajectory.tsv",
+        "sha256": "ccbac4c1f70d1f51a575ca27cc08b2387ffb546849e0beb05349005b0167b4f8",
+        "records": 40
+      }
+    },
+    "runtime-240-plain": {
+      "path": "diagnostics/ft-paired-upper-tail-integrated/results/runtime-240-plain.toml",
+      "sha256": "9e980262ecbb9c4609a2bc9af0e4852e10b20dcf288a08ee6dc67a94d4ce8fc2",
+      "status": "OPTIMAL",
+      "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
+      "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
+      "core_options": {
+        "presolve_column_dominance": "false",
+        "native_pivot_policy": ":default",
+        "simplex_strategy": ":legacy",
+        "basis_refactorization": ":native",
+        "time_limit": "Inf",
+        "partial_pricing": "false",
+        "scaling": ":auto",
+        "presolve_row_sparsification": "false",
+        "dual_row_adapter": "false",
+        "zero_tolerance": "1.0e-12",
+        "primal_tolerance": "1.0e-7",
+        "iteration_limit": "9223372036854775807",
+        "pricing": ":steepest_edge",
+        "log_level": "Debug",
+        "verbose": "false",
+        "algorithm": ":dual",
+        "presolve": "true",
+        "presolve_column_merging": "false",
+        "dual_tolerance": "1.0e-7",
+        "refactorization_interval": "240"
+      },
+      "iterations": 30440,
+      "refactorizations": 131,
+      "objective_bits": "4188858cde18ca35",
+      "primal_sha256": "0608b84a893d952f01c4dfa537a3f5573e80de78240cf6350e942a7cede52513",
+      "factory_counts": [
+        2,
+        131,
+        0
+      ],
+      "original_certificate_last": true,
+      "original_primal_feasible": true,
+      "diagonal_signs": {
+        "rebuilds": 0,
+        "reused_buffers": 0,
+        "invalidations": 0,
+        "dirty_refreshes": 0,
+        "uses": 0,
+        "checked_diagonals": 0,
+        "audited": false
+      },
+      "support_refresh": {
+        "native_commits": 0,
+        "suffix_columns": 0,
+        "enabled": true,
+        "exact_commits": 0,
+        "rejected": 0,
+        "checks": 0,
+        "audited": false,
+        "calls": 0,
+        "audits": 0
+      },
+      "lazy_zeros_live": {
+        "reached": 0,
+        "installed": true,
+        "counted": false,
+        "calls": 0
+      },
+      "fresh_upper": {
+        "redo": 0,
+        "enabled": true,
+        "uses": 0,
+        "counted": false,
+        "builds": 0,
+        "audits": 0
+      },
+      "upper_refresh_buffer": {
+        "adoptions": 0,
+        "counted": false,
+        "bulk_refreshes": 0
+      },
+      "paired_upper_single_diagonal_check": true,
+      "paired_upper_singleton_cache": true,
+      "paired_upper_singleton_cache_elements": 22351,
+      "paired_upper_singleton_suffix": true,
+      "paired_upper_output_fusion": true,
+      "paired_upper_swap_boundary": true,
+      "adaptive_spans": {
+        "enabled": false,
+        "off_mean": 2048,
+        "window": 16,
+        "off": 2,
+        "on": 2,
+        "window_bytes": 128,
+        "on_mean": 4096
+      },
+      "paired_upper_direct_tail": true,
+      "start_receipt": {
+        "path": "diagnostics/ft-paired-upper-tail-integrated/results/runtime-240-plain.started.json",
+        "sha256": "a1a4c55e5e31b81623cc8b286c02fc485e5efa84109ca8261b21a42659fb4592"
+      },
+      "process_receipt": {
+        "path": "diagnostics/ft-paired-upper-tail-integrated/results/runtime-240-plain.process.json",
+        "sha256": "19fbcbae9041b6e9d66525399298c645e383aebf3c61b8aca63dbf9fb5f2b202"
+      },
+      "recorded_variant": "candidate",
+      "cpu": 6
+    }
+  },
+  "comparison": {
+    "path": "diagnostics/ft-paired-upper-tail-full/results/summary.json",
+    "sha256": "63dddc246dd8b28870499ec9dae9bba68d3c124cf486354fbdde15945b415773"
+  },
+  "reused_medium_certificate": {
+    "path": "diagnostics/ft-paired-upper-tail-full/results/medium-direct_unroll-2.toml",
+    "sha256": "a2bdc6808ff65941ac8e2b673f80504090ce2095fa2ddc9cfd3dc3e530a8f938"
+  },
+  "reused_medium_trace": {
+    "path": "diagnostics/ft-paired-upper-tail-full/results/medium-direct_unroll-2.toml.trajectory.tsv",
+    "sha256": "41a878b7fbab571eabdc3d11877cead060a05104f52f22195d0e6b2d7bf05582"
+  },
+  "matching_solve_transforms": {
+    "path": "diagnostics/ft-paired-upper-tail-integrated/reproduce/compare-live.jl",
+    "sha256": "9105d008ffd20c4cc0b40b0a65f3399e29c6f9c438d9c379c5b117a4aa54806a"
+  },
+  "previous_prototype": {
+    "path": "diagnostics/ft-paired-upper-tail-integrated/previous-prototype.json",
+    "sha256": "e3bba1c7afe324b0c081115e29b561ab81df1ad00d529f5443a4f748ff694e63"
+  }
+}

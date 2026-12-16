@@ -1,7 +1,14 @@
 # Aktuální prototyp přímého FT
 
 Aktuální experimentální verze je v
-[ft-paired-upper-adaptive-spans-integrated](ft-paired-upper-adaptive-spans-integrated/README.md).
+[ft-paired-upper-tail-integrated](ft-paired-upper-tail-integrated/README.md).
+
+V sestupné části párové substituce U za ověřeným počátečním úsekem
+se sloupce čtou přímo. Po kontrole diagonály a společné mapy se načítají
+indexy a koeficienty téhož sloupce po dvojicích. Obě aktualizace zachovávají
+původní pořadí, poslední lichý člen se zpracuje samostatně. Při chybějící
+nebo nekanonické diagonále a při odlišné mapě se použije původní postup.
+Položka `paired_upper_direct_tail` potvrzuje instalaci této varianty.
 
 Při dělení s výstupem se v párové substituci U automaticky zapíná
 přímé indexování souvislých úseků nejméně osmi sloupců. Přepínač
@@ -98,9 +105,9 @@ přesné využití a řídkou větev BTRANu a adaptivní FTRAN. Proloženou cest
 volí `FT_PAIR_LAYOUT=interleaved`.
 
 Běžný vstup je
-[reproduce/direct-worker.jl](ft-paired-upper-adaptive-spans-integrated/reproduce/direct-worker.jl).
+[reproduce/direct-worker.jl](ft-paired-upper-tail-integrated/reproduce/direct-worker.jl).
 Vstup pro ověření `medium.mps` je
-[reproduce/medium-worker.jl](ft-paired-upper-adaptive-spans-integrated/reproduce/medium-worker.jl).
+[reproduce/medium-worker.jl](ft-paired-upper-tail-integrated/reproduce/medium-worker.jl).
 Přesné zdroje, konfigurace, audity a hashe jsou v
 [current-direct-ft.json](current-direct-ft.json).
 
@@ -123,24 +130,24 @@ zopakovalo v měřených párech 172 925 iterací, 744 refaktorizací,
 bitově shodný cíl, otisk primárního řešení a shodu všech 2 883
 kontrolních bodů. Ověření přebírá certifikaci této měřené větve
 po porovnání výpočetních definic a ověření vstupního programu.
-V obou párech se úseky šestkrát zapnuly a pětkrát vypnuly.
-Dělení s výstupem po odečtení údržby ušetřilo 15,98 a 15,13 s.
-Celé řešení se zkrátilo o 1,95 a 45,49 s. Rozptyl omezuje přesnost
-odhadu celkového přínosu.
-[Ověření vstupů a certifikace](ft-paired-upper-adaptive-spans-integrated/results/integration-verification.json)
-· [Měřené páry na pěti úlohách](ft-paired-upper-adaptive-spans/README.md)
+Přímý průchod zkrátil párovou substituci U o 20,48 a 19,37 %.
+Celé řešení se zkrátilo o 116,27 a 78,68 s. Po integraci bylo
+ověřeno také prvních 2 400 pivotů na `medium.mps` s 25 bitovými
+porovnáními výstupních a pracovních vektorů.
+[Ověření vstupů a certifikace](ft-paired-upper-tail-integrated/results/integration-verification.json)
+· [Měřené páry na medium.mps](ft-paired-upper-tail-full/README.md)
 
 ## Navazující měření
 
 Při shodných zdrojích, vstupu a nastavení lze převzít audit s hashem
 v aktuálním manifestu. Výkonnostní srovnání použije čerstvá měření v obrácených
 párech. Předchozí manifest je v
-[archivované referenci](ft-paired-upper-adaptive-spans-integrated/previous-prototype.json).
+[archivované referenci](ft-paired-upper-tail-integrated/previous-prototype.json).
 
 ## Monitor korekcí BTRANu
 
 Diagnostiku zapnete použitím
-[`reproduce/ft-monitor-worker.jl`](ft-paired-upper-adaptive-spans-integrated/reproduce/ft-monitor-worker.jl)
+[`reproduce/ft-monitor-worker.jl`](ft-paired-upper-tail-integrated/reproduce/ft-monitor-worker.jl)
 se stejnými argumenty a nastavením jako pro běžný vstup. Výchozí režim
 `passive` pouze pozoruje. Volba `FT_BTRAN_MONITOR_MODE=refactor`
 refaktorizuje při první výstraze v každém cyklu. Výsledný TOML obsahuje
@@ -153,10 +160,10 @@ Aktuální manifest uvádí cestu v položce `monitor_entrypoint.path`.
 
 Příkaz z kořene repozitáře ověří výchozí commit, chráněné zdroje
 a uložené běhy aktuálního i předchozího prototypu. Ověří také podklady
-dvou obrácených párů na každé z pěti úloh při FT/240.
+dvou obrácených párů na `medium.mps` při FT/240.
 
 ```sh
-python3 -B diagnostics/ft-paired-upper-adaptive-spans-integrated/reproduce/audit.py
+python3 -B diagnostics/ft-paired-upper-tail-integrated/reproduce/audit.py
 ```
 
 Kopii repozitáře můžete umístit na libovolnou cestu. Ověřovací skript
