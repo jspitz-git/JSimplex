@@ -50,7 +50,7 @@ end
     end
     original = deepcopy(problem)
     setprecision(BigFloat, 64) do
-        result = JSimplex.propagate_row_bounds(problem)
+        result = JSimplex.propagate_row_bounds(problem; directed_bounds=false)
         @test bound_value.(result.problem.column_lower) == BigFloat[0]
         @test bound_value.(result.problem.column_upper) == BigFloat[6]
         @test problem.row_lower == original.row_lower

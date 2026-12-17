@@ -6,7 +6,7 @@ using SparseArrays
             row_lower=[nothing,T(fail ? 14 : 7)],row_upper=[T(18),nothing],
             column_lower=ones(T,3),column_upper=T[5,5,10])
         original=deepcopy(problem);active=BitVector([true,false]);changed=falses(3)
-        result=JSimplex._propagate_row_bounds(problem,active,changed)
+        result=JSimplex._propagate_row_bounds(problem,active,changed; directed_bounds=false)
         first_changed=T==Rational{BigInt}
         @test active==[true,false]
         if fail
@@ -17,6 +17,15 @@ using SparseArrays
             @test bound_value.(result.problem.column_upper)==T[first_changed ? 13//3 : 5,3,10]
             @test changed==[first_changed,true,true]
             @test JSimplex.postsolve_primal(result,T[1,3,4])==T[1,3,4]
+            if T <: AbstractFloat
+                # The default pass can tighten x to an outward rounding of 13/3.
+                directed_changed = falses(3)
+                directed = JSimplex._propagate_row_bounds(problem, active, directed_changed)
+                hi = bound_value(directed.problem.column_upper[1])
+                @test Rational{BigInt}(prevfloat(hi)) < 13//3 < Rational{BigInt}(hi)
+                @test all(directed_changed)
+                @test bound_value(directed.problem.column_lower[3]) == T(4)
+            end
         end
         @test isequal(problem.column_lower,original.column_lower) && isequal(problem.column_upper,original.column_upper) && isequal(problem.A.nzval,original.A.nzval)
     end
@@ -38,7 +47,8 @@ end
         saved_coefficient=JSimplex._exact_rational(only(problem.A.nzval))
         expected=big(3)+(mode==:exact ? big(0)//1 : big(1)//big(2)^200)
         setprecision(BigFloat,ambient) do
-            changed=falses(1);result=JSimplex._propagate_row_bounds(problem,trues(1),changed)
+            changed=falses(1)
+            result=JSimplex._propagate_row_bounds(problem,trues(1),changed; directed_bounds=false)
             rejected=mode==:inexact && (fractional || ambient<256)
             if rejected
                 @test result.problem === problem
@@ -116,7 +126,7 @@ end
     for T in (Float32,Float64,BigFloat,Rational{BigInt}), kind in (:integer_positive_upper,:integer_positive_lower,:integer_negative_upper,:integer_negative_lower,:fraction_positive_upper,:fraction_positive_lower,:fraction_negative_upper,:fraction_negative_lower,:unequal_denominator,:unit_coefficient)
         problem,pass=propagation_equal_quotient_denominator_probe(kind;count=4,T)
         original=deepcopy(problem);changed=falses(8)
-        result=JSimplex._propagate_row_bounds(problem,trues(4),changed)
+        result=JSimplex._propagate_row_bounds(problem,trues(4),changed; directed_bounds=false)
         lower=ones(T,8);upper=fill(T(5),8)
         if kind==:unequal_denominator
             upper=repeat(T[4,T==Rational{BigInt} ? 14//5 : 5],4)

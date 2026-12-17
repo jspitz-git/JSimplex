@@ -66,7 +66,7 @@ end
         saved_upper=JSimplex._exact_rational.(JSimplex.bound_value.(problem.column_upper))
         expected=mode==:exact ? big(5)//2 : big(3)-big(2)//big(2)^200
         setprecision(BigFloat,ambient) do
-            result=JSimplex.propagate_row_bounds(problem)
+            result=JSimplex.propagate_row_bounds(problem; directed_bounds=false)
             if mode==:inexact && ambient<256
                 @test result.problem === problem
                 @test isempty(result.postsolve_stack)
@@ -119,7 +119,7 @@ end
     for T in (Float32,Float64,BigFloat,Rational{BigInt}), kind in (:integer_positive,:integer_negative,:fraction_positive,:fraction_negative,:unequal_denominator,:unbounded)
         problem,pass=propagation_equal_activity_denominator_probe(kind;count=4,T)
         original=deepcopy(problem);changed=falses(length(problem.objective))
-        result=JSimplex._propagate_row_bounds(problem,trues(4),changed)
+        result=JSimplex._propagate_row_bounds(problem,trues(4),changed; directed_bounds=false)
         if kind==:unbounded
             @test result.problem === problem
             @test !any(changed)

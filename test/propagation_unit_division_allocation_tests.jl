@@ -38,7 +38,9 @@ end
 @testset "Propagation candidate conversion retains exactness and zero signs" begin
     for T in (Float32, Float64, BigFloat)
         inexact = LinearProblem(sparse(reshape(T[3], 1, 1)), T[1]; row_lower=T[1], column_upper=T[1])
-        @test JSimplex.propagate_row_bounds(inexact).problem === inexact
+        @test JSimplex.propagate_row_bounds(inexact; directed_bounds=false).problem === inexact
+        lo = bound_value(only(JSimplex.propagate_row_bounds(inexact).problem.column_lower))
+        @test Rational{BigInt}(lo) < 1//3 < Rational{BigInt}(nextfloat(lo))
         signed_zero = LinearProblem(sparse(ones(T, 1, 1)), T[1]; row_lower=[-zero(T)],
             column_lower=[nothing], column_upper=T[1])
         result = JSimplex.propagate_row_bounds(signed_zero)
@@ -54,7 +56,7 @@ end
     original = deepcopy(problem)
     setprecision(BigFloat, 64) do
         changed = falses(1)
-        @test JSimplex._propagate_row_bounds(problem, trues(1), changed).problem === problem
+        @test JSimplex._propagate_row_bounds(problem, trues(1), changed; directed_bounds=false).problem === problem
         @test !any(changed)
         @test problem.row_lower == original.row_lower
         @test precision(bound_value(problem.row_lower[1])) == 256
