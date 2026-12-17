@@ -82,7 +82,7 @@ end
         saved = deepcopy(problem.column_lower)
         setprecision(BigFloat, ambient) do
             changed = falses(2)
-            result = JSimplex._propagate_row_bounds(problem, trues(1), changed)
+            result = JSimplex._propagate_row_bounds(problem, trues(1), changed; directed_bounds=false)
             # The opposite column's candidate is 1.5 ± 2^-200 and must be
             # rejected as unrepresentable, while the upper bound 2.5 is exact.
             @test result.problem.column_lower == saved

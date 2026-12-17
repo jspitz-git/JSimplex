@@ -78,7 +78,7 @@ end
         original = deepcopy(problem)
         setprecision(BigFloat, ambient) do
             changed = falses(2)
-            result = JSimplex._propagate_row_bounds(problem, trues(1), changed)
+            result = JSimplex._propagate_row_bounds(problem, trues(1), changed; directed_bounds=false)
             @test result.problem === problem
             @test !any(changed)
             @test problem.row_lower == original.row_lower

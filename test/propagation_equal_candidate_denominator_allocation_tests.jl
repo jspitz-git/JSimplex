@@ -51,7 +51,8 @@ end
         saved_upper=JSimplex._exact_rational.(bound_value.(problem.column_upper))
         expected=big(tighten_upper ? 4 : 2)+(mode==:exact ? big(0)//1 : big(2)//big(2)^200)
         setprecision(BigFloat,ambient) do
-            changed=falses(2);result=JSimplex._propagate_row_bounds(problem,trues(1),changed)
+            changed=falses(2)
+            result=JSimplex._propagate_row_bounds(problem,trues(1),changed; directed_bounds=false)
             if mode==:inexact && ambient<256
                 @test result.problem === problem
                 @test !any(changed) && isempty(result.postsolve_stack)
@@ -111,7 +112,7 @@ end
     for T in (Float32,Float64,BigFloat,Rational{BigInt}), kind in (:integer_positive_upper,:integer_positive_lower,:integer_negative_upper,:integer_negative_lower,:fraction_positive_upper,:fraction_positive_lower,:fraction_negative_upper,:fraction_negative_lower,:unequal_denominator,:zero_endpoint)
         problem,pass=propagation_equal_candidate_denominator_probe(kind;count=4,T)
         original=deepcopy(problem);changed=falses(8)
-        result=JSimplex._propagate_row_bounds(problem,trues(4),changed)
+        result=JSimplex._propagate_row_bounds(problem,trues(4),changed; directed_bounds=false)
         lower=fill(T(kind==:zero_endpoint ? -1 : 1),8);upper=fill(T(5),8)
         if kind==:unequal_denominator
             upper=repeat(T[5,7//2],4)

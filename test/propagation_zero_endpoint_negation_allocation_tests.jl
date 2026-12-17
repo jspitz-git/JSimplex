@@ -75,14 +75,23 @@ end
         problem.row_lower[1], problem.row_upper[1] = Bound(endpoint), Bound(endpoint)
         setprecision(BigFloat, ambient) do
             changed = falses(2)
-            result = JSimplex._propagate_row_bounds(problem, trues(1), changed)
-            # The exact candidate differs slightly from -3/coefficient and is
-            # unrepresentable at this precision; replacing the endpoint by zero
-            # would incorrectly accept the nearby representable bound.
+            result = JSimplex._propagate_row_bounds(problem, trues(1), changed; directed_bounds=false)
+            # Strict conversion must reject the inexact candidate on both sides.
             @test result.problem === problem
             @test !any(changed)
             @test !isfinite(result.problem.column_lower[1])
             @test !isfinite(result.problem.column_upper[1])
+
+            # In default mode the two adjacent bounds must bracket the exact
+            # quotient, including the low bits of the stored row endpoint.
+            directed_changed = falses(2)
+            directed = JSimplex._propagate_row_bounds(problem, trues(1), directed_changed)
+            exact = (Rational{BigInt}(endpoint) - 3) / coefficient
+            lo = bound_value(directed.problem.column_lower[1])
+            hi = bound_value(directed.problem.column_upper[1])
+            @test Rational{BigInt}(lo) < exact < Rational{BigInt}(hi)
+            @test nextfloat(lo) == hi
+            @test directed_changed == [true, false]
             @test precision(bound_value(problem.row_lower[1])) == 256
         end
     end

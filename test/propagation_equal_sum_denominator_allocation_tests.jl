@@ -34,7 +34,7 @@ end
         saved_upper=JSimplex._exact_rational.(JSimplex.bound_value.(problem.column_upper))
         expected=mode==:exact ? big(5)//2 : big(3)-big(2)//big(2)^200
         setprecision(BigFloat,ambient) do
-            result=JSimplex.propagate_row_bounds(problem)
+            result=JSimplex.propagate_row_bounds(problem; directed_bounds=false)
             if mode==:inexact && ambient<256
                 @test result.problem === problem
                 @test isempty(result.postsolve_stack)
