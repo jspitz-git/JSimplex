@@ -471,30 +471,34 @@ end
         problem = LinearProblem(sparse(T[3 -1]), T[-4, 2];
             row_upper=T[2], column_lower=[T(-1), nothing],
             column_upper=[nothing, T(2)])
-        for interval in (nothing, 1, 2, 3, 20)
-            @testset "$T, interval=$interval" begin
-                result = if isnothing(interval)
+        for presolve in (true, false), interval in (nothing, 1, 2, 3, 20)
+            @testset "$T, presolve=$presolve, interval=$interval" begin
+                result = if isnothing(interval) && presolve
                     @inferred solve(problem)
+                elseif isnothing(interval)
+                    @inferred solve(problem; options=SolverOptions(T; presolve=false))
                 else
-                    @inferred solve(problem; options=SolverOptions(T; refactorization_interval=interval))
+                    @inferred solve(problem; options=SolverOptions(T; presolve, refactorization_interval=interval))
                 end
                 @test result isa Solution{T}
                 @test result.status == OPTIMAL
                 @test result.primal == T[-1, -5]
                 @test result.objective_value == T(-6)
-                # Projection can replace one cleanup pivot when the typed
-                # postsolved value is representable in the original basis.
-                @test result.statistics.iterations in (1, 2)
+                # Floating-point presolve recovers this optimum without a pivot.
+                # The exact solve and the unreduced LP each need one pivot.
+                @test result.statistics.iterations == (presolve && T <: AbstractFloat ? 0 : 1)
             end
         end
     end
 
     problem = LinearProblem(sparse(Float32[3 -1]), Float32[-4, 2];
         row_upper=Float32[2], column_lower=[-1f0, nothing], column_upper=[nothing, 2f0])
-    limited = @inferred solve(problem; options=SolverOptions(Float32; iteration_limit=1))
-    @test limited.status == ITERATION_LIMIT
-    @test limited.statistics.iterations == 1
-    @test limited.statistics.refactorizations == 1
+    presolved = @inferred solve(problem; options=SolverOptions(Float32; iteration_limit=1))
+    @test presolved.status == OPTIMAL
+    @test presolved.statistics.iterations == 0
+    @test presolved.statistics.refactorizations == 1
+    @test presolved.primal == Float32[-1, -5]
+    @test presolved.objective_value == -6f0
 
     for exception in (SingularException(7), ZeroPivotException(7))
         captured = try
@@ -506,6 +510,27 @@ end
         end
         @test captured === exception
     end
+end
+
+@testset "Phase-I iteration limit counts completed pivots" begin
+    # Two independent copies of the roundoff case require one pivot each.
+    problem = LinearProblem(sparse(Float32[3 -1 0 0; 0 0 3 -1]), Float32[-4, 2, -4, 2];
+        row_upper=Float32[2, 2], column_lower=[-1f0, nothing, -1f0, nothing],
+        column_upper=[nothing, 2f0, nothing, 2f0])
+    limited = @inferred solve(problem; options=SolverOptions(Float32;
+        presolve=false, iteration_limit=1, refactorization_interval=1))
+    @test limited.status == ITERATION_LIMIT
+    @test limited.statistics.iterations == 1
+    @test limited.statistics.refactorizations == 1
+    @test isnothing(limited.primal)
+    @test isnothing(limited.objective_value)
+
+    completed = @inferred solve(problem; options=SolverOptions(Float32;
+        presolve=false, iteration_limit=2, refactorization_interval=1))
+    @test completed.status == OPTIMAL
+    @test completed.statistics.iterations == 2
+    @test completed.primal == Float32[-1, -5, -1, -5]
+    @test completed.objective_value == -12f0
 end
 
 @testset "Floating status certificates reject unresolved roundoff" begin
