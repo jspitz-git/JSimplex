@@ -32,8 +32,12 @@ end
 end
 
 @testset "Partially feasible crash basis is extended without slack restart" begin
-    for T in (Float64,Rational{BigInt})
-        p=LinearProblem(sparse(reshape(T[1,1],2,1)),T[1];row_lower=T[1,2],row_upper=T[1,2])
+    # Exact cancellation in A' y certifies x = 1, x = 2 even in Float64.
+    # A gap of 1.5e-7 violates one row at x = 1, but the two default
+    # feasibility allowances overlap, so it cannot certify infeasibility.
+    for (T,second,expected) in ((Float64,2,INFEASIBLE), (Rational{BigInt},2,INFEASIBLE),
+                                (Float64,1 + 1.5e-7,NUMERICAL_ERROR))
+        p=LinearProblem(sparse(reshape(T[1,1],2,1)),T[1];row_lower=T[1,second],row_upper=T[1,second])
         policy=JSimplex.NumericalPolicy(T;simplex_strategy=:adaptive,crash=true,phase_one=true)
         d=JSimplex.SimplexDiagnostics()
         options=SolverOptions(T;algorithm=:primal,verbose=false)
@@ -47,9 +51,11 @@ end
         @test length(map.artificial_columns)==1
         @test JSimplex._start_primal_feasible(phase)
         result=JSimplex.run_phase_one!(crash,JSimplex.SimplexRunBudget(crash),policy,()->false)
-        # Floating interval arithmetic cannot prove an exactly zero A' y
-        # coefficient on an unbounded variable. Keep that proof inconclusive.
-        @test result.status==(T <: Rational ? INFEASIBLE : NUMERICAL_ERROR)
-        T <: AbstractFloat && @test occursin("certificate is inconclusive",result.message)
+        @test result.status==expected
+        if expected==NUMERICAL_ERROR
+            @test result.message=="phase I infeasibility certificate is inconclusive"
+        else
+            @test result.message=="phase I optimum certifies original infeasibility"
+        end
     end
 end

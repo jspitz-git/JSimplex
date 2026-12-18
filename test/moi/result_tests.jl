@@ -294,11 +294,11 @@ function _moi_row_model()
     return source
 end
 
-function _moi_unbounded_recession_model(::Type{T}) where {T}
+function _moi_unbounded_recession_model(::Type{T}, coefficient=2) where {T}
     source = MOI.Utilities.Model{T}()
     x, y = MOI.add_variables(source, 2)
     row = MOI.ScalarAffineFunction(
-        [MOI.ScalarAffineTerm(T(-1), x), MOI.ScalarAffineTerm(T(2), y)],
+        [MOI.ScalarAffineTerm(T(-1), x), MOI.ScalarAffineTerm(T(coefficient), y)],
         zero(T),
     )
     MOI.add_constraint(source, row, MOI.LessThan(zero(T)))
@@ -314,8 +314,19 @@ function _moi_unbounded_recession_model(::Type{T}) where {T}
 end
 
 @testset "MOI recession status follows numeric certification" begin
+    # The direction (1, 1/2) cancels exactly in the original row.
+    certified = JSimplex.Optimizer{Float64}()
+    MOI.optimize!(certified, _moi_unbounded_recession_model(Float64))
+    @test MOI.get(certified, MOI.TerminationStatus()) == MOI.DUAL_INFEASIBLE
+    @test MOI.get(certified, MOI.RawStatusString()) == "unbounded improving direction"
+    @test MOI.get(certified, MOI.ResultCount()) == 0
+    @test MOI.get(certified, MOI.PrimalStatus()) == MOI.NO_SOLUTION
+
+    # Test the original auxiliary direction directly. With coefficient 3,
+    # the Float64 enclosure for -1 + 3*(1/3) cannot prove the required sign.
     inexact = JSimplex.Optimizer{Float64}()
-    MOI.optimize!(inexact, _moi_unbounded_recession_model(Float64))
+    MOI.set(inexact, MOI.RawOptimizerAttribute("presolve"), false)
+    MOI.optimize!(inexact, _moi_unbounded_recession_model(Float64, 3))
     @test MOI.get(inexact, MOI.TerminationStatus()) == MOI.NUMERICAL_ERROR
     @test MOI.get(inexact, MOI.RawStatusString()) ==
           "auxiliary direction has uncertain feasibility or objective improvement"
