@@ -492,17 +492,19 @@ end
 _bound_flipping_ratio_test(workspace::SimplexWorkspace{T}, tableau_row::Vector{T},
                            orientation::T, violation::T) where {T} =
     _bound_flipping_ratio_test_indices(workspace, tableau_row, orientation, violation,
-                                       eachindex(tableau_row))
+                                       eachindex(tableau_row), eachindex(workspace.basis.states))
 
 function _bound_flipping_ratio_test_indices(workspace::SimplexWorkspace{T}, tableau_row::Vector{T},
-                                    orientation::T, violation::T, indices) where {T}
+                                    orientation::T, violation::T, indices, boxed_indices=indices) where {T}
     flips = workspace.scratch.flips
     empty!(flips)
     cutoff = workspace.progress.numerical_policy.pivot_validation ? zero(T) : _dual_pivot_cutoff(T)
     # A boxed variable matters only when it can move in this tableau row.
     # Otherwise keep the linear Harris pass and its stronger pivot choice.
+    # The full scan must see boxed variables even if the row is truncated.
+    # Only the sparse adapter supplies a validated support for both passes.
     has_boxed = false
-    for index in indices
+    for index in boxed_indices
         if isfinite(workspace.lower[index]) && isfinite(workspace.upper[index]) &&
            _dual_pivot_eligible(workspace, index, orientation * tableau_row[index], cutoff)
             has_boxed = true

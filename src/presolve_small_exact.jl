@@ -130,10 +130,14 @@ end
     return raw(op(wide(a), wide(b)))
 end
 
+# Restrict mixed operations to scalar inputs that can be converted exactly.
+# Other Real types may provide their own arithmetic (e.g. dual numbers).
+const Scalar = Union{Integer,Rational,AbstractFloat}
+
 for op in (:+, :-, :*, :/)
     @eval Base.$op(a::E, b::E) = binary(Base.$op, a, b)
-    @eval Base.$op(a::E, b::Real) = Base.$op(a, E(b))
-    @eval Base.$op(a::Real, b::E) = Base.$op(E(a), b)
+    @eval Base.$op(a::E, b::Scalar) = Base.$op(a, E(b))
+    @eval Base.$op(a::Scalar, b::E) = Base.$op(E(a), b)
 end
 Base.:-(a::E) = a.v isa S && numerator(a.v) != typemin(Int128) ? raw(-a.v) : raw(-wide(a))
 
@@ -158,8 +162,8 @@ end
 
 for op in (:<, :>, :<=, :>=, :(==))
     @eval Base.$op(a::E, b::E) = comparison(Base.$op, a, b)
-    @eval Base.$op(a::E, b::Real) = Base.$op(a, E(b))
-    @eval Base.$op(a::Real, b::E) = Base.$op(E(a), b)
+    @eval Base.$op(a::E, b::Scalar) = Base.$op(a, E(b))
+    @eval Base.$op(a::Scalar, b::E) = Base.$op(E(a), b)
 end
 
 # Same-denominator propagation shortcuts operate on raw numerators. Only Int128
