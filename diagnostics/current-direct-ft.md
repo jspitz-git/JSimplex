@@ -1,7 +1,14 @@
 # Aktuální prototyp přímého FT
 
 Aktuální experimentální verze je v
-[ft-paired-rhs-integrated](ft-paired-rhs-integrated/README.md).
+[ft-paired-rhs-simd-integrated](ft-paired-rhs-simd-integrated/README.md).
+
+Na ARM64 nyní párový FTRAN při násobícím škálování vyhodnocuje
+bitové kontroly obou pravých stran současně pomocí SIMD. U stejně
+dlouhých vektorů Float64 ověří každý index z permutace jednou
+pro škálu a obě pravé strany. Na ostatních architekturách, při
+dělení a při nesplnění podmínek pokračuje dosavadní příprava.
+Položka `paired_rhs_simd` potvrzuje instalaci podpory.
 
 Při přípravě obou pravých stran před substitucí L používá běžný
 proložený párový FTRAN bitové kontroly Float64. Způsob škálování
@@ -123,9 +130,9 @@ přesné využití a řídkou větev BTRANu a adaptivní FTRAN. Proloženou cest
 volí `FT_PAIR_LAYOUT=interleaved`.
 
 Běžný vstup je
-[reproduce/direct-worker.jl](ft-paired-rhs-integrated/reproduce/direct-worker.jl).
+[reproduce/direct-worker.jl](ft-paired-rhs-simd-integrated/reproduce/direct-worker.jl).
 Vstup pro ověření `medium.mps` je
-[reproduce/medium-worker.jl](ft-paired-rhs-integrated/reproduce/medium-worker.jl).
+[reproduce/medium-worker.jl](ft-paired-rhs-simd-integrated/reproduce/medium-worker.jl).
 Přesné zdroje, konfigurace, audity a hashe jsou v
 [current-direct-ft.json](current-direct-ft.json).
 
@@ -148,26 +155,26 @@ zopakovalo v měřených párech 172 925 iterací, 744 refaktorizací,
 bitově shodný cíl, otisk primárního řešení a shodu všech 2 883
 kontrolních bodů. Ověření přebírá certifikaci této měřené větve
 po porovnání výpočetních definic a ověření vstupního programu.
-Bitové kontroly spolu s výběrem škálování před smyčkou snížily
-průměrný čas přípravy ze 104,047 na 97,902 s. Změny času celého
-řešení byly −16,27 a +24,09 s. Po integraci bylo na prvních 2 400
-pivotech `medium.mps` ověřeno všech 2 400 příprav obou pravých stran
+SIMD se společnou kontrolou indexu snížilo průměrný čas přípravy
+ze 104,32 na 83,52 s. Čas celého řešení se v prvním páru zvýšil
+o 16,54 s a ve druhém klesl o 44,54 s. Po integraci bylo na prvních
+2 400 pivotech `medium.mps` ověřeno všech 2 400 příprav pomocí SIMD
 včetně příznaků a počtů nenulových hodnot, všech 2 400 párových
 substitucí L a 25krát také výstupní a pracovní vektory po U.
-[Ověření vstupů a certifikace](ft-paired-rhs-integrated/results/integration-verification.json)
-· [Měřené páry na medium.mps](ft-paired-rhs-full/README.md)
+[Ověření vstupů a certifikace](ft-paired-rhs-simd-integrated/results/integration-verification.json)
+· [Měřené páry na medium.mps](ft-paired-rhs-simd-full/README.md)
 
 ## Navazující měření
 
 Při shodných zdrojích, vstupu a nastavení lze převzít audit s hashem
 v aktuálním manifestu. Výkonnostní srovnání použije čerstvá měření v obrácených
 párech. Předchozí manifest je v
-[archivované referenci](ft-paired-rhs-integrated/previous-prototype.json).
+[archivované referenci](ft-paired-rhs-simd-integrated/previous-prototype.json).
 
 ## Monitor korekcí BTRANu
 
 Diagnostiku zapnete použitím
-[`reproduce/ft-monitor-worker.jl`](ft-paired-rhs-integrated/reproduce/ft-monitor-worker.jl)
+[`reproduce/ft-monitor-worker.jl`](ft-paired-rhs-simd-integrated/reproduce/ft-monitor-worker.jl)
 se stejnými argumenty a nastavením jako pro běžný vstup. Výchozí režim
 `passive` pouze pozoruje. Volba `FT_BTRAN_MONITOR_MODE=refactor`
 refaktorizuje při první výstraze v každém cyklu. Výsledný TOML obsahuje
@@ -183,7 +190,7 @@ a uložené běhy aktuálního i předchozího prototypu. Ověří také podklad
 dvou obrácených párů na `medium.mps` při FT/240.
 
 ```sh
-python3 -B diagnostics/ft-paired-rhs-integrated/reproduce/audit.py
+python3 -B diagnostics/ft-paired-rhs-simd-integrated/reproduce/audit.py
 ```
 
 Kopii repozitáře můžete umístit na libovolnou cestu. Ověřovací skript
