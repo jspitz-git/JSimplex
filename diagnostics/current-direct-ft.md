@@ -1,9 +1,15 @@
 # Aktuální prototyp přímého FT
 
 Aktuální experimentální verze je v
-[ft-paired-rhs-simd-integrated](ft-paired-rhs-simd-integrated/README.md).
+[ft-paired-rhs-fixed-integrated](ft-paired-rhs-fixed-integrated/README.md).
 
-Na ARM64 nyní párový FTRAN při násobícím škálování vyhodnocuje
+Při násobícím škálování na ARM64 načte varianta `fixed` před smyčkou
+ukazatele na obě pravé strany, škálu, permutaci a proložený výstup.
+Všechny zůstávají uvnitř `GC.@preserve`. Společný rozsah indexů
+pokrývá čtení permutace a zápis výsledku. Položka `paired_rhs_fixed`
+potvrzuje instalaci podpory.
+
+Na ARM64 párový FTRAN při násobícím škálování vyhodnocuje
 bitové kontroly obou pravých stran současně pomocí SIMD. U stejně
 dlouhých vektorů Float64 ověří každý index z permutace jednou
 pro škálu a obě pravé strany. Na ostatních architekturách, při
@@ -130,9 +136,9 @@ přesné využití a řídkou větev BTRANu a adaptivní FTRAN. Proloženou cest
 volí `FT_PAIR_LAYOUT=interleaved`.
 
 Běžný vstup je
-[reproduce/direct-worker.jl](ft-paired-rhs-simd-integrated/reproduce/direct-worker.jl).
+[reproduce/direct-worker.jl](ft-paired-rhs-fixed-integrated/reproduce/direct-worker.jl).
 Vstup pro ověření `medium.mps` je
-[reproduce/medium-worker.jl](ft-paired-rhs-simd-integrated/reproduce/medium-worker.jl).
+[reproduce/medium-worker.jl](ft-paired-rhs-fixed-integrated/reproduce/medium-worker.jl).
 Přesné zdroje, konfigurace, audity a hashe jsou v
 [current-direct-ft.json](current-direct-ft.json).
 
@@ -155,26 +161,27 @@ zopakovalo v měřených párech 172 925 iterací, 744 refaktorizací,
 bitově shodný cíl, otisk primárního řešení a shodu všech 2 883
 kontrolních bodů. Ověření přebírá certifikaci této měřené větve
 po porovnání výpočetních definic a ověření vstupního programu.
-SIMD se společnou kontrolou indexu snížilo průměrný čas přípravy
-ze 104,32 na 83,52 s. Čas celého řešení se v prvním páru zvýšil
-o 16,54 s a ve druhém klesl o 44,54 s. Po integraci bylo na prvních
-2 400 pivotech `medium.mps` ověřeno všech 2 400 příprav pomocí SIMD
+Varianta `fixed` snížila průměrný čas přípravy z 83,76 na 73,32 s.
+Čas celého řešení se v prvním páru zvýšil o 10,67 s a ve druhém
+klesl o 1,01 s. Po integraci bylo na prvních 2 400 pivotech
+`medium.mps` ověřeno všech 2 400 příprav pomocí `fixed` proti
+předchozí variantě SIMD i původnímu skalárnímu výpočtu
 včetně příznaků a počtů nenulových hodnot, všech 2 400 párových
 substitucí L a 25krát také výstupní a pracovní vektory po U.
-[Ověření vstupů a certifikace](ft-paired-rhs-simd-integrated/results/integration-verification.json)
-· [Měřené páry na medium.mps](ft-paired-rhs-simd-full/README.md)
+[Ověření vstupů a certifikace](ft-paired-rhs-fixed-integrated/results/integration-verification.json)
+· [Měřené páry na medium.mps](ft-paired-rhs-fixed-full/README.md)
 
 ## Navazující měření
 
 Při shodných zdrojích, vstupu a nastavení lze převzít audit s hashem
 v aktuálním manifestu. Výkonnostní srovnání použije čerstvá měření v obrácených
 párech. Předchozí manifest je v
-[archivované referenci](ft-paired-rhs-simd-integrated/previous-prototype.json).
+[archivované referenci](ft-paired-rhs-fixed-integrated/previous-prototype.json).
 
 ## Monitor korekcí BTRANu
 
 Diagnostiku zapnete použitím
-[`reproduce/ft-monitor-worker.jl`](ft-paired-rhs-simd-integrated/reproduce/ft-monitor-worker.jl)
+[`reproduce/ft-monitor-worker.jl`](ft-paired-rhs-fixed-integrated/reproduce/ft-monitor-worker.jl)
 se stejnými argumenty a nastavením jako pro běžný vstup. Výchozí režim
 `passive` pouze pozoruje. Volba `FT_BTRAN_MONITOR_MODE=refactor`
 refaktorizuje při první výstraze v každém cyklu. Výsledný TOML obsahuje
@@ -190,7 +197,7 @@ a uložené běhy aktuálního i předchozího prototypu. Ověří také podklad
 dvou obrácených párů na `medium.mps` při FT/240.
 
 ```sh
-python3 -B diagnostics/ft-paired-rhs-simd-integrated/reproduce/audit.py
+python3 -B diagnostics/ft-paired-rhs-fixed-integrated/reproduce/audit.py
 ```
 
 Kopii repozitáře můžete umístit na libovolnou cestu. Ověřovací skript
