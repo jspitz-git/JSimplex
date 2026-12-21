@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "status": "current_experimental_direct_ft_prototype",
-  "designated_utc": "2026-12-20T09:53:14.262109+00:00",
-  "authorization": "User requested integration of fixed pointers in paired FTRAN input preparation",
+  "designated_utc": "2026-12-21T22:38:17.692600+00:00",
+  "authorization": "User requested integration of post_guard in paired FTRAN input preparation",
   "paths_relative_to": "repository root",
-  "suite": "diagnostics/ft-paired-rhs-fixed-integrated",
+  "suite": "diagnostics/ft-paired-rhs-post-guard-integrated",
   "selected_variant": "candidate",
   "entrypoint": {
-    "path": "diagnostics/ft-paired-rhs-fixed-integrated/reproduce/direct-worker.jl",
-    "sha256": "908462a486aa2c29a53ef41ed03901c58b3a2c2859e99d00a800369512eb242f"
+    "path": "diagnostics/ft-paired-rhs-post-guard-integrated/reproduce/direct-worker.jl",
+    "sha256": "a8a51976347279cc58164c00884aacf17209fa28a995c98e810af7aaf0374d55"
   },
   "working_project": "diagnostics/ft-ftran-history-integrated/snapshot",
   "source_manifests": {
     "sources.json": {
-      "path": "diagnostics/ft-paired-rhs-fixed-integrated/sources.json",
-      "sha256": "f5b0c3fb2ffac1ea15873b2af1c9b9a6a7f21c28c37455d531df6bdef8fbe73a"
+      "path": "diagnostics/ft-paired-rhs-post-guard-integrated/sources.json",
+      "sha256": "eca1f356e50329c70023213b7d5bf1442417f9230e5d9f0d9da44c7aa07ac97e"
     },
     "references.json": {
-      "path": "diagnostics/ft-paired-rhs-fixed-integrated/references.json",
-      "sha256": "3b40c6fa06a795d9af9f75970448266f29796c0532ea707cdf7b8a79d14d65da"
+      "path": "diagnostics/ft-paired-rhs-post-guard-integrated/references.json",
+      "sha256": "eefffa7bf2651136007a427e289fbf641b7198cee2f41f5e39f3ab00e7e00f07"
     }
   },
   "candidate_definition": [
@@ -197,6 +197,14 @@
     {
       "path": "diagnostics/ft-paired-rhs-fixed-integrated/reproduce/fixed.jl",
       "sha256": "bb3d872bd0f6eed9fe9df1d913c394fdea5b029c8a891bb3c50eb84a6de7c981"
+    },
+    {
+      "path": "diagnostics/ft-paired-rhs-post-guard-integrated/reproduce/loader.jl",
+      "sha256": "3237aa7ddbccbb24101f1fee99becb70449b094ee5f09415d3fe9a174aefea72"
+    },
+    {
+      "path": "diagnostics/ft-paired-rhs-post-guard-integrated/reproduce/post-guard.jl",
+      "sha256": "bbcf560736a53a17517033daa8b81da24d404d2ca21babc8c29b9550452355c2"
     }
   ],
   "kernel_directory": "diagnostics/ft-ftran-history-integrated/kernel",
@@ -230,8 +238,8 @@
   },
   "reusable_audits": {
     "afiro": {
-      "path": "diagnostics/ft-paired-rhs-fixed-integrated/results/afiro-240-audit.toml",
-      "sha256": "eb92d44458048006c23d0719a6ef4deb697fd403aaff0ada12c3f25f7d15dded",
+      "path": "diagnostics/ft-paired-rhs-post-guard-integrated/results/afiro-240-audit.toml",
+      "sha256": "80ecf02458c34932a2d7581b8aeb79f9b894e53990deea75a1d9442a10aca448",
       "status": "OPTIMAL",
       "input_sha256": "28c80012b6e7da7df5d2e1e7220ee26e4f684a34b6958f77b14f0277225d65fd",
       "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
@@ -332,13 +340,16 @@
       "paired_rhs_simd_checks": 0,
       "paired_rhs_fixed": true,
       "paired_rhs_fixed_checks": 0,
+      "paired_rhs_post_guard": true,
+      "paired_rhs_post_guard_checks": 0,
+      "paired_rhs_post_guard_prefix_uses": 0,
       "start_receipt": {
-        "path": "diagnostics/ft-paired-rhs-fixed-integrated/results/afiro-240-audit.started.json",
-        "sha256": "fef44f8d1e6fd29eb05c0851b31f86cbe76242d8fea38f7337523f2ca9a45627"
+        "path": "diagnostics/ft-paired-rhs-post-guard-integrated/results/afiro-240-audit.started.json",
+        "sha256": "5149920e9860cb1ebf1f75bce12f56beafae13fb8ecadca8ef14b89615f6a264"
       },
       "process_receipt": {
-        "path": "diagnostics/ft-paired-rhs-fixed-integrated/results/afiro-240-audit.process.json",
-        "sha256": "223a65bbb1ec9ca1fc893ffe393b5b99ee8055cb3372458e14ac4733c2e9d683"
+        "path": "diagnostics/ft-paired-rhs-post-guard-integrated/results/afiro-240-audit.process.json",
+        "sha256": "549eff34d6cfcbfe9127e38b5951b3068cc23b27c757b8201483f51f49c8054b"
       },
       "recorded_variant": "candidate",
       "cpu": 4,
@@ -346,8 +357,8 @@
       "audited_paired_solves": 9
     },
     "sc50a": {
-      "path": "diagnostics/ft-paired-rhs-fixed-integrated/results/sc50a-240-audit.toml",
-      "sha256": "db8b8cc93a43993285803b49207489e2a6da8a7679ae153da1b06343014403c0",
+      "path": "diagnostics/ft-paired-rhs-post-guard-integrated/results/sc50a-240-audit.toml",
+      "sha256": "be3c20551301cd97aa340b4ebc96b97be92cfd5fed3756326fa84c5f034fa8ce",
       "status": "OPTIMAL",
       "input_sha256": "c4571004af37a0c7d49099f8fcc513885401784d32f712bf44e014e40348c521",
       "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
@@ -448,13 +459,16 @@
       "paired_rhs_simd_checks": 0,
       "paired_rhs_fixed": true,
       "paired_rhs_fixed_checks": 0,
+      "paired_rhs_post_guard": true,
+      "paired_rhs_post_guard_checks": 0,
+      "paired_rhs_post_guard_prefix_uses": 0,
       "start_receipt": {
-        "path": "diagnostics/ft-paired-rhs-fixed-integrated/results/sc50a-240-audit.started.json",
-        "sha256": "93eba7c920818e450f3943e353f8b33f30c4f1afe25e5aaa0774b8122da567cb"
+        "path": "diagnostics/ft-paired-rhs-post-guard-integrated/results/sc50a-240-audit.started.json",
+        "sha256": "2e6de348262f67057a9dea91e3c8189243c26d24d29da90de3173464e6daf9b8"
       },
       "process_receipt": {
-        "path": "diagnostics/ft-paired-rhs-fixed-integrated/results/sc50a-240-audit.process.json",
-        "sha256": "801c007ab5d589aeebab1521462f1207feadc902be34d15e079326f71402e7f3"
+        "path": "diagnostics/ft-paired-rhs-post-guard-integrated/results/sc50a-240-audit.process.json",
+        "sha256": "3019d29966d62b7a295a0bc11bd57ecfd34125a08e9ed1a8f43c64450741d452"
       },
       "recorded_variant": "candidate",
       "cpu": 4,
@@ -462,8 +476,8 @@
       "audited_paired_solves": 33
     },
     "runtime": {
-      "path": "diagnostics/ft-paired-rhs-fixed-integrated/results/runtime-240-audit.toml",
-      "sha256": "d2278b0790d2204676e1f8684fac3cc3d078568a0f1bd167f6d84f29fa996d06",
+      "path": "diagnostics/ft-paired-rhs-post-guard-integrated/results/runtime-240-audit.toml",
+      "sha256": "d4ea8493da214bf238ab970d0304f3a265352e6517603e2fedca83af1ec9db2d",
       "status": "OPTIMAL",
       "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
       "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
@@ -564,13 +578,16 @@
       "paired_rhs_simd_checks": 0,
       "paired_rhs_fixed": true,
       "paired_rhs_fixed_checks": 0,
+      "paired_rhs_post_guard": true,
+      "paired_rhs_post_guard_checks": 0,
+      "paired_rhs_post_guard_prefix_uses": 0,
       "start_receipt": {
-        "path": "diagnostics/ft-paired-rhs-fixed-integrated/results/runtime-240-audit.started.json",
-        "sha256": "2df71c3b1798daaa86cbb6eeaf4678c6676a86ad300e99346501d3875c32a75d"
+        "path": "diagnostics/ft-paired-rhs-post-guard-integrated/results/runtime-240-audit.started.json",
+        "sha256": "ae45ac09d3ff2428135b7e90c1ab3869494475afd1160d0b858c377c97062770"
       },
       "process_receipt": {
-        "path": "diagnostics/ft-paired-rhs-fixed-integrated/results/runtime-240-audit.process.json",
-        "sha256": "210c5cd3dadacf384ccea5c6e67f9cfdeccde1583a3d0b6f27387cb7768be30f"
+        "path": "diagnostics/ft-paired-rhs-post-guard-integrated/results/runtime-240-audit.process.json",
+        "sha256": "75fc0cdeacd9bfd5d9221c57ad8f6a488ba8e9ebbbdecb1f0f46c0811c086f1c"
       },
       "recorded_variant": "candidate",
       "cpu": 2,
@@ -580,24 +597,24 @@
   },
   "evidence": {
     "verification": {
-      "path": "diagnostics/ft-paired-rhs-fixed-integrated/results/integration-verification.json",
-      "sha256": "53ca9bf542a68ae71c147ccbace647b83079d937e2da05991efa0284f1125e8f"
+      "path": "diagnostics/ft-paired-rhs-post-guard-integrated/results/integration-verification.json",
+      "sha256": "c642b4a7b0b101df374b481e12ede7bd9549015021c7bc0b251ac952d5b033d9"
     },
     "medium_certificate": {
-      "path": "diagnostics/ft-paired-rhs-fixed-full/results/medium-fixed-2.toml",
-      "sha256": "57f431dd6b860aba0af33ecea0fe637e34ecf85683bb595e4a4df74f3a6766e3"
+      "path": "diagnostics/ft-paired-rhs-post-guard-full/results/medium-post_guard-2.toml",
+      "sha256": "ca19e39dd1216d0ef22c1df53195e2121712cca002921498f60bb6190be6f32c"
     },
     "medium_pivot_trace": {
-      "path": "diagnostics/ft-paired-rhs-fixed-full/results/medium-fixed-2.toml.trajectory.tsv",
+      "path": "diagnostics/ft-paired-rhs-post-guard-full/results/medium-post_guard-2.toml.trajectory.tsv",
       "sha256": "41a878b7fbab571eabdc3d11877cead060a05104f52f22195d0e6b2d7bf05582"
     },
     "whole_solve_comparison": {
-      "path": "diagnostics/ft-paired-rhs-fixed-full/results/summary.json",
-      "sha256": "135edb9d4ffa33cbd5ece290ca8c92e0d5020cf683bced32d3e3e0d488c786fd"
+      "path": "diagnostics/ft-paired-rhs-post-guard-full/results/summary.json",
+      "sha256": "89ce290608063548064c1a061f80848363a7bf5389a7a5a2a7fd99da2f1c1b85"
     },
     "medium_prefix": {
-      "path": "diagnostics/ft-paired-rhs-fixed-integrated/results/medium-prefix.toml",
-      "sha256": "afdaf7cfd3fd10f3150509019d0bcafa129a5392f693e5fb87eda2cdb5530c8a",
+      "path": "diagnostics/ft-paired-rhs-post-guard-integrated/results/medium-prefix.toml",
+      "sha256": "c29ea9e8252f7647383a9f3bb012407eac33403d11c857cf8ad749e09dfac663",
       "status": "ITERATION_LIMIT",
       "input_sha256": "79c374a584b1463305cf4b0faee8920d0364df2dd5d0468a44ab58d9e9d49dc0",
       "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 2400, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
@@ -697,80 +714,83 @@
       "paired_rhs_simd_checks": 2400,
       "paired_rhs_fixed": true,
       "paired_rhs_fixed_checks": 2400,
+      "paired_rhs_post_guard": true,
+      "paired_rhs_post_guard_checks": 2400,
+      "paired_rhs_post_guard_prefix_uses": 2399,
       "start_receipt": {
-        "path": "diagnostics/ft-paired-rhs-fixed-integrated/results/medium-prefix.started.json",
-        "sha256": "b84ab8bdab2b8773fe90903d918b9a0b37386fe1b333ed4f25aa12f6cf2d9e01"
+        "path": "diagnostics/ft-paired-rhs-post-guard-integrated/results/medium-prefix.started.json",
+        "sha256": "dff4e3aff90f69c96d0248e36c02093d262d1d32398208e24a30cc50bc6e9f52"
       },
       "process_receipt": {
-        "path": "diagnostics/ft-paired-rhs-fixed-integrated/results/medium-prefix.process.json",
-        "sha256": "c39485850a3ee874c673c961eea06f0dbf9d68794ae57709abc3eef72c02682b"
+        "path": "diagnostics/ft-paired-rhs-post-guard-integrated/results/medium-prefix.process.json",
+        "sha256": "5cc74e9ceb0e46a8714ec59ed052df7368a93e9a8b2aa03385083ad6e09e31bc"
       },
       "recorded_variant": "candidate",
       "cpu": 5,
       "trajectory": {
-        "path": "diagnostics/ft-paired-rhs-fixed-integrated/results/medium-prefix.toml.trajectory.tsv",
+        "path": "diagnostics/ft-paired-rhs-post-guard-integrated/results/medium-prefix.toml.trajectory.tsv",
         "sha256": "ccbac4c1f70d1f51a575ca27cc08b2387ffb546849e0beb05349005b0167b4f8",
         "records": 40
       }
     },
     "matching_solve_transforms": {
-      "path": "diagnostics/ft-paired-rhs-fixed-integrated/reproduce/compare-live.jl",
-      "sha256": "eb9eab1a9ce606adc42fb505199d957698796fb45549cec57278fd62f9b5b76d"
+      "path": "diagnostics/ft-paired-rhs-post-guard-integrated/reproduce/compare-live.jl",
+      "sha256": "08c48a1eedc7bfab283b4c070e4fc538f8f3877031b91dea62d18ffd85b96baf"
     },
     "interpretation": {
-      "path": "diagnostics/ft-paired-rhs-fixed-integrated/README.md",
-      "sha256": "b943e9150f639e786aa3e004ebc24817c21a58519c6bd0a0d19c923a480d0879"
+      "path": "diagnostics/ft-paired-rhs-post-guard-integrated/README.md",
+      "sha256": "568c863a497a98226155c8b2e4cfb98f51bcfb1a8d59f90e70a767b1c8a6cc79"
     },
     "designator": {
-      "path": "diagnostics/ft-paired-rhs-fixed-integrated/designate.py",
-      "sha256": "6ceed100fb054c9517b1e9075d38f1e89ee1de41bf702bffe3eefede18d8c202"
+      "path": "diagnostics/ft-paired-rhs-post-guard-integrated/designate.py",
+      "sha256": "ed9639d17d4025256d389752684ce2ca9b7fbeb27ce51b46e580329b9fdf4163"
     }
   },
   "last_comparison": {
-    "scope": "Two reversed FT/240 pairs on medium.mps with the fixed-pointer preparation in paired FTRAN on ARM64",
+    "scope": "Two reversed FT/240 pairs on medium.mps with the post_guard preparation in paired FTRAN on ARM64",
     "whole_solve_timing_run": true,
     "evidence": {
-      "path": "diagnostics/ft-paired-rhs-fixed-full/results/summary.json",
-      "sha256": "135edb9d4ffa33cbd5ece290ca8c92e0d5020cf683bced32d3e3e0d488c786fd"
+      "path": "diagnostics/ft-paired-rhs-post-guard-full/results/summary.json",
+      "sha256": "89ce290608063548064c1a061f80848363a7bf5389a7a5a2a7fd99da2f1c1b85"
     },
     "medium_pairs": [
       {
         "order": [
           "reference",
-          "fixed"
+          "post_guard"
         ],
-        "reference_seconds": 3715.776495687,
-        "reference_preparation": 82.829555699,
-        "reference_rest": 3632.946939988,
-        "reference_us_per_pair": 479.08541045514227,
-        "candidate_seconds": 3726.447528848,
-        "candidate_preparation": 73.130035359,
-        "candidate_rest": 3653.317493489,
-        "candidate_us_per_pair": 422.9834714299761
+        "reference_seconds": 3648.478755047,
+        "reference_preparation": 70.065835613,
+        "reference_rest": 3578.412919434,
+        "reference_us_per_pair": 405.2601674638935,
+        "candidate_seconds": 3704.115531239,
+        "candidate_preparation": 58.482324027,
+        "candidate_rest": 3645.6332072120003,
+        "candidate_us_per_pair": 338.2612398968136
       },
       {
         "order": [
-          "fixed",
+          "post_guard",
           "reference"
         ],
-        "reference_seconds": 3764.766464827,
-        "reference_preparation": 84.695776035,
-        "reference_rest": 3680.070688792,
-        "reference_us_per_pair": 489.8796122123187,
-        "candidate_seconds": 3763.755216624,
-        "candidate_preparation": 73.514143307,
-        "candidate_rest": 3690.241073317,
-        "candidate_us_per_pair": 425.2051483709389
+        "reference_seconds": 3672.072485771,
+        "reference_preparation": 69.927453949,
+        "reference_rest": 3602.145031822,
+        "reference_us_per_pair": 404.45976915513245,
+        "candidate_seconds": 3696.188650114,
+        "candidate_preparation": 58.261548923,
+        "candidate_rest": 3637.927101191,
+        "candidate_us_per_pair": 336.98427866690577
       }
     ]
   },
   "audit_reuse_policy": "Reuse the pinned candidate audits as reference after verifying source/artifact hashes, input and numerical/solver settings. Do not repeat unchanged reference audits by default. Run fresh timed reference/candidate processes in reversed pairs for new measurements.",
-  "scope": "Experimental Float64 direct FT with fused paired U division and output permutation, adaptive contiguous spans, indexed sparse paired L, ARM64 SIMD with fixed pointers and shared index checks on paired inputs, four-term loads with a 16-column ARM64 prefetch, the original fallback and FT/240 default.",
+  "scope": "Experimental Float64 direct FT with fused paired U division and output permutation, adaptive contiguous spans, indexed sparse paired L, ARM64 SIMD with post-scaling zero-pair checks and fixed pointers on paired inputs, four-term loads with a 16-column ARM64 prefetch, the original fallback and FT/240 default.",
   "production_integration": false,
   "new_numerical_runs": 9,
   "previous_prototype": {
-    "path": "diagnostics/ft-paired-rhs-fixed-integrated/previous-prototype.json",
-    "sha256": "82984b15913e6d87c1e8f0e79e6a7fc3c4ae9a847361f75c5335cb508248ef2a"
+    "path": "diagnostics/ft-paired-rhs-post-guard-integrated/previous-prototype.json",
+    "sha256": "2809bd3ab1201d2f4b00468b2543a377833e97d7d572447ed8e878763ed59785"
   },
   "previous_whole_solve_comparison": {
     "scope": "fused FT BTRAN capture and history permutation",
@@ -798,8 +818,8 @@
   },
   "runtime_interval_audits": {
     "640": {
-      "path": "diagnostics/ft-paired-rhs-fixed-integrated/results/runtime-640-audit.toml",
-      "sha256": "862d3c5d37b318de41c0953829ad1705e58c771c779dde9b5cc3e00fab506a52",
+      "path": "diagnostics/ft-paired-rhs-post-guard-integrated/results/runtime-640-audit.toml",
+      "sha256": "11d9ffad0e2e27906e6c3cdbeb2f10f9a484440d9b4f1956b87ab93559a13ce5",
       "status": "OPTIMAL",
       "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
       "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 640, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
@@ -900,13 +920,16 @@
       "paired_rhs_simd_checks": 0,
       "paired_rhs_fixed": true,
       "paired_rhs_fixed_checks": 0,
+      "paired_rhs_post_guard": true,
+      "paired_rhs_post_guard_checks": 0,
+      "paired_rhs_post_guard_prefix_uses": 0,
       "start_receipt": {
-        "path": "diagnostics/ft-paired-rhs-fixed-integrated/results/runtime-640-audit.started.json",
-        "sha256": "70b2164c9226d253d8cd1c1b311103dfdce7c4ceac0603df8c6b71e50c2c79e4"
+        "path": "diagnostics/ft-paired-rhs-post-guard-integrated/results/runtime-640-audit.started.json",
+        "sha256": "05551b6ae8e86c13ee21ab7d90039ef0895d5c39500bf50714d3030b5aabec50"
       },
       "process_receipt": {
-        "path": "diagnostics/ft-paired-rhs-fixed-integrated/results/runtime-640-audit.process.json",
-        "sha256": "70bf445ab032f02a87f67834de26a72019be3281a99a2b2212a9d3b423dff104"
+        "path": "diagnostics/ft-paired-rhs-post-guard-integrated/results/runtime-640-audit.process.json",
+        "sha256": "7ad02c90a8ded4d405c87ce3026bc7fb9ccd579707f59b2d652c6fd9264771b4"
       },
       "recorded_variant": "candidate",
       "cpu": 3,
@@ -915,50 +938,50 @@
     }
   },
   "previous_comparison": {
-    "scope": "Two reversed FT/240 pairs on medium.mps with the paired SIMD preparation with shared index checks on ARM64",
+    "scope": "Two reversed FT/240 pairs on medium.mps with the fixed-pointer preparation in paired FTRAN on ARM64",
     "whole_solve_timing_run": true,
     "evidence": {
-      "path": "diagnostics/ft-paired-rhs-simd-full/results/summary.json",
-      "sha256": "af32e1db236c62125beb6ab29246a7451845031a37de76f80a41463788d6a5c6"
+      "path": "diagnostics/ft-paired-rhs-fixed-full/results/summary.json",
+      "sha256": "135edb9d4ffa33cbd5ece290ca8c92e0d5020cf683bced32d3e3e0d488c786fd"
     },
     "medium_pairs": [
       {
         "order": [
           "reference",
-          "combined"
+          "fixed"
         ],
-        "reference_seconds": 3727.481179363,
-        "reference_preparation": 103.091361529,
-        "reference_rest": 3624.389817834,
-        "reference_us_per_pair": 596.2795144281657,
-        "candidate_seconds": 3744.022447283,
-        "candidate_preparation": 84.939203183,
-        "candidate_rest": 3659.0832441000002,
-        "candidate_us_per_pair": 491.2875926624289
+        "reference_seconds": 3715.776495687,
+        "reference_preparation": 82.829555699,
+        "reference_rest": 3632.946939988,
+        "reference_us_per_pair": 479.08541045514227,
+        "candidate_seconds": 3726.447528848,
+        "candidate_preparation": 73.130035359,
+        "candidate_rest": 3653.317493489,
+        "candidate_us_per_pair": 422.9834714299761
       },
       {
         "order": [
-          "combined",
+          "fixed",
           "reference"
         ],
-        "reference_seconds": 3771.493490644,
-        "reference_preparation": 105.541860114,
-        "reference_rest": 3665.95163053,
-        "reference_us_per_pair": 610.4531763596716,
-        "candidate_seconds": 3726.94918456,
-        "candidate_preparation": 82.097503269,
-        "candidate_rest": 3644.851681291,
-        "candidate_us_per_pair": 474.85122573760344
+        "reference_seconds": 3764.766464827,
+        "reference_preparation": 84.695776035,
+        "reference_rest": 3680.070688792,
+        "reference_us_per_pair": 489.8796122123187,
+        "candidate_seconds": 3763.755216624,
+        "candidate_preparation": 73.514143307,
+        "candidate_rest": 3690.241073317,
+        "candidate_us_per_pair": 425.2051483709389
       }
     ]
   },
   "monitor_entrypoint": {
-    "path": "diagnostics/ft-paired-rhs-fixed-integrated/reproduce/ft-monitor-worker.jl",
-    "sha256": "3343947d75bc2eed457649a1fdd5b34157cf3fd6cbf1215d5b83f88ede55f5c6"
+    "path": "diagnostics/ft-paired-rhs-post-guard-integrated/reproduce/ft-monitor-worker.jl",
+    "sha256": "8435f8616769f4ab26fcef4df7721ed39cd4e9edeb0e9721f9fc4fd65c9dbc68"
   },
   "medium_entrypoint": {
-    "path": "diagnostics/ft-paired-rhs-fixed-integrated/reproduce/medium-worker.jl",
-    "sha256": "60c02dcbe82ad38ae0dc926ed88cade36c715e60b7d4f20dca99167f2847dcea"
+    "path": "diagnostics/ft-paired-rhs-post-guard-integrated/reproduce/medium-worker.jl",
+    "sha256": "f8fde66de260f9aebdd5de9ea54d28b8b4dd89b93c87df126b3fea35d17b7ad6"
   },
   "adaptive_spans": {
     "window": 16,
@@ -971,5 +994,6 @@
   "paired_lower_index": true,
   "paired_rhs_bits": true,
   "paired_rhs_simd": true,
-  "paired_rhs_fixed": true
+  "paired_rhs_fixed": true,
+  "paired_rhs_post_guard": true
 }
