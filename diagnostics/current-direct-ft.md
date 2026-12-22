@@ -1,7 +1,15 @@
 # Aktuální prototyp přímého FT
 
 Aktuální experimentální verze je v
-[ft-paired-rhs-post-guard-integrated](ft-paired-rhs-post-guard-integrated/README.md).
+[ft-paired-permutation-integrated](ft-paired-permutation-integrated/README.md).
+
+Při permutaci mezi L a U ukládá běžný proložený párový FTRAN na ARM64
+první složku přímo do pole spike. Varianta `fused` ověřuje oba nepřímé
+indexy, znaménka nul, konečnost a počty nenulových hodnot. Současně
+ověřuje inverzní mapu cílového pořadí. Při nesouladu uloží spike znovu
+původním postupem. Při auditu adaptivního FTRANu a nesplnění podmínek
+sloučení zůstává původní smyčka. Položka `paired_permutation_fused`
+potvrzuje instalaci podpory.
 
 Při přípravě pravých stran párového FTRANu používá prototyp na ARM64
 variantu `post_guard`. Pro způsobilé vektory od 32 768 řádků ji vybere,
@@ -144,9 +152,9 @@ přesné využití a řídkou větev BTRANu a adaptivní FTRAN. Proloženou cest
 volí `FT_PAIR_LAYOUT=interleaved`.
 
 Běžný vstup je
-[reproduce/direct-worker.jl](ft-paired-rhs-post-guard-integrated/reproduce/direct-worker.jl).
+[reproduce/direct-worker.jl](ft-paired-permutation-integrated/reproduce/direct-worker.jl).
 Vstup pro ověření `medium.mps` je
-[reproduce/medium-worker.jl](ft-paired-rhs-post-guard-integrated/reproduce/medium-worker.jl).
+[reproduce/medium-worker.jl](ft-paired-permutation-integrated/reproduce/medium-worker.jl).
 Přesné zdroje, konfigurace, audity a hashe jsou v
 [current-direct-ft.json](current-direct-ft.json).
 
@@ -169,28 +177,27 @@ zopakovalo v měřených párech 172 925 iterací, 744 refaktorizací,
 bitově shodný cíl, otisk primárního řešení a shodu všech 2 883
 kontrolních bodů. Ověření přebírá certifikaci této měřené větve
 po porovnání výpočetních definic a ověření vstupního programu.
-Varianta `post_guard` snížila v těchto párech průměrnou dobu přípravy
-ze 70,00 na 58,37 s. Celé řešení bylo v obou párech pomalejší.
-Při střídání na 720 úplných cyklech v jednom procesu ušetřil párový
-FTRAN 12,70 s. Zpomalení následujícího BTRANu se nepotvrdilo.
-Po integraci se na prvních 2 400 pivotech ověřily všechny přípravy
-proti fixed, SIMD i skalárnímu výpočtu včetně příznaků a počtů,
-všechny párové substituce L a 25krát výstupní a pracovní vektory po U.
-Nová smyčka se použila 2 399krát, jednou se použilo fixed.
-[Ověření vstupů a certifikace](ft-paired-rhs-post-guard-integrated/results/integration-verification.json)
-· [Měřené páry na medium.mps](ft-paired-rhs-post-guard-full/README.md)
+Varianta `fused` v těchto párech snížila průměrnou dobu permutace
+včetně uložení spike ze 133,09 na 75,53 s. Párový FTRAN zlevnil
+ze 615,33 na 561,29 s. Celé řešení bylo rychlejší o 8,49 a 54,20 s.
+Po integraci se na prvních 2 400 pivotech ověřily všechny přípravy
+pravých stran a substituce L i všechny permutace před U včetně spike,
+příznaků a počtů. Sloučený zápis se použil ve všech 2 400 případech.
+Výstupní a pracovní vektory po U se navíc porovnaly 25krát.
+[Ověření vstupů a certifikace](ft-paired-permutation-integrated/results/integration-verification.json)
+· [Měřené páry na medium.mps](ft-paired-permutation-full/README.md)
 
 ## Navazující měření
 
 Při shodných zdrojích, vstupu a nastavení lze převzít audit s hashem
 v aktuálním manifestu. Výkonnostní srovnání použije čerstvá měření v obrácených
 párech. Předchozí manifest je v
-[archivované referenci](ft-paired-rhs-post-guard-integrated/previous-prototype.json).
+[archivované referenci](ft-paired-permutation-integrated/previous-prototype.json).
 
 ## Monitor korekcí BTRANu
 
 Diagnostiku zapnete použitím
-[`reproduce/ft-monitor-worker.jl`](ft-paired-rhs-post-guard-integrated/reproduce/ft-monitor-worker.jl)
+[`reproduce/ft-monitor-worker.jl`](ft-paired-permutation-integrated/reproduce/ft-monitor-worker.jl)
 se stejnými argumenty a nastavením jako pro běžný vstup. Výchozí režim
 `passive` pouze pozoruje. Volba `FT_BTRAN_MONITOR_MODE=refactor`
 refaktorizuje při první výstraze v každém cyklu. Výsledný TOML obsahuje
@@ -206,7 +213,7 @@ a uložené běhy aktuálního i předchozího prototypu. Ověří také podklad
 dvou obrácených párů na `medium.mps` při FT/240.
 
 ```sh
-python3 -B diagnostics/ft-paired-rhs-post-guard-integrated/reproduce/audit.py
+python3 -B diagnostics/ft-paired-permutation-integrated/reproduce/audit.py
 ```
 
 Kopii repozitáře můžete umístit na libovolnou cestu. Ověřovací skript
