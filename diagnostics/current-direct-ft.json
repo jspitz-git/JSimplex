@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "status": "current_experimental_direct_ft_prototype",
-  "designated_utc": "2026-12-22T19:38:56.138067+00:00",
-  "authorization": "User requested integration of the fused permutation and spike save in paired FTRAN",
+  "designated_utc": "2026-12-23T17:51:17.150335+00:00",
+  "authorization": "User requested integration of the fixed permutation and spike save in paired FTRAN",
   "paths_relative_to": "repository root",
-  "suite": "diagnostics/ft-paired-permutation-integrated",
+  "suite": "diagnostics/ft-paired-permutation-fixed-integrated",
   "selected_variant": "candidate",
   "entrypoint": {
-    "path": "diagnostics/ft-paired-permutation-integrated/reproduce/direct-worker.jl",
-    "sha256": "4a4b35151dbf4e4b97f0a4a288ea09b0a2eb1c5ac38601afe0bed6758b4f9d52"
+    "path": "diagnostics/ft-paired-permutation-fixed-integrated/reproduce/direct-worker.jl",
+    "sha256": "f65b75be142f2221015941ee7aeda252a0341086f87af7a9a18c383a2717f9ee"
   },
   "working_project": "diagnostics/ft-ftran-history-integrated/snapshot",
   "source_manifests": {
     "sources.json": {
-      "path": "diagnostics/ft-paired-permutation-integrated/sources.json",
-      "sha256": "ce9decd91e228b9648dfd7672a1c322383458f9ff60bff820b9e625df7bb20ec"
+      "path": "diagnostics/ft-paired-permutation-fixed-integrated/sources.json",
+      "sha256": "44881f19e2a78c75223d7ce6d5179c852359a294ebe8a38a938efd0246a58360"
     },
     "references.json": {
-      "path": "diagnostics/ft-paired-permutation-integrated/references.json",
-      "sha256": "75c5d4c7b079e755f720f312c1eb091177c7ec4e08c06b37750ca4255bf0171b"
+      "path": "diagnostics/ft-paired-permutation-fixed-integrated/references.json",
+      "sha256": "e97fffb1c0aa191510e74e2cdb9cc9fe83148ead7fc8c58703acb0747ebb932f"
     }
   },
   "candidate_definition": [
@@ -213,6 +213,14 @@
     {
       "path": "diagnostics/ft-paired-permutation-integrated/reproduce/permutation.jl",
       "sha256": "9f879c8a17ee304361beddb34739e3c774e8346f58b33235d0a0cd54b780336b"
+    },
+    {
+      "path": "diagnostics/ft-paired-permutation-fixed-integrated/reproduce/loader.jl",
+      "sha256": "015bd35e6253bec4ad3c16fbf38ccc3edbd6662883ba4270d11d0a13ed0d65c8"
+    },
+    {
+      "path": "diagnostics/ft-paired-permutation-fixed-integrated/reproduce/fixed.jl",
+      "sha256": "9c23f3766319c2805bcd277eb9b9b8228d79959f3d23b4a48be9485c104783b1"
     }
   ],
   "kernel_directory": "diagnostics/ft-ftran-history-integrated/kernel",
@@ -246,8 +254,8 @@
   },
   "reusable_audits": {
     "afiro": {
-      "path": "diagnostics/ft-paired-permutation-integrated/results/afiro-240-audit.toml",
-      "sha256": "d36a713bd66669460e328da738d1efe5ad12c551fdcd6c9e87e72cb3ab8ef01c",
+      "path": "diagnostics/ft-paired-permutation-fixed-integrated/results/afiro-240-audit.toml",
+      "sha256": "dda17c0d6edb4a56244a47a3f666eec4d051af493a4ed8964a0810370a7d4b80",
       "status": "OPTIMAL",
       "input_sha256": "28c80012b6e7da7df5d2e1e7220ee26e4f684a34b6958f77b14f0277225d65fd",
       "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
@@ -351,16 +359,17 @@
       "paired_rhs_post_guard": true,
       "paired_rhs_post_guard_checks": 0,
       "paired_rhs_post_guard_prefix_uses": 0,
+      "paired_permutation_fixed": true,
       "paired_permutation_fused": true,
       "paired_permutation_fused_checks": 0,
       "paired_permutation_fused_prefix_uses": 0,
       "start_receipt": {
-        "path": "diagnostics/ft-paired-permutation-integrated/results/afiro-240-audit.started.json",
-        "sha256": "9007e10e27032cadcdcd59d9e0659cea740a5f57f7b630d95af79467b3c0f2e8"
+        "path": "diagnostics/ft-paired-permutation-fixed-integrated/results/afiro-240-audit.started.json",
+        "sha256": "af98bd7ade88f03d05b0b5b5c91a6557e932ce45f909ca41c8cdda8c53cf689b"
       },
       "process_receipt": {
-        "path": "diagnostics/ft-paired-permutation-integrated/results/afiro-240-audit.process.json",
-        "sha256": "c8daa6a97a46bb6b6fba43eb66d9159cfbd6766c09ed2fccd744a91346a25f96"
+        "path": "diagnostics/ft-paired-permutation-fixed-integrated/results/afiro-240-audit.process.json",
+        "sha256": "f804a50e4193e38517b8fb81ff02f630e82c64acd53b7499608fa27a5b67f23d"
       },
       "recorded_variant": "candidate",
       "cpu": 4,
@@ -368,8 +377,8 @@
       "audited_paired_solves": 9
     },
     "sc50a": {
-      "path": "diagnostics/ft-paired-permutation-integrated/results/sc50a-240-audit.toml",
-      "sha256": "9f88048bc0d4f1b8a28a50c2156c78933041a3b8580a4ba6249e3330046705c7",
+      "path": "diagnostics/ft-paired-permutation-fixed-integrated/results/sc50a-240-audit.toml",
+      "sha256": "8c72ec119b8af54e92bfb00c023a70c5c6822a1133565c30cf706569997d08ff",
       "status": "OPTIMAL",
       "input_sha256": "c4571004af37a0c7d49099f8fcc513885401784d32f712bf44e014e40348c521",
       "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
@@ -473,16 +482,17 @@
       "paired_rhs_post_guard": true,
       "paired_rhs_post_guard_checks": 0,
       "paired_rhs_post_guard_prefix_uses": 0,
+      "paired_permutation_fixed": true,
       "paired_permutation_fused": true,
       "paired_permutation_fused_checks": 0,
       "paired_permutation_fused_prefix_uses": 0,
       "start_receipt": {
-        "path": "diagnostics/ft-paired-permutation-integrated/results/sc50a-240-audit.started.json",
-        "sha256": "15fd7d7c68c3e53675e3bfeef975d43c9f5b07ab52eaba97b1ad5683a7ec3755"
+        "path": "diagnostics/ft-paired-permutation-fixed-integrated/results/sc50a-240-audit.started.json",
+        "sha256": "0678c3835adc2fe497d0b065ff5c5bae97f73b79a36d267cdb981f29d90834af"
       },
       "process_receipt": {
-        "path": "diagnostics/ft-paired-permutation-integrated/results/sc50a-240-audit.process.json",
-        "sha256": "8ee533e50d9ae52aa687c99dfd657488b4e6fd0ecfd674e60a05e63f2cea34db"
+        "path": "diagnostics/ft-paired-permutation-fixed-integrated/results/sc50a-240-audit.process.json",
+        "sha256": "f243be7b2f2b288c0bd546ef6a8dfd231b49f817dd8ad22186638118830f5cd0"
       },
       "recorded_variant": "candidate",
       "cpu": 4,
@@ -490,8 +500,8 @@
       "audited_paired_solves": 33
     },
     "runtime": {
-      "path": "diagnostics/ft-paired-permutation-integrated/results/runtime-240-audit.toml",
-      "sha256": "f27f59aa4e44e75e81e97f04b3814acc55bb0bafa78503c8021c85259ec451e4",
+      "path": "diagnostics/ft-paired-permutation-fixed-integrated/results/runtime-240-audit.toml",
+      "sha256": "84c7204e9fb0bd64711871b6cdb8a78d92b0f49eda7ee815f3ce5b2988146e58",
       "status": "OPTIMAL",
       "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
       "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
@@ -595,16 +605,17 @@
       "paired_rhs_post_guard": true,
       "paired_rhs_post_guard_checks": 0,
       "paired_rhs_post_guard_prefix_uses": 0,
+      "paired_permutation_fixed": true,
       "paired_permutation_fused": true,
       "paired_permutation_fused_checks": 0,
       "paired_permutation_fused_prefix_uses": 0,
       "start_receipt": {
-        "path": "diagnostics/ft-paired-permutation-integrated/results/runtime-240-audit.started.json",
-        "sha256": "45d6e00880a74618862f69f35e17ec784b4c42139e5581120f72f67eb143e45e"
+        "path": "diagnostics/ft-paired-permutation-fixed-integrated/results/runtime-240-audit.started.json",
+        "sha256": "d736ab66c6894415c70fc0712821f273bf411987c25d76a1850db8e8bfd3e6a4"
       },
       "process_receipt": {
-        "path": "diagnostics/ft-paired-permutation-integrated/results/runtime-240-audit.process.json",
-        "sha256": "c64a91ef4dc877420f7f49d1f5a3cabc270f81ec670744b66492e0077c931f31"
+        "path": "diagnostics/ft-paired-permutation-fixed-integrated/results/runtime-240-audit.process.json",
+        "sha256": "53d59003898a18c65f57e68ab286f550ce0fcfa7475f86cb058ddd1a1c21779d"
       },
       "recorded_variant": "candidate",
       "cpu": 2,
@@ -614,24 +625,24 @@
   },
   "evidence": {
     "verification": {
-      "path": "diagnostics/ft-paired-permutation-integrated/results/integration-verification.json",
-      "sha256": "340184dab2d7ab8f37dbeeb701ec5ff3c80cb9c3ad701e2f1fba98ed371d5121"
+      "path": "diagnostics/ft-paired-permutation-fixed-integrated/results/integration-verification.json",
+      "sha256": "f166caf7e7a4805fe6272905e4393cc06b0bde6be2a854bcec1d27ea90d0e485"
     },
     "medium_certificate": {
-      "path": "diagnostics/ft-paired-permutation-full/results/medium-fused-2.toml",
-      "sha256": "acd21a4a32880b3a77c06a4f35420aef541034a317e0f5a55be163871caa25dd"
+      "path": "diagnostics/ft-paired-permutation-fixed-full/results/medium-fixed-2.toml",
+      "sha256": "954df62cf99c8de015bdb591d82bbb5e303b1c6ee83c8a1853804313352fbf85"
     },
     "medium_pivot_trace": {
-      "path": "diagnostics/ft-paired-permutation-full/results/medium-fused-2.toml.trajectory.tsv",
+      "path": "diagnostics/ft-paired-permutation-fixed-full/results/medium-fixed-2.toml.trajectory.tsv",
       "sha256": "41a878b7fbab571eabdc3d11877cead060a05104f52f22195d0e6b2d7bf05582"
     },
     "whole_solve_comparison": {
-      "path": "diagnostics/ft-paired-permutation-full/results/summary.json",
-      "sha256": "71ab61ddb1daddebc6269010a58136fddc55135af5957e9f9034fe4a517c0e19"
+      "path": "diagnostics/ft-paired-permutation-fixed-full/results/summary.json",
+      "sha256": "5c81a5b20bf7612ec4677712696152fbf5d95ea5bae9cf6561f0308306a8b5f3"
     },
     "medium_prefix": {
-      "path": "diagnostics/ft-paired-permutation-integrated/results/medium-prefix.toml",
-      "sha256": "b6e14150161a3a12da1ad17aa552ff8723a6e8cee1f1b2e619ca17c3c494371d",
+      "path": "diagnostics/ft-paired-permutation-fixed-integrated/results/medium-prefix.toml",
+      "sha256": "5bb504e766a94bdb0172f1d55f7aa402db000b15907289bd4af15bbfe276a786",
       "status": "ITERATION_LIMIT",
       "input_sha256": "79c374a584b1463305cf4b0faee8920d0364df2dd5d0468a44ab58d9e9d49dc0",
       "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 2400, Inf, 240, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
@@ -734,91 +745,92 @@
       "paired_rhs_post_guard": true,
       "paired_rhs_post_guard_checks": 2400,
       "paired_rhs_post_guard_prefix_uses": 2399,
+      "paired_permutation_fixed": true,
       "paired_permutation_fused": true,
       "paired_permutation_fused_checks": 2400,
       "paired_permutation_fused_prefix_uses": 2400,
       "start_receipt": {
-        "path": "diagnostics/ft-paired-permutation-integrated/results/medium-prefix.started.json",
-        "sha256": "df1c09ef086d7ee5b7646c995e48c2f23fa5eeef4a305feab65285a48f42bd4e"
+        "path": "diagnostics/ft-paired-permutation-fixed-integrated/results/medium-prefix.started.json",
+        "sha256": "6db53cb988dd5bb5163801efaf4d042293895ee07905fecd70c32d5109800f5e"
       },
       "process_receipt": {
-        "path": "diagnostics/ft-paired-permutation-integrated/results/medium-prefix.process.json",
-        "sha256": "a966908ba8f0eb7603f9658711e4336fcc39d8cd03a4fe23468c5574233dfb65"
+        "path": "diagnostics/ft-paired-permutation-fixed-integrated/results/medium-prefix.process.json",
+        "sha256": "7a25002ee9a7978e907b1d6ed230a93ca0a2e6fbf68589f6cdc9dc9759bb6870"
       },
       "recorded_variant": "candidate",
       "cpu": 5,
       "trajectory": {
-        "path": "diagnostics/ft-paired-permutation-integrated/results/medium-prefix.toml.trajectory.tsv",
+        "path": "diagnostics/ft-paired-permutation-fixed-integrated/results/medium-prefix.toml.trajectory.tsv",
         "sha256": "ccbac4c1f70d1f51a575ca27cc08b2387ffb546849e0beb05349005b0167b4f8",
         "records": 40
       }
     },
     "matching_solve_transforms": {
-      "path": "diagnostics/ft-paired-permutation-integrated/reproduce/compare-live.jl",
-      "sha256": "86d6d0aa27f41de8079e2c033716704a111195687a250f54001971895010f95d"
+      "path": "diagnostics/ft-paired-permutation-fixed-integrated/reproduce/compare-live.jl",
+      "sha256": "d1a87ef3ee1af4d652ecd8c83ca13db67f53b7001588abc47fdfe3c2866b4bc3"
     },
     "interpretation": {
-      "path": "diagnostics/ft-paired-permutation-integrated/README.md",
-      "sha256": "01188cb231b96a1aed5541b360988beffd63cd428f57efdf7e86b4881f21d0b8"
+      "path": "diagnostics/ft-paired-permutation-fixed-integrated/README.md",
+      "sha256": "afbf2c6a938ac628908f448379479f9cd03108311b2c69749641d1875e857cf3"
     },
     "designator": {
-      "path": "diagnostics/ft-paired-permutation-integrated/designate.py",
-      "sha256": "7772f5eb9610dc7f5aa117be2fde026176f851a2049208d059f4bd3fdf32a284"
+      "path": "diagnostics/ft-paired-permutation-fixed-integrated/designate.py",
+      "sha256": "41e0140665db0dbb50504af9fdfb5609807168cd86703111fc2b97a9cbf331f0"
     }
   },
   "last_comparison": {
-    "scope": "Two reversed FT/240 pairs on medium.mps with the fused L-to-U permutation and spike save in paired FTRAN on ARM64",
+    "scope": "Two reversed FT/240 pairs on medium.mps with the fixed L-to-U permutation and spike save in paired FTRAN on ARM64",
     "whole_solve_timing_run": true,
     "evidence": {
-      "path": "diagnostics/ft-paired-permutation-full/results/summary.json",
-      "sha256": "71ab61ddb1daddebc6269010a58136fddc55135af5957e9f9034fe4a517c0e19"
+      "path": "diagnostics/ft-paired-permutation-fixed-full/results/summary.json",
+      "sha256": "5c81a5b20bf7612ec4677712696152fbf5d95ea5bae9cf6561f0308306a8b5f3"
     },
     "medium_pairs": [
       {
         "order": [
           "reference",
-          "fused"
+          "fixed"
         ],
-        "reference_seconds": 3717.995815405,
-        "reference_permutation": 132.196142798,
-        "reference_paired": 611.281882291,
-        "reference_permutation_us": 764.6213093683303,
-        "reference_paired_us": 3535.6489481291683,
-        "reference_outside": 3106.713933114,
-        "candidate_seconds": 3709.507783219,
-        "candidate_permutation": 75.63972301,
-        "candidate_paired": 558.227992764,
-        "candidate_permutation_us": 437.4994823906391,
-        "candidate_paired_us": 3228.7857249018166,
-        "candidate_outside": 3151.279790455
+        "reference_seconds": 3678.208356363,
+        "reference_permutation": 75.338850993,
+        "reference_paired": 553.794998621,
+        "reference_permutation_us": 435.7592413312434,
+        "reference_paired_us": 3203.14532636748,
+        "reference_outside": 3124.413357742,
+        "candidate_seconds": 3692.584894422,
+        "candidate_permutation": 64.574607397,
+        "candidate_paired": 547.921060653,
+        "candidate_permutation_us": 373.4989525018653,
+        "candidate_paired_us": 3169.1705216176665,
+        "candidate_outside": 3144.663833769
       },
       {
         "order": [
-          "fused",
+          "fixed",
           "reference"
         ],
-        "candidate_seconds": 3711.298711085,
-        "candidate_permutation": 75.429504359,
-        "candidate_paired": 564.348347469,
-        "candidate_permutation_us": 436.2835795906092,
-        "candidate_paired_us": 3264.1858018578178,
-        "candidate_outside": 3146.950363616,
-        "reference_seconds": 3765.497961536,
-        "reference_permutation": 133.986114785,
-        "reference_paired": 619.37306498,
-        "reference_permutation_us": 774.9744913558254,
-        "reference_paired_us": 3582.448276544181,
-        "reference_outside": 3146.124896556
+        "candidate_seconds": 3687.357890455,
+        "candidate_permutation": 64.603923198,
+        "candidate_paired": 556.310945898,
+        "candidate_permutation_us": 373.66851483304515,
+        "candidate_paired_us": 3217.697542949026,
+        "candidate_outside": 3131.0469445569997,
+        "reference_seconds": 3684.461364335,
+        "reference_permutation": 75.59809726,
+        "reference_paired": 557.553218303,
+        "reference_permutation_us": 437.25871942437726,
+        "reference_paired_us": 3224.882835445454,
+        "reference_outside": 3126.908146032
       }
     ]
   },
   "audit_reuse_policy": "Reuse the pinned candidate audits as reference after verifying source/artifact hashes, input and numerical/solver settings. Do not repeat unchanged reference audits by default. Run fresh timed reference/candidate processes in reversed pairs for new measurements.",
-  "scope": "Experimental Float64 direct FT with fused L-to-U permutation and spike save, paired U division and output permutation, adaptive contiguous spans, indexed sparse paired L, ARM64 SIMD with post-scaling zero-pair checks and fixed pointers on paired inputs, four-term loads with a 16-column ARM64 prefetch, the original fallback and FT/240 default.",
+  "scope": "Experimental Float64 direct FT with fixed L-to-U permutation and spike save, paired U division and output permutation, adaptive contiguous spans, indexed sparse paired L, ARM64 SIMD with post-scaling zero-pair checks and fixed pointers on paired inputs, four-term loads with a 16-column ARM64 prefetch, the original fallback and FT/240 default.",
   "production_integration": false,
   "new_numerical_runs": 9,
   "previous_prototype": {
-    "path": "diagnostics/ft-paired-permutation-integrated/previous-prototype.json",
-    "sha256": "a93aac79022fe1242c3ecd28c147013c6d7c5bded0409ec98fa4bf5f744f847d"
+    "path": "diagnostics/ft-paired-permutation-fixed-integrated/previous-prototype.json",
+    "sha256": "799ca0234054fb58899956074dfad924141a5ca3a1bdc75e372cca783aaf1453"
   },
   "previous_whole_solve_comparison": {
     "scope": "fused FT BTRAN capture and history permutation",
@@ -846,8 +858,8 @@
   },
   "runtime_interval_audits": {
     "640": {
-      "path": "diagnostics/ft-paired-permutation-integrated/results/runtime-640-audit.toml",
-      "sha256": "04f8a537aa9b6b5cdabf6b8315e58b2152ec7106f52541c4a0360fde3c3c4026",
+      "path": "diagnostics/ft-paired-permutation-fixed-integrated/results/runtime-640-audit.toml",
+      "sha256": "ef46a9222e9fc807206b8798eb7c38377266b9af37b619baddad5ec40367962a",
       "status": "OPTIMAL",
       "input_sha256": "d0ac16e1a52a7d3411cbac28616bba9d3beb0c0edbdb2d72ab0477ce075f6c68",
       "numerical_options": "SolverOptions{Float64, :forrest_tomlin, :native}(1.0e-7, 1.0e-7, 1.0e-12, 9223372036854775807, Inf, 640, false, Debug, :dual, :steepest_edge, :forrest_tomlin, :native, :auto, true, :legacy, false, :default, false, false, false, false)",
@@ -951,16 +963,17 @@
       "paired_rhs_post_guard": true,
       "paired_rhs_post_guard_checks": 0,
       "paired_rhs_post_guard_prefix_uses": 0,
+      "paired_permutation_fixed": true,
       "paired_permutation_fused": true,
       "paired_permutation_fused_checks": 0,
       "paired_permutation_fused_prefix_uses": 0,
       "start_receipt": {
-        "path": "diagnostics/ft-paired-permutation-integrated/results/runtime-640-audit.started.json",
-        "sha256": "4b92650239553f5051cf5f61f0ad2ea39a822e27abc61c0509a32146796c255d"
+        "path": "diagnostics/ft-paired-permutation-fixed-integrated/results/runtime-640-audit.started.json",
+        "sha256": "da8b066c00d5b0b68374afac0f30e7cf72cf4a3eba8ccb20bbbbd6a39441ce02"
       },
       "process_receipt": {
-        "path": "diagnostics/ft-paired-permutation-integrated/results/runtime-640-audit.process.json",
-        "sha256": "70bd99dbd2cb40a8649baa6fa6da5e6b68404ec5ee7bd6243b4999a2f0d1937c"
+        "path": "diagnostics/ft-paired-permutation-fixed-integrated/results/runtime-640-audit.process.json",
+        "sha256": "bcc3d121175ea172830a072d81537d39ab84309982d7bd920a8a9e876aac2a9d"
       },
       "recorded_variant": "candidate",
       "cpu": 3,
@@ -969,50 +982,58 @@
     }
   },
   "previous_comparison": {
-    "scope": "Two reversed FT/240 pairs on medium.mps with the post_guard preparation in paired FTRAN on ARM64",
+    "scope": "Two reversed FT/240 pairs on medium.mps with the fused L-to-U permutation and spike save in paired FTRAN on ARM64",
     "whole_solve_timing_run": true,
     "evidence": {
-      "path": "diagnostics/ft-paired-rhs-post-guard-full/results/summary.json",
-      "sha256": "89ce290608063548064c1a061f80848363a7bf5389a7a5a2a7fd99da2f1c1b85"
+      "path": "diagnostics/ft-paired-permutation-full/results/summary.json",
+      "sha256": "71ab61ddb1daddebc6269010a58136fddc55135af5957e9f9034fe4a517c0e19"
     },
     "medium_pairs": [
       {
         "order": [
           "reference",
-          "post_guard"
+          "fused"
         ],
-        "reference_seconds": 3648.478755047,
-        "reference_preparation": 70.065835613,
-        "reference_rest": 3578.412919434,
-        "reference_us_per_pair": 405.2601674638935,
-        "candidate_seconds": 3704.115531239,
-        "candidate_preparation": 58.482324027,
-        "candidate_rest": 3645.6332072120003,
-        "candidate_us_per_pair": 338.2612398968136
+        "reference_seconds": 3717.995815405,
+        "reference_permutation": 132.196142798,
+        "reference_paired": 611.281882291,
+        "reference_permutation_us": 764.6213093683303,
+        "reference_paired_us": 3535.6489481291683,
+        "reference_outside": 3106.713933114,
+        "candidate_seconds": 3709.507783219,
+        "candidate_permutation": 75.63972301,
+        "candidate_paired": 558.227992764,
+        "candidate_permutation_us": 437.4994823906391,
+        "candidate_paired_us": 3228.7857249018166,
+        "candidate_outside": 3151.279790455
       },
       {
         "order": [
-          "post_guard",
+          "fused",
           "reference"
         ],
-        "reference_seconds": 3672.072485771,
-        "reference_preparation": 69.927453949,
-        "reference_rest": 3602.145031822,
-        "reference_us_per_pair": 404.45976915513245,
-        "candidate_seconds": 3696.188650114,
-        "candidate_preparation": 58.261548923,
-        "candidate_rest": 3637.927101191,
-        "candidate_us_per_pair": 336.98427866690577
+        "candidate_seconds": 3711.298711085,
+        "candidate_permutation": 75.429504359,
+        "candidate_paired": 564.348347469,
+        "candidate_permutation_us": 436.2835795906092,
+        "candidate_paired_us": 3264.1858018578178,
+        "candidate_outside": 3146.950363616,
+        "reference_seconds": 3765.497961536,
+        "reference_permutation": 133.986114785,
+        "reference_paired": 619.37306498,
+        "reference_permutation_us": 774.9744913558254,
+        "reference_paired_us": 3582.448276544181,
+        "reference_outside": 3146.124896556
       }
     ]
   },
   "monitor_entrypoint": {
-    "path": "diagnostics/ft-paired-permutation-integrated/reproduce/ft-monitor-worker.jl",
-    "sha256": "122b6685da0f5913136b70618bf831779bd535f20a17b1cf3dd400c1877a526e"
+    "path": "diagnostics/ft-paired-permutation-fixed-integrated/reproduce/ft-monitor-worker.jl",
+    "sha256": "08f44f5d9cdb3b8263d3e7183adb0f01e9275112ea1b77ce474b70bbca908610"
   },
   "medium_entrypoint": {
-    "path": "diagnostics/ft-paired-permutation-integrated/reproduce/medium-worker.jl",
-    "sha256": "bf742e06c38fb4057f0cea4bb3af494c9e822a7e811efab548fa6be00f65b16f"
+    "path": "diagnostics/ft-paired-permutation-fixed-integrated/reproduce/medium-worker.jl",
+    "sha256": "5b6b1c38b05570224155c07f472ffa1ad5fc51045676844cccfd88ab349e9fb2"
   },
   "adaptive_spans": {
     "window": 16,
@@ -1027,5 +1048,6 @@
   "paired_rhs_simd": true,
   "paired_rhs_fixed": true,
   "paired_rhs_post_guard": true,
-  "paired_permutation_fused": true
+  "paired_permutation_fused": true,
+  "paired_permutation_fixed": true
 }
