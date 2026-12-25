@@ -1,19 +1,20 @@
 # Aktuální prototyp přímého FT
 
 Aktuální experimentální verze je v
-[ft-paired-permutation-fixed-integrated](ft-paired-permutation-fixed-integrated/README.md).
+[ft-paired-permutation-reuse8-integrated](ft-paired-permutation-reuse8-integrated/README.md).
 
-Při permutaci mezi L a U ukládá běžný proložený párový FTRAN na ARM64
-první složku přímo do pole spike. Varianta `fixed` načte adresy obou
-vektorů, tří map a pole spike jednou před smyčkou. Všech šest polí
-chrání `GC.@preserve`. Každý nepřímý index se ověří před použitím.
-Smyčka kontroluje znaménka nul, konečnost a počty nenulových hodnot. Současně
-ověřuje inverzní mapu cílového pořadí. Při nesouladu uloží spike znovu
-původním postupem. Při auditu adaptivního FTRANu nebo při nesplnění podmínek
-sloučení zůstává původní smyčka. Položka `paired_permutation_fixed` potvrzuje
-instalaci nové smyčky. Počty kontrol a použití sloučeného zápisu
-v ověřovacím běhu nadále uvádějí položky `paired_permutation_fused_checks`
-a `paired_permutation_fused_prefix_uses`.
+V párovém FTRANu na ARM64 může substituce U převzít pracovní vektor po L
+a přehrání historie. Varianta `reuse8` ověřuje po osmicích zdrojové
+a cílové indexy, inverzní mapu a obě složky vektoru. První složku
+ukládá přímo do spike. Do pracovního vektoru zapíše pouze rozdíly
+v pořadí a až po ověření celé inverze.
+
+Při více než 1 024 rozdílech, neplatné inverzi nebo překryvu zdroje
+s mapami pokračuje `fixed` s původním vstupem. Zůstává i původní
+záložní uložení spike a nesloučená smyčka pro audit adaptivního
+FTRANu nebo nesplněné podmínky sloučení. Položka `paired_permutation_reuse8`
+potvrzuje instalaci. Počet skutečných převzetí při ověřování prefixu
+uvádí `paired_permutation_reuse8_prefix_uses`.
 
 Při přípravě pravých stran párového FTRANu používá prototyp na ARM64
 variantu `post_guard`. Pro způsobilé vektory od 32 768 řádků ji vybere,
@@ -156,9 +157,9 @@ přesné využití a řídkou větev BTRANu a adaptivní FTRAN. Proloženou cest
 volí `FT_PAIR_LAYOUT=interleaved`.
 
 Běžný vstup je
-[reproduce/direct-worker.jl](ft-paired-permutation-fixed-integrated/reproduce/direct-worker.jl).
+[reproduce/direct-worker.jl](ft-paired-permutation-reuse8-integrated/reproduce/direct-worker.jl).
 Vstup pro ověření `medium.mps` je
-[reproduce/medium-worker.jl](ft-paired-permutation-fixed-integrated/reproduce/medium-worker.jl).
+[reproduce/medium-worker.jl](ft-paired-permutation-reuse8-integrated/reproduce/medium-worker.jl).
 Přesné zdroje, konfigurace, audity a hashe jsou v
 [current-direct-ft.json](current-direct-ft.json).
 
@@ -181,28 +182,29 @@ zopakovalo v měřených párech 172 925 iterací, 744 refaktorizací,
 bitově shodný cíl, otisk primárního řešení a shodu všech 2 883
 kontrolních bodů. Ověření přebírá certifikaci této měřené větve
 po porovnání výpočetních definic a ověření vstupního programu.
-Varianta `fixed` v těchto párech snížila průměrnou dobu permutace
-včetně zápisu spike ze 75,47 na 64,59 s. Párový FTRAN zlevnil
-z 555,67 na 552,12 s. Celé řešení trvalo o 14,38 a 2,90 s déle.
-Přínos pro celé řešení zůstává nejistý.
+Varianta `reuse8` v těchto párech snížila průměrnou dobu permutace
+včetně zápisu spike z 64,36 na 46,40 s a párového FTRANu
+z 540,15 na 521,15 s. Celé řešení se zkrátilo o 14,26 a 90,56 s.
+Ve druhém páru připadlo 65,96 s z úspory na práci mimo párový FTRAN.
+Velikost přínosu pro celé řešení proto zůstává nejistá.
 Po integraci se na prvních 2 400 pivotech ověřily všechny přípravy
 pravých stran a substituce L i všechny permutace před U včetně spike,
-příznaků a počtů. Sloučený zápis se použil ve všech 2 400 případech.
+příznaků a počtů. Převzetí vektoru se použilo ve všech 2 400 případech.
 Výstupní a pracovní vektory po U se navíc porovnaly 25krát.
-[Ověření vstupů a certifikace](ft-paired-permutation-fixed-integrated/results/integration-verification.json)
-· [Měřené páry na medium.mps](ft-paired-permutation-fixed-full/README.md)
+[Ověření vstupů a certifikace](ft-paired-permutation-reuse8-integrated/results/integration-verification.json)
+· [Měřené páry na medium.mps](ft-paired-permutation-reuse8-full/README.md)
 
 ## Navazující měření
 
 Při shodných zdrojích, vstupu a nastavení lze převzít audit s hashem
 v aktuálním manifestu. Výkonnostní srovnání použije čerstvá měření v obrácených
 párech. Předchozí manifest je v
-[archivované referenci](ft-paired-permutation-fixed-integrated/previous-prototype.json).
+[archivované referenci](ft-paired-permutation-reuse8-integrated/previous-prototype.json).
 
 ## Monitor korekcí BTRANu
 
 Diagnostiku zapnete použitím
-[`reproduce/ft-monitor-worker.jl`](ft-paired-permutation-fixed-integrated/reproduce/ft-monitor-worker.jl)
+[`reproduce/ft-monitor-worker.jl`](ft-paired-permutation-reuse8-integrated/reproduce/ft-monitor-worker.jl)
 se stejnými argumenty a nastavením jako pro běžný vstup. Výchozí režim
 `passive` pouze pozoruje. Volba `FT_BTRAN_MONITOR_MODE=refactor`
 refaktorizuje při první výstraze v každém cyklu. Výsledný TOML obsahuje
@@ -218,7 +220,7 @@ a uložené běhy aktuálního i předchozího prototypu. Ověří také podklad
 dvou obrácených párů na `medium.mps` při FT/240.
 
 ```sh
-python3 -B diagnostics/ft-paired-permutation-fixed-integrated/reproduce/audit.py
+python3 -B diagnostics/ft-paired-permutation-reuse8-integrated/reproduce/audit.py
 ```
 
 Kopii repozitáře můžete umístit na libovolnou cestu. Ověřovací skript
