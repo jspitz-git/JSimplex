@@ -1,7 +1,21 @@
 # Aktuální prototyp přímého FT
 
 Aktuální experimentální verze je v
-[ft-paired-permutation-reuse8-integrated](ft-paired-permutation-reuse8-integrated/README.md).
+[ft-single-diagonal-integrated](ft-single-diagonal-integrated/README.md).
+
+Samostatný FTRAN nyní používá existující pole diagonál U z párového
+FTRANu. Po zpracování koncových sloupců původní smyčkou dělí na začátku
+U přímo z pole. To je možné jen u ověřeného souvislého úseku sloupců
+s jedinou položkou na diagonále. Pořadí operací zůstává stejné.
+Samostatné volání pole nevytváří, neupravuje ani neprodlužuje jeho platnost.
+
+Při neplatném poli, chybějícím vlastníkovi, jiném pořadí nebo stáří,
+nevyhovujícím seznamu sloupců, v auditním režimu adaptivního FTRANu
+nebo při počítání práce se použije původní smyčka. Nulová nebo nekonečná
+diagonála či NaN vrátí zbývající sloupce původní smyčce bez opakování
+již provedených eliminací. Položka `single_upper_diagonal` potvrzuje
+instalaci. Pouze ověřovací vstup pro prefix medium.mps plní čítače
+`single_upper_checks` a `single_upper_prefix_uses`.
 
 V párovém FTRANu na ARM64 může substituce U převzít pracovní vektor po L
 a přehrání historie. Varianta `reuse8` ověřuje po osmicích zdrojové
@@ -157,9 +171,9 @@ přesné využití a řídkou větev BTRANu a adaptivní FTRAN. Proloženou cest
 volí `FT_PAIR_LAYOUT=interleaved`.
 
 Běžný vstup je
-[reproduce/direct-worker.jl](ft-paired-permutation-reuse8-integrated/reproduce/direct-worker.jl).
+[reproduce/direct-worker.jl](ft-single-diagonal-integrated/reproduce/direct-worker.jl).
 Vstup pro ověření `medium.mps` je
-[reproduce/medium-worker.jl](ft-paired-permutation-reuse8-integrated/reproduce/medium-worker.jl).
+[reproduce/medium-worker.jl](ft-single-diagonal-integrated/reproduce/medium-worker.jl).
 Přesné zdroje, konfigurace, audity a hashe jsou v
 [current-direct-ft.json](current-direct-ft.json).
 
@@ -182,29 +196,35 @@ zopakovalo v měřených párech 172 925 iterací, 744 refaktorizací,
 bitově shodný cíl, otisk primárního řešení a shodu všech 2 883
 kontrolních bodů. Ověření přebírá certifikaci této měřené větve
 po porovnání výpočetních definic a ověření vstupního programu.
-Varianta `reuse8` v těchto párech snížila průměrnou dobu permutace
-včetně zápisu spike z 64,36 na 46,40 s a párového FTRANu
-z 540,15 na 521,15 s. Celé řešení se zkrátilo o 14,26 a 90,56 s.
-Ve druhém páru připadlo 65,96 s z úspory na práci mimo párový FTRAN.
-Velikost přínosu pro celé řešení proto zůstává nejistá.
-Po integraci se na prvních 2 400 pivotech ověřily všechny přípravy
-pravých stran a substituce L i všechny permutace před U včetně spike,
-příznaků a počtů. Převzetí vektoru se použilo ve všech 2 400 případech.
-Výstupní a pracovní vektory po U se navíc porovnaly 25krát.
-[Ověření vstupů a certifikace](ft-paired-permutation-reuse8-integrated/results/integration-verification.json)
-· [Měřené páry na medium.mps](ft-paired-permutation-reuse8-full/README.md)
+Využití pole diagonál v samostatném FTRANu zkrátilo průměrnou dobu
+substituce U ze 181,42 na 104,71 s a celého samostatného FTRANu
+z 297,40 na 218,97 s. Celé řešení bylo v jednotlivých párech kratší
+o 51,48 a 112,27 s. Mimo samostatný FTRAN se čas změnil o +20,15
+a −27,05 s. Přesná velikost celkové úspory proto závisí i na rozptylu
+ostatních částí. V obou bězích kandidát využil pole ve 38 853
+ze 45 131 samostatných volání.
+
+Po integraci se na prvních 2 400 pivotech všech 47 výsledků samostatné
+substituce U bitově shodovalo s původní smyčkou. Pole bylo použitelné
+34krát. Ověřily se také všechny přípravy pravých stran,
+substituce L a permutace před U v párovém FTRANu včetně spike, příznaků
+a počtů. Výstupní a pracovní vektory po párové substituci U se navíc
+porovnaly 25krát.
+
+[Ověření vstupů a certifikace](ft-single-diagonal-integrated/results/integration-verification.json)
+· [Měřené páry na medium.mps](ft-single-diagonal-full/README.md)
 
 ## Navazující měření
 
 Při shodných zdrojích, vstupu a nastavení lze převzít audit s hashem
 v aktuálním manifestu. Výkonnostní srovnání použije čerstvá měření v obrácených
 párech. Předchozí manifest je v
-[archivované referenci](ft-paired-permutation-reuse8-integrated/previous-prototype.json).
+[archivované referenci](ft-single-diagonal-integrated/previous-prototype.json).
 
 ## Monitor korekcí BTRANu
 
 Diagnostiku zapnete použitím
-[`reproduce/ft-monitor-worker.jl`](ft-paired-permutation-reuse8-integrated/reproduce/ft-monitor-worker.jl)
+[`reproduce/ft-monitor-worker.jl`](ft-single-diagonal-integrated/reproduce/ft-monitor-worker.jl)
 se stejnými argumenty a nastavením jako pro běžný vstup. Výchozí režim
 `passive` pouze pozoruje. Volba `FT_BTRAN_MONITOR_MODE=refactor`
 refaktorizuje při první výstraze v každém cyklu. Výsledný TOML obsahuje
@@ -220,7 +240,7 @@ a uložené běhy aktuálního i předchozího prototypu. Ověří také podklad
 dvou obrácených párů na `medium.mps` při FT/240.
 
 ```sh
-python3 -B diagnostics/ft-paired-permutation-reuse8-integrated/reproduce/audit.py
+python3 -B diagnostics/ft-single-diagonal-integrated/reproduce/audit.py
 ```
 
 Kopii repozitáře můžete umístit na libovolnou cestu. Ověřovací skript

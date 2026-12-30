@@ -1,0 +1,764 @@
+{
+  "solve_seconds": 20.511148921,
+  "warmup_seconds": 27.877551683,
+  "compile_seconds": 0.0141466,
+  "gc_seconds": 2.834125294,
+  "allocations": 107440139,
+  "allocated_bytes": 8478423080,
+  "iterations": 960,
+  "refactorizations": 4,
+  "counts": {
+    "single_cached_prefix_columns": 11654001,
+    "single_cache_positive": 34,
+    "pair_upper_dirty": 0,
+    "pair_fused": 960,
+    "pair_cache_hits": 956,
+    "single_upper_dirty": 5,
+    "pair_sparse_y": 0,
+    "single_sparse": 34,
+    "pair_using_spans": 945,
+    "single_cache_hits": 34,
+    "pair_reused": 960,
+    "pair_sparse_x": 960
+  },
+  "single_groups": {
+    "reduced_aux": {
+      "positive_prefix": 34,
+      "upper_dirty": 5,
+      "hit_ns": 94072698,
+      "upper_sparse": 34,
+      "cache_hits": 34,
+      "cached_prefix_columns": 11654001,
+      "phases": {
+        "single_upper": [
+          41,
+          130898698,
+          14081942
+        ],
+        "single_spike_save": [
+          41,
+          6300,
+          0
+        ],
+        "single_upper_input": [
+          41,
+          16188400,
+          14081942
+        ],
+        "single_spike_begin": [
+          41,
+          2544100,
+          0
+        ],
+        "single_lower_checks": [
+          41,
+          1950800,
+          0
+        ],
+        "single_output": [
+          41,
+          13932500,
+          14081942
+        ],
+        "single_spike_finish": [
+          41,
+          7300,
+          0
+        ],
+        "single_history_sync": [
+          41,
+          7700,
+          0
+        ],
+        "single_input": [
+          41,
+          18730600,
+          14081942
+        ],
+        "single_total": [
+          41,
+          211555598,
+          14081942
+        ],
+        "single_upper_index": [
+          41,
+          19487100,
+          0
+        ],
+        "single_lower": [
+          41,
+          7403600,
+          3014
+        ],
+        "single_backend_lower_fallback": [
+          0,
+          0,
+          0
+        ],
+        "single_history": [
+          41,
+          110700,
+          58046
+        ],
+        "single_logical_upper": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "original_aux": {
+      "positive_prefix": 0,
+      "upper_dirty": 0,
+      "hit_ns": 0,
+      "upper_sparse": 0,
+      "cache_hits": 0,
+      "cached_prefix_columns": 0,
+      "phases": {
+        "single_upper": [
+          0,
+          0,
+          0
+        ],
+        "single_spike_save": [
+          0,
+          0,
+          0
+        ],
+        "single_upper_input": [
+          0,
+          0,
+          0
+        ],
+        "single_spike_begin": [
+          0,
+          0,
+          0
+        ],
+        "single_lower_checks": [
+          0,
+          0,
+          0
+        ],
+        "single_output": [
+          0,
+          0,
+          0
+        ],
+        "single_spike_finish": [
+          0,
+          0,
+          0
+        ],
+        "single_history_sync": [
+          0,
+          0,
+          0
+        ],
+        "single_input": [
+          0,
+          0,
+          0
+        ],
+        "single_total": [
+          0,
+          0,
+          0
+        ],
+        "single_upper_index": [
+          0,
+          0,
+          0
+        ],
+        "single_lower": [
+          0,
+          0,
+          0
+        ],
+        "single_backend_lower_fallback": [
+          0,
+          0,
+          0
+        ],
+        "single_history": [
+          0,
+          0,
+          0
+        ],
+        "single_logical_upper": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "other_aux": {
+      "positive_prefix": 0,
+      "upper_dirty": 0,
+      "hit_ns": 0,
+      "upper_sparse": 0,
+      "cache_hits": 0,
+      "cached_prefix_columns": 0,
+      "phases": {
+        "single_upper": [
+          0,
+          0,
+          0
+        ],
+        "single_spike_save": [
+          0,
+          0,
+          0
+        ],
+        "single_upper_input": [
+          0,
+          0,
+          0
+        ],
+        "single_spike_begin": [
+          0,
+          0,
+          0
+        ],
+        "single_lower_checks": [
+          0,
+          0,
+          0
+        ],
+        "single_output": [
+          0,
+          0,
+          0
+        ],
+        "single_spike_finish": [
+          0,
+          0,
+          0
+        ],
+        "single_history_sync": [
+          0,
+          0,
+          0
+        ],
+        "single_input": [
+          0,
+          0,
+          0
+        ],
+        "single_total": [
+          0,
+          0,
+          0
+        ],
+        "single_upper_index": [
+          0,
+          0,
+          0
+        ],
+        "single_lower": [
+          0,
+          0,
+          0
+        ],
+        "single_backend_lower_fallback": [
+          0,
+          0,
+          0
+        ],
+        "single_history": [
+          0,
+          0,
+          0
+        ],
+        "single_logical_upper": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "other_prepare": {
+      "positive_prefix": 0,
+      "upper_dirty": 0,
+      "hit_ns": 0,
+      "upper_sparse": 0,
+      "cache_hits": 0,
+      "cached_prefix_columns": 0,
+      "phases": {
+        "single_upper": [
+          0,
+          0,
+          0
+        ],
+        "single_spike_save": [
+          0,
+          0,
+          0
+        ],
+        "single_upper_input": [
+          0,
+          0,
+          0
+        ],
+        "single_spike_begin": [
+          0,
+          0,
+          0
+        ],
+        "single_lower_checks": [
+          0,
+          0,
+          0
+        ],
+        "single_output": [
+          0,
+          0,
+          0
+        ],
+        "single_spike_finish": [
+          0,
+          0,
+          0
+        ],
+        "single_history_sync": [
+          0,
+          0,
+          0
+        ],
+        "single_input": [
+          0,
+          0,
+          0
+        ],
+        "single_total": [
+          0,
+          0,
+          0
+        ],
+        "single_upper_index": [
+          0,
+          0,
+          0
+        ],
+        "single_lower": [
+          0,
+          0,
+          0
+        ],
+        "single_backend_lower_fallback": [
+          0,
+          0,
+          0
+        ],
+        "single_history": [
+          0,
+          0,
+          0
+        ],
+        "single_logical_upper": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "original_prepare": {
+      "positive_prefix": 0,
+      "upper_dirty": 0,
+      "hit_ns": 0,
+      "upper_sparse": 0,
+      "cache_hits": 0,
+      "cached_prefix_columns": 0,
+      "phases": {
+        "single_upper": [
+          0,
+          0,
+          0
+        ],
+        "single_spike_save": [
+          0,
+          0,
+          0
+        ],
+        "single_upper_input": [
+          0,
+          0,
+          0
+        ],
+        "single_spike_begin": [
+          0,
+          0,
+          0
+        ],
+        "single_lower_checks": [
+          0,
+          0,
+          0
+        ],
+        "single_output": [
+          0,
+          0,
+          0
+        ],
+        "single_spike_finish": [
+          0,
+          0,
+          0
+        ],
+        "single_history_sync": [
+          0,
+          0,
+          0
+        ],
+        "single_input": [
+          0,
+          0,
+          0
+        ],
+        "single_total": [
+          0,
+          0,
+          0
+        ],
+        "single_upper_index": [
+          0,
+          0,
+          0
+        ],
+        "single_lower": [
+          0,
+          0,
+          0
+        ],
+        "single_backend_lower_fallback": [
+          0,
+          0,
+          0
+        ],
+        "single_history": [
+          0,
+          0,
+          0
+        ],
+        "single_logical_upper": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "reduced_prepare": {
+      "positive_prefix": 0,
+      "upper_dirty": 0,
+      "hit_ns": 0,
+      "upper_sparse": 0,
+      "cache_hits": 0,
+      "cached_prefix_columns": 0,
+      "phases": {
+        "single_upper": [
+          0,
+          0,
+          0
+        ],
+        "single_spike_save": [
+          0,
+          0,
+          0
+        ],
+        "single_upper_input": [
+          0,
+          0,
+          0
+        ],
+        "single_spike_begin": [
+          0,
+          0,
+          0
+        ],
+        "single_lower_checks": [
+          0,
+          0,
+          0
+        ],
+        "single_output": [
+          0,
+          0,
+          0
+        ],
+        "single_spike_finish": [
+          0,
+          0,
+          0
+        ],
+        "single_history_sync": [
+          0,
+          0,
+          0
+        ],
+        "single_input": [
+          0,
+          0,
+          0
+        ],
+        "single_total": [
+          0,
+          0,
+          0
+        ],
+        "single_upper_index": [
+          0,
+          0,
+          0
+        ],
+        "single_lower": [
+          0,
+          0,
+          0
+        ],
+        "single_backend_lower_fallback": [
+          0,
+          0,
+          0
+        ],
+        "single_history": [
+          0,
+          0,
+          0
+        ],
+        "single_logical_upper": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "single_cache_hit_upper_seconds": 0.094072698,
+  "forward_seconds": 1.58346818,
+  "forward_pct": 7.720036484054739,
+  "pair_fallback_calls": 0,
+  "pair_fallback_seconds": 0.0,
+  "routes": {
+    "single": {
+      "calls": 41,
+      "seconds": 0.211555598,
+      "pct_of_solve": 1.031417590573887,
+      "us_per_call": 5159.892634146341,
+      "other_seconds": 0.0002878,
+      "stages": {
+        "spike_save": {
+          "calls": 41,
+          "seconds": 6.3e-06,
+          "work_proxy": 0,
+          "pct_of_route": 0.002977940579005619,
+          "us_per_call": 0.15365853658536585
+        },
+        "spike_begin": {
+          "calls": 41,
+          "seconds": 0.0025441,
+          "work_proxy": 0,
+          "pct_of_route": 1.2025680360393962,
+          "us_per_call": 62.051219512195125
+        },
+        "lower_checks": {
+          "calls": 41,
+          "seconds": 0.0019508,
+          "work_proxy": 0,
+          "pct_of_route": 0.922121663733994,
+          "us_per_call": 47.580487804878054
+        },
+        "upper_index": {
+          "calls": 41,
+          "seconds": 0.0194871,
+          "work_proxy": 0,
+          "pct_of_route": 9.211337437641333,
+          "us_per_call": 475.2951219512195
+        },
+        "history": {
+          "calls": 41,
+          "seconds": 0.0001107,
+          "work_proxy": 58046,
+          "pct_of_route": 0.052326670173955876,
+          "us_per_call": 2.7
+        },
+        "upper": {
+          "calls": 41,
+          "seconds": 0.130898698,
+          "work_proxy": 14081942,
+          "pct_of_route": 61.874372144952645,
+          "us_per_call": 3192.6511707317077
+        },
+        "upper_input": {
+          "calls": 41,
+          "seconds": 0.0161884,
+          "work_proxy": 14081942,
+          "pct_of_route": 7.652078296694375,
+          "us_per_call": 394.83902439024394
+        },
+        "output": {
+          "calls": 41,
+          "seconds": 0.0139325,
+          "work_proxy": 14081942,
+          "pct_of_route": 6.585739224919966,
+          "us_per_call": 339.8170731707317
+        },
+        "spike_finish": {
+          "calls": 41,
+          "seconds": 7.3e-06,
+          "work_proxy": 0,
+          "pct_of_route": 0.0034506295598001617,
+          "us_per_call": 0.1780487804878049
+        },
+        "history_sync": {
+          "calls": 41,
+          "seconds": 7.7e-06,
+          "work_proxy": 0,
+          "pct_of_route": 0.003639705152117979,
+          "us_per_call": 0.1878048780487805
+        },
+        "input": {
+          "calls": 41,
+          "seconds": 0.0187306,
+          "work_proxy": 14081942,
+          "pct_of_route": 8.853748223670262,
+          "us_per_call": 456.8439024390244
+        },
+        "lower": {
+          "calls": 41,
+          "seconds": 0.0074036,
+          "work_proxy": 3014,
+          "pct_of_route": 3.4996001382104764,
+          "us_per_call": 180.57560975609755
+        },
+        "backend_lower_fallback": {
+          "calls": 0,
+          "seconds": 0.0,
+          "work_proxy": 0,
+          "pct_of_route": 0.0,
+          "us_per_call": null
+        },
+        "logical_upper": {
+          "calls": 0,
+          "seconds": 0.0,
+          "work_proxy": 0,
+          "pct_of_route": 0.0,
+          "us_per_call": null
+        }
+      }
+    },
+    "pair": {
+      "calls": 960,
+      "seconds": 1.371912582,
+      "pct_of_solve": 6.688618893480852,
+      "us_per_call": 1429.07560625,
+      "other_seconds": 0.008063,
+      "stages": {
+        "diagonals": {
+          "calls": 960,
+          "seconds": 0.0157803,
+          "work_proxy": 329723520,
+          "pct_of_route": 1.1502409269397604,
+          "us_per_call": 16.4378125
+        },
+        "history": {
+          "calls": 960,
+          "seconds": 0.0027669,
+          "work_proxy": 1376527,
+          "pct_of_route": 0.20168194652507385,
+          "us_per_call": 2.8821875
+        },
+        "spike_finish": {
+          "calls": 960,
+          "seconds": 0.197469498,
+          "work_proxy": 329723520,
+          "pct_of_route": 14.393737661631855,
+          "us_per_call": 205.69739374999997
+        },
+        "lower_checks": {
+          "calls": 960,
+          "seconds": 0.0024374,
+          "work_proxy": 0,
+          "pct_of_route": 0.17766438124262351,
+          "us_per_call": 2.5389583333333334
+        },
+        "upper_input": {
+          "calls": 960,
+          "seconds": 0.278150893,
+          "work_proxy": 329723520,
+          "pct_of_route": 20.274680518966186,
+          "us_per_call": 289.7405135416667
+        },
+        "spike_begin": {
+          "calls": 960,
+          "seconds": 0.00095,
+          "work_proxy": 0,
+          "pct_of_route": 0.06924639459280067,
+          "us_per_call": 0.9895833333333334
+        },
+        "buffers": {
+          "calls": 960,
+          "seconds": 0.0002018,
+          "work_proxy": 0,
+          "pct_of_route": 0.014709392030344394,
+          "us_per_call": 0.21020833333333333
+        },
+        "upper_index": {
+          "calls": 960,
+          "seconds": 0.0001334,
+          "work_proxy": 0,
+          "pct_of_route": 0.009723651619662746,
+          "us_per_call": 0.13895833333333335
+        },
+        "input": {
+          "calls": 960,
+          "seconds": 0.257793899,
+          "work_proxy": 329723520,
+          "pct_of_route": 18.790840056600633,
+          "us_per_call": 268.53531145833335
+        },
+        "upper": {
+          "calls": 960,
+          "seconds": 0.0537409,
+          "work_proxy": 442022,
+          "pct_of_route": 3.9172248075497276,
+          "us_per_call": 55.98010416666666
+        },
+        "history_sync": {
+          "calls": 960,
+          "seconds": 0.0001305,
+          "work_proxy": 0,
+          "pct_of_route": 0.009512267888800512,
+          "us_per_call": 0.1359375
+        },
+        "span_maintenance": {
+          "calls": 960,
+          "seconds": 0.0021424,
+          "work_proxy": 0,
+          "pct_of_route": 0.156161553448017,
+          "us_per_call": 2.2316666666666665
+        },
+        "prefix": {
+          "calls": 960,
+          "seconds": 0.548063192,
+          "work_proxy": 329281498,
+          "pct_of_route": 39.94884216318092,
+          "us_per_call": 570.8991583333333
+        },
+        "output": {
+          "calls": 960,
+          "seconds": 0.0017394,
+          "work_proxy": 442022,
+          "pct_of_route": 0.12678650395233418,
+          "us_per_call": 1.811875
+        },
+        "lower": {
+          "calls": 960,
+          "seconds": 0.0023491,
+          "work_proxy": 45120,
+          "pct_of_route": 0.17122811109257688,
+          "us_per_call": 2.4469791666666665
+        }
+      }
+    }
+  }
+}

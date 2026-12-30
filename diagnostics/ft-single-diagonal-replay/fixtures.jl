@@ -1,0 +1,75 @@
+using Test, Random
+const H=joinpath(pwd(),"diagnostics/ft-ftran-history-integrated/reproduce")
+import JSimplex as JS
+module PackedPair end
+module PairedUpperKernel end
+module PairedUpperFusion
+const PREFIX=Ref(0)
+end
+include(joinpath(H,"stages.jl"))
+Core.eval(Main,only(x for x in Meta.parseall(read(joinpath(H,"adaptive.jl"),String)).args if Meta.isexpr(x,:module) && x.args[2]==:AdaptiveFtran))
+include(joinpath(pwd(),"diagnostics/ft-paired-upper-singleton-cache-integrated/reproduce/cache.jl"))
+include("kernel.jl")
+mutable struct Fixture
+    work::Vector{Float64}
+    row_cache::JS.TriangularRowCache{Float64}
+    upper::Vector{JS.PackedUpperColumn{Float64,JS.UpperRowIndices}}
+    updates::Vector{Int}
+end
+function test!()
+    rng=Xoshiro(240)
+    for n in (1,9,65,257), p in unique([1,max(1,n÷2),n])
+        ids=randperm(rng,n)
+        o=JS.UpperRowOrder(ids,invperm(ids))
+        u=[JS.PackedUpperColumn(JS.UpperRowIndices(ids[(j<=p ? j : max(1,j-4)):j],o),
+                 j<=p ? [rand(rng,(-1.,1.,3.,-4.))] : [randn(rng,min(4,j-1)); -2.0]) for j in 1:n]
+        rows=JS.TriangularRowCache(Float64,n)
+        cols=rows.active_upper
+        append!(cols,1:n)
+        rows.upper_dirty=false
+        f=Fixture(zeros(n),rows,u,[1,2])
+        c=PairedSingletonCache.CACHE
+        PairedUpperFusion.PREFIX[]=p
+        @test PairedSingletonCache.prepare!(f,cols,o,f.work)
+        function check!(x,enabled,expect)
+            copyto!(f.work,x)
+            expected=copy(x)
+            AdaptiveFtran.upper!(expected,nothing,f,cols,o,enabled)
+            @test ready_prefix(f,cols,o,f.work)==expect
+            saved=copy(c.diagonal)
+            @test candidate!(f.work,f,cols,o,enabled)===f.work
+            @test reinterpret(UInt64,expected)==reinterpret(UInt64,f.work)
+            @test isequal(saved,c.diagonal)
+        end
+        for sparse in (false,true)
+            for x in (randn(rng,n),zeros(n),fill(-0.0,n),fill(nextfloat(0.),n),[1.0;zeros(n-1)])
+                check!(x,sparse,p)
+            end
+        end
+        for d in (0.,-0.,NaN,Inf)
+            j=ids[cld(p,2)]
+            old=c.diagonal[j];c.diagonal[j]=d
+            check!(randn(rng,n),false,p)
+            c.diagonal[j]=old
+        end
+        for (object,key,value) in ((c,:valid,false),(c,:pending,true),(c,:age,-1),
+            (c,:upper,WeakRef(nothing)),(c,:order,WeakRef(nothing)),(c,:factor,WeakRef(nothing)),
+            (c,:diagonal,Float64[]),(rows,:upper_dirty,true),(rows,:upper_prefix_safe,false))
+            old=getfield(object,key)
+            setfield!(object,key,value)
+            check!(randn(rng,n),false,0)
+            setfield!(object,key,old)
+        end
+        for q in (0,-1,n+1)
+            PairedUpperFusion.PREFIX[]=q
+            check!(randn(rng,n),false,0)
+        end
+        PairedUpperFusion.PREFIX[]=p
+        @test ready_prefix(f,copy(cols),o,f.work)==0
+        @test ready_prefix(f,cols,o,copy(f.work))==0
+        @test ready_prefix(f,cols,o,zeros(Float32,n))==0
+    end
+end
+@testset "Existing certified diagonal prefix and original fallback" begin
+    test!()
+end
