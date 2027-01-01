@@ -1,0 +1,17 @@
+--- loader.jl
++++ trace/loader.jl
+@@ -10,10 +10,14 @@
+ # Only the medium prefix audit takes a second solve on a private copy.
+ function checked!(out,x,f,cols,order,sparse)
+     Main.PairedFusionPrefix.ACTIVE[] || return solve!(out,x,f,cols,order,sparse)
++    c=Main.PairedSingletonCache.CACHE
++    before=ready_prefix(f,cols,order,x)
++    before_owner=c.order.value===order
+     expected = copy(x)
+     Main.AdaptiveFtran.upper!(expected,nothing,f,cols,order,sparse)
+     @assert isperm(f.column_order)
+     p = ready_prefix(f,cols,order,x)
++    println("TRACE ",Main.SingleDiagonalIntegration.CHECKS[]+1," p=",p," before=",before," age=",length(f.updates)," stored=",c.age," valid=",c.valid," pending=",c.pending," samefactor=",c.factor.value===f," sameupper=",c.upper.value===f.upper," sameorder=",c.order.value===order," before_owner=",before_owner," expired=",c.order.value===nothing," spanexpired=",Main.SpanOutput.META.order.value===nothing," spans=",available(f,order))
+     Main.SingleDiagonalIntegration.USED[] += p>0
+     if p>0 && available(f,order)
+         @assert Main.SpanOutput.matches(Main.SpanOutput.META.spans,order.order,f.column_order)
