@@ -1,15 +1,18 @@
 # Aktuální prototyp přímého FT
 
 Aktuální experimentální verze je v
-[ft-single-upper-tail-integrated](ft-single-upper-tail-integrated/README.md).
+[ft-single-upper-block-integrated](ft-single-upper-block-integrated/README.md).
 
-Samostatný FTRAN používá v substituci U variantu `span16x4`.
+Samostatný FTRAN používá v substituci U variantu `block4`.
 V koncové části U načítá koeficienty po čtveřicích při zachování
 pořadí odečítání. Na ARM64 přednačítá indexy a hodnoty o 16 sloupců
 dopředu. V ověřeném začátku U má každý sloupec jen diagonálu.
 Dělení a výstupní permutace využijí souvislé úseky délky alespoň osm,
 pokud je párový FTRAN připravil pro právě platné pořadí, výstupní
 permutaci a stáří faktoru. Jinak zůstává původní indexování.
+V souvislém úseku ověřuje před dělením vždy čtyři diagonály najednou.
+Při neplatné hodnotě zkontroluje tuto čtveřici jednotlivě od nejvyššího
+indexu. Zbytek úseku kratší než čtyři položky zpracuje jednotlivě.
 Samostatný FTRAN pole diagonál i seznam úseků pouze čte.
 
 Při neplatném poli, chybějícím vlastníkovi, jiném pořadí nebo stáří,
@@ -19,8 +22,8 @@ s pracovním vektorem nebo diagonálami vylučuje sloučení. Při nulové
 nebo nekonečné diagonále či NaN původní smyčka dopočítá zbývající
 sloupce bez opakování eliminací a znovu zapíše celý výstup.
 Instalaci potvrzují položky `single_upper_diagonal`,
-`single_upper_output_fusion` a `single_upper_span16x4`. Pouze ověřovací
-vstup pro prefix medium.mps plní čítače `single_upper_checks`,
+`single_upper_output_fusion`, `single_upper_span16x4` a `single_upper_block4`.
+Pouze ověřovací vstup pro prefix medium.mps plní čítače `single_upper_checks`,
 `single_upper_prefix_uses` a `single_upper_span_uses`.
 
 V párovém FTRANu na ARM64 může substituce U převzít pracovní vektor po L
@@ -177,9 +180,9 @@ přesné využití a řídkou větev BTRANu a adaptivní FTRAN. Proloženou cest
 volí `FT_PAIR_LAYOUT=interleaved`.
 
 Běžný vstup je
-[reproduce/direct-worker.jl](ft-single-upper-tail-integrated/reproduce/direct-worker.jl).
+[reproduce/direct-worker.jl](ft-single-upper-block-integrated/reproduce/direct-worker.jl).
 Vstup pro ověření `medium.mps` je
-[reproduce/medium-worker.jl](ft-single-upper-tail-integrated/reproduce/medium-worker.jl).
+[reproduce/medium-worker.jl](ft-single-upper-block-integrated/reproduce/medium-worker.jl).
 Přesné zdroje, konfigurace, audity a hashe jsou v
 [current-direct-ft.json](current-direct-ft.json).
 
@@ -202,37 +205,37 @@ zopakovalo v měřených párech 172 925 iterací, 744 refaktorizací,
 bitově shodný cíl, otisk primárního řešení a shodu všech 2 883
 kontrolních bodů. Ověření přebírá certifikaci této měřené větve
 po porovnání výpočetních definic a ověření vstupního programu.
-Varianta `span16x4` zkrátila průměrný čas U s výstupem ze 115,63
-na 104,85 s a samostatného FTRANu z 213,73 na 200,94 s. V každém
-běhu kandidáta využila úseky 38 852krát ze 45 131 volání.
-Celé řešení bylo v prvním páru kratší o 41,63 s a ve druhém delší
-o 14,08 s. Celkovou úsporu nelze spolehlivě určit.
+Varianta `block4` zkrátila průměrný čas U s výstupem ze 105,27
+na 100,08 s a samostatného FTRANu z 201,31 na 197,52 s. V každém
+běhu využila úseky 38 852krát ze 45 131 volání. Z průměrné úspory
+35,95 s za celé řešení připadá 32,16 s na části mimo samostatný
+FTRAN. Z těchto dvou párů nelze celou úsporu připsat změně v U.
 
 Po integraci se na prvních 2 400 pivotech při všech 47 samostatných
 substitucích U bitově shodovaly pracovní vektor i permutovaný výstup
-s původním výpočtem. Pole diagonál i úseky se v prvním auditu použily
-33krát, při opakování 34krát stejně jako u předchozího prototypu.
-[Diagnostika](ft-single-upper-tail-integrated/README.md) zachytila
-zánik slabých odkazů během kontrolního výpočtu.
+s původním výpočtem. Pole diagonál i úseky byly použitelné 34krát.
+Během nezávislého kontrolního výpočtu audit dočasně udržuje naživu
+již dostupné objekty pořadí řádků. Důvod popisuje
+[diagnostika předchozí verze](ft-single-upper-tail-integrated/README.md).
 Ověřily se také všechny přípravy pravých stran,
 substituce L a permutace před U v párovém FTRANu včetně spike, příznaků
 a počtů. Výstupní a pracovní vektory po párové substituci U se navíc
 porovnaly 25krát.
 
-[Ověření vstupů a certifikace](ft-single-upper-tail-integrated/results/integration-verification.json)
-· [Měřené páry na medium.mps](ft-single-upper-tail-full/README.md)
+[Ověření vstupů a certifikace](ft-single-upper-block-integrated/results/integration-verification.json)
+· [Měřené páry na medium.mps](ft-single-upper-block-full/README.md)
 
 ## Navazující měření
 
 Při shodných zdrojích, vstupu a nastavení lze převzít audit s hashem
 v aktuálním manifestu. Výkonnostní srovnání použije čerstvá měření v obrácených
 párech. Předchozí manifest je v
-[archivované referenci](ft-single-upper-tail-integrated/previous-prototype.json).
+[archivované referenci](ft-single-upper-block-integrated/previous-prototype.json).
 
 ## Monitor korekcí BTRANu
 
 Diagnostiku zapnete použitím
-[`reproduce/ft-monitor-worker.jl`](ft-single-upper-tail-integrated/reproduce/ft-monitor-worker.jl)
+[`reproduce/ft-monitor-worker.jl`](ft-single-upper-block-integrated/reproduce/ft-monitor-worker.jl)
 se stejnými argumenty a nastavením jako pro běžný vstup. Výchozí režim
 `passive` pouze pozoruje. Volba `FT_BTRAN_MONITOR_MODE=refactor`
 refaktorizuje při první výstraze v každém cyklu. Výsledný TOML obsahuje
@@ -248,7 +251,7 @@ a uložené běhy aktuálního i předchozího prototypu. Ověří také podklad
 dvou obrácených párů na `medium.mps` při FT/240.
 
 ```sh
-python3 -B diagnostics/ft-single-upper-tail-integrated/reproduce/audit.py
+python3 -B diagnostics/ft-single-upper-block-integrated/reproduce/audit.py
 ```
 
 Kopii repozitáře můžete umístit na libovolnou cestu. Ověřovací skript
